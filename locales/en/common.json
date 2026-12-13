@@ -495,6 +495,10 @@
   "filterBy": "Filter by",
   "name": "Name",
   "retry": "Retry",
+  "scenarioCatalog": {
+    "loadFailed": "Could not load scenarios. Please try again.",
+    "downloadFailed": "Could not download this scenario. Please try again."
+  },
   "networkErrorModal": {
     "title": "Oops! Connection Lost",
     "message": "Seems like the connection failed. Don't worry! You can still enjoy playing offline."
