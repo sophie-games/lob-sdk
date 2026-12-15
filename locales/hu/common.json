@@ -418,15 +418,15 @@
   "gameTips": {
     "victoryPoints": {
       "title": "Győzelmi pontok",
-      "description": "Lemaradsz a győzelmi pontokban. Minden veszteség, amit elszenvedsz, és minden célpont, amit az ellenség tart, pontokba kerül. Nyisd meg a csataelemzést, hogy lásd, honnan ered a különbség."
+      "description": "Lemaradsz a győzelmi pontokban. Nyisd meg a csataelemzést, hogy lásd, honnan ered a különbség."
     },
     "blockedFire": {
       "title": "Blokkolt tüzelés",
-      "description": "Saját csapataid akadályozzák az üteg lövéseit. Tedd szabaddá a tűzvonalát, hogy tüzelhessen."
+      "description": "Saját csapataid akadályozzák az üteg lövéseit."
     },
     "organization": {
       "title": "Megrendült egység",
-      "description": "Ennek az egységnek alacsony a szervezettsége. Rosszabbul harcol, és az az egység, amelynek elfogy a szervezettsége, megfutamodik. Tartsd távol a legerősebb tűztől és egy szilárd baráti egység szervezettségi sugarán belül, amíg helyre nem jön."
+      "description": "Ennek az egységnek alacsony a szervezettsége. Rosszabbul harcol, és az az egység, amelynek elfogy a szervezettsége, megfutamodik."
     },
     "range": {
       "title": "Lőtávolság",
@@ -447,11 +447,11 @@
     "ammo": {
       "view": "Lőszer megtekintése",
       "title": "Lőszer",
-      "description": "A tüzérség a lőszertartalékodat fogyasztja, amely minden körben feltöltődik. Lőszer nélkül nem tud tüzelni. Állítsd be az <autofire>automatikus tüzelést</autofire>, hogy lőszert takaríts meg."
+      "description": "A tüzérség a lőszertartalékodat fogyasztja, amely minden körben feltöltődik. Állítsd be az <autofire>automatikus tüzelést</autofire>, hogy lőszert takaríts meg."
     },
     "running": {
       "title": "Céllal fuss",
-      "description": "A legtöbb csapatnál a <run>futás</run> állóképességet fogyaszt, és könnyebben megtörnek, ha utána rohamot fogadnak. <walk>Menetelj</walk>, amíg nincs szükséged sebességre vagy rohamra."
+      "description": "A legtöbb csapatnál a <run>futás</run> állóképességet fogyaszt, és könnyebben megtörnek, ha utána rohamot fogadnak."
     },
     "overlap": {
       "title": "Ne halmozd egymásra az egységeket",
@@ -459,163 +459,163 @@
     },
     "terrain": {
       "title": "Használd a terepet",
-      "description": "Az egység alatti terep megváltoztatja, hogyan mozog és harcol. Az erdők, az épületek és a vetések lassítják, de fedezéket adnak; a nyílt terep gyorsabb. Nyisd meg az <info>Infót</info>, hogy pontosan lásd, mi érvényes rá."
+      "description": "Az erdők, az épületek és a vetések lassítják, de fedezéket adnak; a nyílt terep gyorsabb."
     },
     "howToWin": {
       "title": "Hogyan nyerj meg egy csatát",
-      "description": "A felső sáv a két fél győzelmi pontjait méri össze. A célpontok megtartása és az ellenségnek okozott veszteségek feléd billentik, és az utolsó kör végén a pontokban lemaradó fél vereséget szenved. Kattints a sávra, hogy lásd, honnan származnak a pontok."
+      "description": "Foglalj el célpontokat és okozz veszteséget. A végén az veszít, akinek kevesebb pontja van."
     },
     "basicsSelect": {
       "title": "Parancsok kiadása",
-      "description": "Húzz keretet az egységeid fölé a kijelöléshez, majd húzz a kijelölésből, hogy megrajzold az útvonalukat. A kör kiértékeléséig semmi sem mozdul."
+      "description": "A kör kiértékeléséig semmi sem mozdul."
     },
     "basicsOrderTypes": {
       "title": "Parancstípusok",
-      "description": "Minden mozgásnak van tempója. A <walk>menetelés</walk> kíméli az állóképességet, a <run>futás</run> gyorsabb, de fáraszt, a <fireAndAdvance>Mozgás közben lő</fireAndAdvance> pedig közeledés közben tüzel. A váltáshoz nyisd meg a parancsmenüt."
+      "description": "A <walk>menetelés</walk> kíméli az állóképességet, a <run>futás</run> gyorsabb, de fáraszt, a <fireAndAdvance>Mozgás közben lő</fireAndAdvance> pedig közeledés közben tüzel."
     },
     "basicsFormations": {
       "title": "Alakzatok",
-      "description": "Az alakzat dönti el az arcvonal szélességét és a tűzerőt. Az <column>oszlop</column> gyorsan menetel, a <line>sor</line> a legtöbb muskétát fordítja előre, a <square>négyzet</square> pedig minden oldalt véd, amikor lovasság fenyegeti az oldalát vagy a hátát."
+      "description": "Az <column>oszlop</column> gyorsan menetel, a <line>sor</line> a legtöbb muskétát fordítja előre, a <square>négyzet</square> pedig minden oldalt véd, amikor lovasság fenyegeti az oldalát vagy a hátát."
     },
     "basicsSubmit": {
       "title": "A kör beküldése",
-      "description": "A parancsok addig várnak, amíg be nem <submitOrders>küldöd</submitOrders> a kört. Mindkét sereg egyszerre értékelődik ki, ezért arra tervezz, hol lesz az ellenség, ne arra, hol van."
+      "description": "Mindkét sereg egyszerre értékelődik ki, ezért arra tervezz, hol lesz az ellenség, ne arra, hol van."
     },
     "idleUnits": {
       "title": "Parancs nélküli egységek",
-      "description": "Néhány egységednek nincs parancsa ebben a körben. Adj nekik, különben egy helyben állnak, amíg a vonal többi része előremegy."
+      "description": "Néhány egységednek nincs parancsa ebben a körben."
     },
     "skirmisherVsArtillery": {
       "title": "Felderítők a tüzérség ellen",
-      "description": "Egy ellenséges üteg a csatáraid lőtávolságán belül van. Lőj a kezelőire: a csatárok felőrlik a védtelen ágyúkat, mielőtt azok válaszolhatnának."
+      "description": "Lőj a kezelőire: a csatárok felőrlik a védtelen ágyúkat, mielőtt azok válaszolhatnának."
     },
     "skirmisherVsCavalry": {
       "title": "Lovasság a felderítőid közelében",
-      "description": "Az ellenséges lovasság elérheti a csatáraidat, és nyílt terepen nem élnek túl egy rohamot. <fallback>Húzódj vissza</fallback> fedezékbe vagy a saját vonalaid mögé."
+      "description": "<fallback>Húzódj vissza</fallback> fedezékbe vagy a saját vonalaid mögé."
     },
     "skirmisherVsInfantry": {
       "title": "Gyalogság a felderítőid közelében",
-      "description": "Ellenséges gyalogság közeledik a csatáraidhoz, a csatárok pedig gyengék közelharcban. Vond vissza őket, mielőtt a szuronyok elérnék őket."
+      "description": "Vond vissza őket, mielőtt a szuronyok elérnék őket."
     },
     "infantryFormLine": {
       "title": "Sorba állás",
-      "description": "Állítsd ezeket az egységeket <line>sorba</line>. Ha ellenséges gyalogság van muskétalőtávolságon belül, vagy lovasság jön szemből, a sor a legtöbb muskétát fordítja előre, és a legjobban állja a sortüzeket. Frontális roham ellen a sor jobb a négyzetnél, amely tűzerejének felét elveszítené."
+      "description": "Állítsd ezeket az egységeket <line>sorba</line>."
     },
     "infantryVsCavalryFrontal": {
       "title": "Tartsd a sort",
-      "description": "Az ellenséges lovasság a gyalogságod arcvonalát rohamozza, de a gyalogságodnak még vannak várakozó parancsai. <removeOrders>Töröld</removeOrders> őket, hogy a sor álljon és tüzeljen, ahelyett hogy belemenetelne a rohamba."
+      "description": "Lovasság rohamozza a frontodat. <removeOrders>Töröld</removeOrders> az egység parancsait, hogy megálljon és tüzeljen."
     },
     "infantryVsCavalryFlank": {
       "title": "Négyzetbe állás",
-      "description": "Az ellenséges lovasság a gyalogságod oldalába vagy hátába érkezik, és az oldalról eltalált sort letiporják. Alakíts <square>négyzetet</square>, hogy minden oldalon kifelé nézzenek a muskéták."
+      "description": "Alakíts <square>négyzetet</square>, hogy minden oldalon kifelé nézzenek a muskéták."
     },
     "infantryBayonetCharge": {
       "title": "Szuronyroham",
-      "description": "Gyenge ellenséges gyalogság van rohamtávolságon belül. Alakíts <column>oszlopot</column>, és <run>fuss</run> nekik: egy oszlopban végrehajtott szuronyroham az ütközéskor megtöri őket."
+      "description": "Alakíts <column>oszlopot</column>, és <run>fuss</run> nekik: egy oszlopban végrehajtott szuronyroham az ütközéskor megtöri őket."
     },
     "infantryFallback": {
       "title": "Vond ki ezt az egységet",
-      "description": "Ez az egység a megtörés szélén áll: még egy sortűz megfutamíthatja. Vond ki most a sorból, mielőtt a futása megrendítené a mellette álló egységeket."
+      "description": "Vond ki most a sorból, mielőtt a futása megrendítené a mellette álló egységeket."
     },
     "infantryVsSkirmishers": {
       "title": "Gyalogság a felderítők ellen",
-      "description": "Ellenséges csatárok vannak a közelben, és nincs lovasságod, amit küldhetnél. Nyomulj előre <walk>lépésben</walk>, és kényszerítsd őket közelharcra, ahol a csatárok a leggyengébbek."
+      "description": "Nyomulj előre <walk>lépésben</walk>, és kényszerítsd őket közelharcra, ahol a csatárok a leggyengébbek."
     },
     "infantryVsArtillery": {
       "title": "Gyalogság a tüzérség ellen",
-      "description": "Ellenséges ágyúk vannak a közelben, és semmi sem fedezi őket. <run>Fuss</run> egyenesen a kezelőkre, mielőtt megfordulhatnának, és kartáccsal lőhetnének."
+      "description": "<run>Fuss</run> egyenesen a kezelőkre, mielőtt megfordulhatnának, és kartáccsal lőhetnének."
     },
     "infantryColumnMarch": {
       "title": "Menetelés oszlopban",
-      "description": "Nincs ellenség az egység közelében. Válts <column>oszlopra</column>, hogy gyorsabban meneteljen, és az érintkezés előtt alakíts újra <line>sort</line>."
+      "description": "Válts <column>oszlopra</column>, hogy gyorsabban meneteljen, és az érintkezés előtt alakíts újra <line>sort</line>."
     },
     "cavalryVsWeakerCavalry": {
       "title": "Lovasság gyengébb lovasság ellen",
-      "description": "A rohamtávolságon belüli ellenséges lovasság megrendült, a lovasaid pedig frissebbek. Rohamozz most, mielőtt összeszedné magát."
+      "description": "Rohamozz most, mielőtt összeszedné magát."
     },
     "cavalryVsEqualCavalry": {
       "title": "Lovasság egyenrangú lovasság ellen",
-      "description": "Az érintkezésben lévő ellenséges lovasság nagyjából olyan szilárd, mint a tiéd, így egy roham állóképességet emésztene fel győzelem nélkül. Közelíts <walk>lépésben</walk>, és harcolj egyenlő feltételekkel."
+      "description": "Közelíts <walk>lépésben</walk>, és harcolj egyenlő feltételekkel."
     },
     "cavalryVsStrongerCavalry": {
       "title": "Lovasság erősebb lovasság ellen",
-      "description": "Az érintkezésben lévő ellenséges lovasság szilárdabb a tiédnél, és itt a közelharcot elveszítenéd. Szakadj el, és rendeződj újra, mielőtt folytatnák a támadást."
+      "description": "Szakadj el, és rendeződj újra, mielőtt folytatnák a támadást."
     },
     "cavalryVsInfantryFlank": {
       "title": "Csapj az oldalba",
-      "description": "Az ellenséges gyalogság oldala nyitott, és nem szilárdabb a lovasaidnál. Egy oldalba indított roham megtöri őket, egy szemből indított nem."
+      "description": "Egy oldalba indított roham megtöri őket, egy szemből indított nem."
     },
     "cavalryVsShakenInfantry": {
       "title": "Lovasság megingott gyalogság ellen",
-      "description": "Ennek az ellenséges gyalogságnak a szervezettsége szinte elfogyott. Egyetlen tiszta roham letiporja őket, mielőtt újra gyülekezhetnének."
+      "description": "Egyetlen tiszta roham letiporja őket, mielőtt újra gyülekezhetnének."
     },
     "cavalryVsSkirmishers": {
       "title": "Lovasság a felderítők ellen",
-      "description": "Ellenséges csatárok rekedtek nyílt terepen, és semmi sincs köztük és a lovasaid között. Gyengék közelharcban, és nem tudnak elfutni egy roham elől, ezért tiporld le őket, mielőtt fedezékbe érnének."
+      "description": "Gyengék közelharcban, és nem tudnak elfutni egy roham elől, ezért tiporld le őket, mielőtt fedezékbe érnének."
     },
     "cavalryVsArtillery": {
       "title": "Lovasság a tüzérség ellen",
-      "description": "Ellenséges ágyúk állnak ott úgy, hogy semmi sem védi őket a lovasaidtól. Egy védtelen kezelőszemélyzet elleni roham megsemmisíti az üteget, de ha a gyalogságuk egy sora közéjük lép, a roham inkább azon törik meg."
+      "description": "Egy védtelen kezelőszemélyzet elleni roham megsemmisíti az üteget, de ha a gyalogságuk egy sora közéjük lép, a roham inkább azon törik meg."
     },
     "cavalryPursueRouter": {
       "title": "Üldözd a menekülőket",
-      "description": "Az az ellenséges egység megtört és menekül, és nincs elég közel támogatás, hogy megállítsa az üldözést. Üldözd lovassággal, hogy végezz vele, mielőtt újrarendeződik."
+      "description": "Üldözd lovassággal, hogy végezz vele, mielőtt újrarendeződik."
     },
     "cavalryFallbackFromInfantry": {
       "title": "Lovasság muskétatűzben",
-      "description": "A lovasságod szilárd sorgyalogság muskétalőtávolságán belül van, amely felőrli. Húzódj vissza, és inkább megrendült egységeket vagy nyitott oldalakat keress."
+      "description": "Húzódj vissza, és inkább megrendült egységeket vagy nyitott oldalakat keress."
     },
     "enemyInfantrySquare": {
       "title": "Ellenséges négyzet",
-      "description": "Az ellenséges gyalogság négyzetbe állt, minden oldalán muskétákkal. Tartsd távol tőle a lovasságodat, és keress sorban vagy oszlopban álló, nyitott oldalú gyalogságot."
+      "description": "Tartsd távol tőle a lovasságodat, és keress sorban vagy oszlopban álló, nyitott oldalú gyalogságot."
     },
     "artilleryFireAndAdvance": {
       "title": "Mozgás közben lő",
-      "description": "Az ellenség elég messze van ahhoz, hogy ez az üteg tüzelés közben is közeledjen. Állítsd át erre: <fireAndAdvance>Mozgás közben lő</fireAndAdvance>."
+      "description": "Állítsd át erre: <fireAndAdvance>Mozgás közben lő</fireAndAdvance>."
     },
     "artilleryRotateToFire": {
       "title": "Állj meg a tüzeléshez",
-      "description": "Az ellenség közel van, és az ütegnek szabad a lőiránya, de még mozog. Állítsd meg, és fordítsd a célpont felé, hogy az <autofire>automatikus tüzelés</autofire> működhessen."
+      "description": "Állítsd meg, és fordítsd a célpont felé, hogy az <autofire>automatikus tüzelés</autofire> működhessen."
     },
     "artilleryCanisterRange": {
       "title": "Majdnem kartácslőtávon",
-      "description": "Az ellenség épp az üteg kartácslőtávolságán kívül áll. Menj egy kicsit közelebb, és kartáccsal fog tüzelni, ami közelről sokkal pusztítóbb."
+      "description": "Menj egy kicsit közelebb, és kartáccsal fog tüzelni, ami közelről sokkal pusztítóbb."
     },
     "pushObjective": {
       "title": "Használd ki az előnyt",
-      "description": "Te vezetsz. Nyomulj az ellenséges célpont felé: ha elfoglalod, nő a különbség, és az ellenségnek kevés esélye marad a visszatérésre."
+      "description": "Nyomulj az ellenséges célpont felé: ha elfoglalod, nő a különbség, és az ellenségnek kevés esélye marad a visszatérésre."
     },
     "holdObjective": {
       "title": "Védd a célpontodat",
-      "description": "Le vagy maradva a pontokban, és ha ezt a célpontot is elveszíted, tovább nő a különbség. Tarts rajta csapatokat, aztán keress egy ellenséges célpontot vagy egy kitett egységet, hogy visszaszerezd a pontokat."
+      "description": "Tarts rajta csapatokat, aztán keress egy ellenséges célpontot vagy egy kitett egységet, hogy visszaszerezd a pontokat."
     },
     "runWithoutStamina": {
       "title": "Szabadon futhat",
-      "description": "Ez az egységtípus nem fárad el, így a <run>futás</run> semmibe sem kerül neki. Hosszú úton, ha nincs közel ellenség, futtasd. Futás után közvetlenül nem tud tüzelni, és mozgás közben könnyű préda egy rohamnak."
+      "description": "Ez az egységtípus nem fárad el, így a <run>futás</run> semmibe sem kerül neki."
     },
     "routing": {
       "title": "Egy egység megtört",
-      "description": "Ez az egység menekül. Egy épp megtört egység elszívja a körülötte álló baráti csapatok szervezettségét. Tartsd távol tőle a megrendült egységeket, és friss tartalékkal zárd be a rést."
+      "description": "Tartsd távol tőle a megrendült egységeket, és friss tartalékkal zárd be a rést."
     },
     "stamina": {
       "title": "Fáradt csapatok",
-      "description": "Ennek az egységnek kevés az állóképessége. A fáradt csapatok rosszabbul mozognak, lőnek és harcolnak, az állóképesség pedig lassan tér vissza. <walk>Menetelj</walk> futás helyett, és pihentesd, mielőtt újra bevetnéd."
+      "description": "<walk>Menetelj</walk> futás helyett, és pihentesd, mielőtt újra bevetnéd."
     },
     "rearFire": {
       "title": "Tűz a hátba",
-      "description": "Egy lőtávolságon belüli ellenség hátat fordít ennek az egységnek. A hátba lőtt tűz sokkal több szervezettségébe kerül, használd ki, mielőtt megfordul."
+      "description": "A hátba lőtt tűz sokkal több szervezettségébe kerül, használd ki, mielőtt megfordul."
     },
     "orgRadius": {
       "title": "Szervezettségi sugár",
-      "description": "A kék kör ennek az egységnek a szervezettségi sugara. A benne álló baráti egységek szervezettséget nyernek, az ellenségek pedig veszítenek. Ennek az egységnek különösen erős, ezért tartsd közel azokhoz a csapatokhoz, akiknek szükségük van rá."
+      "description": "A kék kör ennek az egységnek a szervezettségi sugara. A benne álló baráti egységek szervezettséget nyernek, az ellenségek pedig veszítenek."
     },
     "leaveSquare": {
       "title": "Bontsd fel a négyzetet",
-      "description": "Nem látszik ellenséges lovasság. A <square>négyzet</square> alig mozog, és több sebzést kap a tűztől, ezért válts vissza <line>vonalra</line> vagy <column>oszlopra</column>, amíg a lovasság újra nem fenyeget."
+      "description": "A <square>négyzet</square> alig mozog, és több sebzést kap a tűztől, ezért válts vissza <line>vonalra</line> vagy <column>oszlopra</column>, amíg a lovasság újra nem fenyeget."
     },
     "shellsVsCover": {
       "title": "Gránát fedezék ellen",
-      "description": "Egy lőtávolságon belüli ellenség fedezékben van. A robbanó gránátok erdőben, épületekben és földsáncokban sokkal kevesebbet veszítenek, mint a tömör golyók, ezért ez az ágyú a megfelelő a fedezékben lévő csapatok ellen."
+      "description": "A robbanó gránátok erdőben, épületekben és földsáncokban sokkal kevesebbet veszítenek, mint a tömör golyók, ezért ez az ágyú a megfelelő a fedezékben lévő csapatok ellen."
     },
     "infoPanel": {
       "title": "Egység részletei",
@@ -623,11 +623,11 @@
     },
     "contestedCapture": {
       "title": "Vitatott célpont",
-      "description": "Ellenséges egység áll ennek a célpontnak a zónájában. Amíg mindkét félnek vannak ott csapatai, az elfoglalás nem halad, és az előrehaladás elvész. Űzd ki vagy törd meg, hogy elfoglald a célpontot."
+      "description": "Amíg mindkét félnek vannak ott csapatai, az elfoglalás nem halad, és az előrehaladás elvész."
     },
     "roundShotHeight": {
       "title": "Tömör golyó és lejtők",
-      "description": "Egy lőtávolságon belüli ellenség jóval magasabban vagy mélyebben áll ennél az ütegnél. A tömör golyó végigpattog a talajon, így felfelé vagy lefelé lőve rövidebb a pattanása és gyengébb minden találat. Ha teheted, az ágyúkat a célpontjukkal egy szintbe állítsd. A gránátokra és a kartácsra ez nem vonatkozik."
+      "description": "A tömör golyó végigpattog a talajon, így felfelé vagy lefelé lőve rövidebb a pattanása és gyengébb minden találat."
     }
   },
   "turn": "Kör",
@@ -1175,7 +1175,7 @@
   "challengeClan": "Challenge",
   "firstSession": {
     "title": "Az első csatád",
-    "description": "Tanulj meg parancsokat adni a bot ellen, a saját tempódban. A térkép és a seregek készen állnak.",
+    "description": "Tanulj meg parancsokat adni a bot ellen, a saját tempódban.",
     "startPractice": "Gyakorlás indítása",
     "continuePractice": "Gyakorlás folytatása",
     "customize": "Csata testreszabása",
@@ -1185,30 +1185,30 @@
     "title": "Gyakorlócsata összeállítása",
     "step1": "Válaszd ki, meddig tart a csata, és mennyit látsz az ellenségből.",
     "step2": "Válassz forgatókönyvet és csatatípust, vagy hagyd az alapértelmezést.",
-    "step3": "Állítsd össze lent a seregeket, majd hozd létre a csatát. Ezen az eszközön fut, így megszakíthatod és visszatérhetsz."
+    "step3": "Állítsd össze lent a seregeket, majd hozd létre a csatát."
   },
   "firstOrders": {
     "title": "Az első parancsaid",
     "skip": "Útmutató kihagyása",
     "select": {
-      "mouse": "Kattints az egyik egységedre a kijelöléséhez. A megjelölt egység jó kezdet.",
-      "touch": "Koppints az egyik egységedre a kijelöléséhez. A megjelölt egység jó kezdet."
+      "mouse": "Kattints az egyik egységedre a kijelöléséhez.",
+      "touch": "Koppints az egyik egységedre a kijelöléséhez."
     },
     "deploy": {
-      "mouse": "Kattints jobb gombbal szabad terepre a felállítási zónádon belül a kijelölt egység elhelyezéséhez. A csata előtt most rendezed el a seregedet.",
-      "touch": "Koppints szabad terepre a felállítási zónádon belül a kijelölt egység elhelyezéséhez. A csata előtt most rendezed el a seregedet."
+      "mouse": "Kattints jobb gombbal szabad terepre a felállítási zónádon belül a kijelölt egység elhelyezéséhez.",
+      "touch": "Koppints szabad terepre a felállítási zónádon belül a kijelölt egység elhelyezéséhez."
     },
     "deployReady": {
-      "mouse": "Az egység a helyén van. Elrendezheted a többit, vagy a csata kezdéséhez nyomd meg: Utasítások beküldése.",
-      "touch": "Az egység a helyén van. Elrendezheted a többit, vagy a csata kezdéséhez nyomd meg: ✓."
+      "mouse": "Elrendezheted a többit, vagy a csata kezdéséhez nyomd meg: ✓.",
+      "touch": "Elrendezheted a többit, vagy a csata kezdéséhez nyomd meg: ✓."
     },
     "move": {
-      "mouse": "Kattints jobb gombbal szabad terepre az úti cél kijelöléséhez. A nyíl előre mutatja a mozgást; az egység megvárja, amíg beküldöd az utasításokat.",
-      "touch": "Koppints szabad terepre az úti cél kijelöléséhez. A nyíl előre mutatja a mozgást; az egység megvárja, amíg beküldöd az utasításokat."
+      "mouse": "Kattints jobb gombbal szabad terepre az úti cél kijelöléséhez.",
+      "touch": "Koppints szabad terepre az úti cél kijelöléséhez."
     },
     "submit": {
-      "mouse": "A mozgás előkészítve. Adhatsz további parancsokat, vagy nyomd meg lent: Utasítások beküldése. Ezután a két sereg egyszerre mozog.",
-      "touch": "A mozgás előkészítve. Adhatsz további parancsokat, vagy nyomd meg lent: ✓. Ezután a két sereg egyszerre mozog."
+      "mouse": "Adhatsz további parancsokat, vagy nyomd meg lent: ✓.",
+      "touch": "Adhatsz további parancsokat, vagy nyomd meg lent: ✓."
     }
   }
 }

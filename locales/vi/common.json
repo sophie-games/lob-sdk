@@ -432,15 +432,15 @@
   "gameTips": {
     "victoryPoints": {
       "title": "Điểm chiến thắng",
-      "description": "Bạn đang bị tụt lại về điểm chiến thắng. Mỗi tổn thất bạn chịu và mỗi mục tiêu địch giữ đều khiến bạn mất điểm. Mở tổng quan trận chiến để xem khoảng cách đến từ đâu."
+      "description": "Bạn đang bị tụt lại về điểm chiến thắng. Mở tổng quan trận chiến để xem khoảng cách đến từ đâu."
     },
     "blockedFire": {
       "title": "Đường bắn bị chặn",
-      "description": "Quân của bạn đang chặn đường bắn của khẩu đội này. Dọn đường bắn để khẩu đội có thể khai hỏa."
+      "description": "Quân của bạn đang chặn đường bắn của khẩu đội này."
     },
     "organization": {
       "title": "Đơn vị dao động",
-      "description": "Tổ chức của đơn vị này đang thấp. Nó chiến đấu kém hơn, và một đơn vị cạn tổ chức sẽ tháo chạy. Giữ nó tránh xa làn hỏa lực mạnh nhất và ở trong bán kính tổ chức của một đơn vị quân ta vững vàng cho đến khi nó hồi phục."
+      "description": "Tổ chức của đơn vị này đang thấp. Nó chiến đấu kém hơn, và một đơn vị cạn tổ chức sẽ tháo chạy."
     },
     "range": {
       "title": "Tầm bắn",
@@ -461,11 +461,11 @@
     "ammo": {
       "view": "Xem đạn dược",
       "title": "Đạn dược",
-      "description": "Pháo binh tiêu hao kho đạn dự trữ của bạn, vốn được bổ sung mỗi lượt. Khi hết đạn, pháo binh không thể bắn. Điều chỉnh <autofire>tự động khai hỏa</autofire> để tiết kiệm đạn."
+      "description": "Pháo binh tiêu hao kho đạn dự trữ của bạn, vốn được bổ sung mỗi lượt. Điều chỉnh <autofire>tự động khai hỏa</autofire> để tiết kiệm đạn."
     },
     "running": {
       "title": "Chỉ chạy khi có mục đích",
-      "description": "Với phần lớn quân, <run>chạy</run> tiêu hao thể lực và khiến họ dễ vỡ đội hình hơn nếu bị xung phong ngay sau đó. Hãy <walk>đi bộ</walk> cho đến khi cần tốc độ hoặc muốn xung phong."
+      "description": "Với phần lớn quân, <run>chạy</run> tiêu hao thể lực và khiến họ dễ vỡ đội hình hơn nếu bị xung phong ngay sau đó."
     },
     "overlap": {
       "title": "Đừng chồng đơn vị",
@@ -473,163 +473,163 @@
     },
     "terrain": {
       "title": "Tận dụng địa hình",
-      "description": "Địa hình dưới đơn vị này đang thay đổi cách nó di chuyển và chiến đấu. Rừng, nhà cửa và ruộng lúa làm nó chậm lại nhưng cho nó chỗ ẩn nấp; địa hình trống trải thì nhanh hơn. Mở <info>Thông tin</info> để xem chính xác những gì đang áp dụng."
+      "description": "Rừng, nhà cửa và ruộng lúa làm nó chậm lại nhưng cho nó chỗ ẩn nấp; địa hình trống trải thì nhanh hơn."
     },
     "howToWin": {
       "title": "Cách giành chiến thắng",
-      "description": "Thanh ở phía trên so sánh điểm chiến thắng của hai bên. Giữ mục tiêu và gây thương vong cho địch sẽ nghiêng thanh về phía bạn, và khi lượt cuối kết thúc, bên nào kém điểm hơn sẽ thua. Nhấp vào thanh để xem điểm đến từ đâu."
+      "description": "Chiếm mục tiêu và gây tổn thất. Cuối trận, bên ít điểm hơn sẽ thua."
     },
     "basicsSelect": {
       "title": "Ra lệnh",
-      "description": "Kéo một khung quanh các đơn vị để chọn, rồi kéo từ vùng chọn để vẽ đường đi. Không gì di chuyển cho đến khi lượt được giải quyết."
+      "description": "Không gì di chuyển cho đến khi lượt được giải quyết."
     },
     "basicsOrderTypes": {
       "title": "Các loại lệnh",
-      "description": "Mỗi cách di chuyển có một nhịp độ. <walk>Đi bộ</walk> giữ thể lực, <run>Chạy</run> nhanh hơn nhưng gây mệt, <fireAndAdvance>Bắn và tiến</fireAndAdvance> vừa áp sát vừa khai hỏa. Mở menu lệnh để đổi."
+      "description": "<walk>Đi bộ</walk> giữ thể lực, <run>Chạy</run> nhanh hơn nhưng gây mệt, <fireAndAdvance>Bắn và tiến</fireAndAdvance> vừa áp sát vừa khai hỏa."
     },
     "basicsFormations": {
       "title": "Đội hình",
-      "description": "Đội hình quyết định bề ngang và hỏa lực. <column>Cột</column> hành quân nhanh, <line>hàng</line> đưa nhiều súng hỏa mai ra trước nhất, <square>ô vuông</square> che chắn mọi mặt khi kỵ binh đe dọa bên sườn hoặc phía sau."
+      "description": "<column>Cột</column> hành quân nhanh, <line>hàng</line> đưa nhiều súng hỏa mai ra trước nhất, <square>ô vuông</square> che chắn mọi mặt khi kỵ binh đe dọa bên sườn hoặc phía sau."
     },
     "basicsSubmit": {
       "title": "Gửi lượt",
-      "description": "Lệnh sẽ chờ cho đến khi bạn <submitOrders>gửi</submitOrders> lượt. Hai bên được giải quyết cùng lúc, nên hãy tính chỗ địch sẽ tới, không phải chỗ địch đang đứng."
+      "description": "Hai bên được giải quyết cùng lúc, nên hãy tính chỗ địch sẽ tới, không phải chỗ địch đang đứng."
     },
     "idleUnits": {
       "title": "Đơn vị chưa có lệnh",
-      "description": "Một số đơn vị của bạn chưa có lệnh trong lượt này. Hãy ra lệnh, nếu không chúng sẽ đứng yên trong khi phần còn lại của tuyến tiến lên."
+      "description": "Một số đơn vị của bạn chưa có lệnh trong lượt này."
     },
     "skirmisherVsArtillery": {
       "title": "Tản chiến đấu pháo binh",
-      "description": "Một khẩu đội pháo địch đang trong tầm của lính tản binh của bạn. Hãy bắn vào pháo thủ: lính tản binh bào mòn những khẩu pháo không được bảo vệ trước khi chúng kịp đáp trả."
+      "description": "Hãy bắn vào pháo thủ: lính tản binh bào mòn những khẩu pháo không được bảo vệ trước khi chúng kịp đáp trả."
     },
     "skirmisherVsCavalry": {
       "title": "Kỵ binh áp sát quân tản chiến",
-      "description": "Kỵ binh địch có thể đánh tới lính tản binh của bạn, và họ sẽ không sống sót qua một đợt xung phong ở nơi trống trải. <fallback>Rút lui</fallback> về chỗ ẩn nấp hoặc về phía chiến tuyến của bạn."
+      "description": "<fallback>Rút lui</fallback> về chỗ ẩn nấp hoặc về phía chiến tuyến của bạn."
     },
     "skirmisherVsInfantry": {
       "title": "Bộ binh áp sát quân tản chiến",
-      "description": "Bộ binh địch đang áp sát lính tản binh của bạn, mà lính tản binh lại yếu khi cận chiến. Hãy rút họ về trước khi lưỡi lê đến nơi."
+      "description": "Hãy rút họ về trước khi lưỡi lê đến nơi."
     },
     "infantryFormLine": {
       "title": "Dàn hàng",
-      "description": "Chuyển các đơn vị này sang <line>hàng</line>. Khi bộ binh địch trong tầm súng hỏa mai hoặc kỵ binh đang lao tới phía trước, đội hình hàng đưa nhiều súng hỏa mai ra trước nhất và chịu các loạt bắn tốt nhất. Trước một đợt xung phong trực diện, hàng tốt hơn ô vuông, vốn sẽ mất một nửa hỏa lực."
+      "description": "Chuyển các đơn vị này sang <line>hàng</line>."
     },
     "infantryVsCavalryFrontal": {
       "title": "Giữ vững hàng",
-      "description": "Kỵ binh địch đang xung phong vào mặt trước bộ binh của bạn, nhưng bộ binh vẫn còn lệnh đang chờ. <removeOrders>Xóa lệnh</removeOrders> để hàng quân đứng vững và bắn thay vì tiến thẳng vào đợt xung phong."
+      "description": "Kỵ binh đang lao vào chính diện. <removeOrders>Xóa</removeOrders> lệnh của đơn vị này để nó đứng lại bắn."
     },
     "infantryVsCavalryFlank": {
       "title": "Kết ô vuông",
-      "description": "Kỵ binh địch đang đánh vào sườn hoặc phía sau bộ binh của bạn, và một hàng quân bị đánh từ bên hông sẽ bị giày xéo. Hãy lập <square>ô vuông</square> để mọi mặt đều có súng hỏa mai chĩa ra."
+      "description": "Hãy lập <square>ô vuông</square> để mọi mặt đều có súng hỏa mai chĩa ra."
     },
     "infantryBayonetCharge": {
       "title": "Xung phong lưỡi lê",
-      "description": "Bộ binh địch yếu đang trong tầm xung phong. Lập <column>cột</column> và <run>chạy</run> thẳng vào chúng: một đợt xung phong lưỡi lê theo đội hình cột sẽ phá vỡ chúng ngay khi tiếp xúc."
+      "description": "Lập <column>cột</column> và <run>chạy</run> thẳng vào chúng: một đợt xung phong lưỡi lê theo đội hình cột sẽ phá vỡ chúng ngay khi tiếp xúc."
     },
     "infantryFallback": {
       "title": "Rút đơn vị này",
-      "description": "Đơn vị này sắp tan vỡ: chỉ một loạt bắn nữa là nó có thể tháo chạy. Rút nó khỏi hàng ngay bây giờ, trước khi cuộc tháo chạy của nó làm dao động các đơn vị bên cạnh."
+      "description": "Rút nó khỏi hàng ngay bây giờ, trước khi cuộc tháo chạy của nó làm dao động các đơn vị bên cạnh."
     },
     "infantryVsSkirmishers": {
       "title": "Bộ binh đấu tản chiến",
-      "description": "Lính tản binh địch đang ở gần và bạn không có kỵ binh để điều đến. Tiến lên bằng <walk>đi bộ</walk> và ép chúng vào cận chiến, nơi lính tản binh yếu nhất."
+      "description": "Tiến lên bằng <walk>đi bộ</walk> và ép chúng vào cận chiến, nơi lính tản binh yếu nhất."
     },
     "infantryVsArtillery": {
       "title": "Bộ binh đấu pháo binh",
-      "description": "Pháo địch đang ở gần và không có gì che chắn cho chúng. <run>Chạy</run> thẳng vào pháo thủ trước khi họ kịp xoay pháo và bắn đạn chùm."
+      "description": "<run>Chạy</run> thẳng vào pháo thủ trước khi họ kịp xoay pháo và bắn đạn chùm."
     },
     "infantryColumnMarch": {
       "title": "Hành quân theo cột",
-      "description": "Không có kẻ địch nào gần đơn vị này. Chuyển sang <column>cột</column> để hành quân nhanh hơn, rồi dàn lại thành <line>hàng</line> trước khi tiếp xúc."
+      "description": "Chuyển sang <column>cột</column> để hành quân nhanh hơn, rồi dàn lại thành <line>hàng</line> trước khi tiếp xúc."
     },
     "cavalryVsWeakerCavalry": {
       "title": "Kỵ binh đấu kỵ binh yếu hơn",
-      "description": "Kỵ binh địch trong tầm xung phong đang dao động, còn kỵ binh của bạn sung sức hơn. Xung phong ngay, trước khi chúng hồi phục."
+      "description": "Xung phong ngay, trước khi chúng hồi phục."
     },
     "cavalryVsEqualCavalry": {
       "title": "Kỵ binh đấu kỵ binh ngang sức",
-      "description": "Kỵ binh địch đang giáp chiến vững vàng gần bằng kỵ binh của bạn, nên một đợt xung phong sẽ tốn thể lực mà không thắng được. Áp sát bằng <walk>đi bộ</walk> và giao chiến ngang sức."
+      "description": "Áp sát bằng <walk>đi bộ</walk> và giao chiến ngang sức."
     },
     "cavalryVsStrongerCavalry": {
       "title": "Kỵ binh đấu kỵ binh mạnh hơn",
-      "description": "Kỵ binh địch đang giáp chiến vững vàng hơn kỵ binh của bạn, và cận chiến ở đây sẽ thua. Hãy rút khỏi giao tranh và chỉnh đốn lại đội hình trước khi chúng dồn ép."
+      "description": "Hãy rút khỏi giao tranh và chỉnh đốn lại đội hình trước khi chúng dồn ép."
     },
     "cavalryVsInfantryFlank": {
       "title": "Đánh vào sườn",
-      "description": "Sườn của bộ binh địch đang hở, và chúng không vững vàng hơn kỵ binh của bạn. Một đợt xung phong vào bên sườn sẽ phá vỡ chúng; xung phong trực diện thì không."
+      "description": "Một đợt xung phong vào bên sườn sẽ phá vỡ chúng; xung phong trực diện thì không."
     },
     "cavalryVsShakenInfantry": {
       "title": "Kỵ binh đấu bộ binh đã nao núng",
-      "description": "Tổ chức của bộ binh địch này gần như đã cạn. Một đợt xung phong gọn gàng sẽ giày xéo chúng trước khi chúng kịp tập hợp lại."
+      "description": "Một đợt xung phong gọn gàng sẽ giày xéo chúng trước khi chúng kịp tập hợp lại."
     },
     "cavalryVsSkirmishers": {
       "title": "Kỵ binh đấu tản chiến",
-      "description": "Lính tản binh địch bị bắt gặp ở nơi trống trải, với đường thông thoáng đến kỵ binh của bạn. Chúng yếu khi cận chiến và không thể chạy thoát một đợt xung phong, vì vậy hãy giày xéo chúng trước khi chúng đến được chỗ ẩn nấp."
+      "description": "Chúng yếu khi cận chiến và không thể chạy thoát một đợt xung phong, vì vậy hãy giày xéo chúng trước khi chúng đến được chỗ ẩn nấp."
     },
     "cavalryVsArtillery": {
       "title": "Kỵ binh đấu pháo binh",
-      "description": "Pháo địch đang đứng mà không có gì che chắn khỏi kỵ binh của bạn. Xung phong vào pháo thủ không được bảo vệ sẽ tiêu diệt khẩu đội, nhưng nếu một hàng bộ binh địch chen vào giữa, đợt xung phong sẽ vỡ tan trước nó."
+      "description": "Xung phong vào pháo thủ không được bảo vệ sẽ tiêu diệt khẩu đội, nhưng nếu một hàng bộ binh địch chen vào giữa, đợt xung phong sẽ vỡ tan trước nó."
     },
     "cavalryPursueRouter": {
       "title": "Truy kích quân tan vỡ",
-      "description": "Đơn vị địch đó đã tan vỡ và đang bỏ chạy, không có quân hỗ trợ nào đủ gần để ngăn cuộc truy đuổi. Dùng kỵ binh truy kích để kết liễu nó trước khi nó chỉnh đốn lại."
+      "description": "Dùng kỵ binh truy kích để kết liễu nó trước khi nó chỉnh đốn lại."
     },
     "cavalryFallbackFromInfantry": {
       "title": "Kỵ binh trong tầm súng hỏa mai",
-      "description": "Kỵ binh của bạn đang trong tầm súng hỏa mai của bộ binh hàng vững vàng, vốn sẽ bào mòn nó. Hãy rút về và tìm các đơn vị đang dao động hoặc những sườn bị hở."
+      "description": "Hãy rút về và tìm các đơn vị đang dao động hoặc những sườn bị hở."
     },
     "enemyInfantrySquare": {
       "title": "Ô vuông của địch",
-      "description": "Bộ binh địch đã lập ô vuông, với súng hỏa mai ở mọi mặt. Giữ kỵ binh của bạn tránh xa nó và tìm bộ binh ở đội hình hàng hoặc cột có sườn bị hở."
+      "description": "Giữ kỵ binh của bạn tránh xa nó và tìm bộ binh ở đội hình hàng hoặc cột có sườn bị hở."
     },
     "artilleryFireAndAdvance": {
       "title": "Bắn và tiến",
-      "description": "Địch ở đủ xa để khẩu đội này tiếp tục áp sát trong khi bắn. Chuyển nó sang <fireAndAdvance>Bắn và tiến</fireAndAdvance>."
+      "description": "Chuyển nó sang <fireAndAdvance>Bắn và tiến</fireAndAdvance>."
     },
     "artilleryRotateToFire": {
       "title": "Dừng lại để bắn",
-      "description": "Địch đang ở gần và khẩu đội này có đường bắn thông thoáng, nhưng nó vẫn đang di chuyển. Dừng nó lại và xoay về phía mục tiêu để <autofire>tự động bắn</autofire> có thể hoạt động."
+      "description": "Dừng nó lại và xoay về phía mục tiêu để <autofire>tự động bắn</autofire> có thể hoạt động."
     },
     "artilleryCanisterRange": {
       "title": "Gần tầm bắn đạn chùm",
-      "description": "Kẻ địch ở ngay ngoài tầm bắn đạn chùm của khẩu đội này. Tiến lại gần thêm một chút và nó sẽ bắn đạn chùm, gây sát thương lớn hơn nhiều ở cự ly gần."
+      "description": "Tiến lại gần thêm một chút và nó sẽ bắn đạn chùm, gây sát thương lớn hơn nhiều ở cự ly gần."
     },
     "pushObjective": {
       "title": "Tận dụng lợi thế",
-      "description": "Bạn đang dẫn trước. Hãy tiến về mục tiêu của địch: chiếm được nó sẽ nới rộng khoảng cách và khiến địch gần như không còn cơ hội lật ngược."
+      "description": "Hãy tiến về mục tiêu của địch: chiếm được nó sẽ nới rộng khoảng cách và khiến địch gần như không còn cơ hội lật ngược."
     },
     "holdObjective": {
       "title": "Bảo vệ mục tiêu của bạn",
-      "description": "Bạn đang bị tụt điểm, và mất thêm mục tiêu này sẽ nới rộng khoảng cách. Giữ quân trên đó, rồi tìm một mục tiêu của địch hoặc một đơn vị địch bị hở để giành lại điểm."
+      "description": "Giữ quân trên đó, rồi tìm một mục tiêu của địch hoặc một đơn vị địch bị hở để giành lại điểm."
     },
     "runWithoutStamina": {
       "title": "Cứ thoải mái chạy",
-      "description": "Loại đơn vị này không biết mệt, nên <run>chạy</run> chẳng tốn gì của nó. Khi di chuyển đường dài mà không có địch ở gần, hãy cho nó chạy. Nó không thể bắn ngay sau khi chạy và dễ trở thành con mồi cho một đợt xung phong khi đang di chuyển."
+      "description": "Loại đơn vị này không biết mệt, nên <run>chạy</run> chẳng tốn gì của nó."
     },
     "routing": {
       "title": "Một đơn vị đã vỡ",
-      "description": "Đơn vị này đang tháo chạy. Một đơn vị vừa vỡ sẽ làm giảm tổ chức của quân ta xung quanh nó. Giữ các đơn vị đang dao động tránh xa nó và đưa một đội dự bị còn sung sức lên lấp khoảng trống."
+      "description": "Giữ các đơn vị đang dao động tránh xa nó và đưa một đội dự bị còn sung sức lên lấp khoảng trống."
     },
     "stamina": {
       "title": "Quân mệt mỏi",
-      "description": "Đơn vị này sắp cạn thể lực. Quân mệt di chuyển, bắn và chiến đấu kém hơn, và thể lực hồi phục chậm. Hãy <walk>đi bộ</walk> thay vì chạy, và cho nó nghỉ trước khi đưa vào trận lần nữa."
+      "description": "Hãy <walk>đi bộ</walk> thay vì chạy, và cho nó nghỉ trước khi đưa vào trận lần nữa."
     },
     "rearFire": {
       "title": "Bắn vào sau lưng",
-      "description": "Một đơn vị địch trong tầm đang quay lưng về phía đơn vị này. Hỏa lực vào sau lưng khiến nó mất nhiều tổ chức hơn hẳn, hãy tận dụng trước khi nó quay lại."
+      "description": "Hỏa lực vào sau lưng khiến nó mất nhiều tổ chức hơn hẳn, hãy tận dụng trước khi nó quay lại."
     },
     "orgRadius": {
       "title": "Bán kính tổ chức",
-      "description": "Vòng tròn xanh là bán kính tổ chức của đơn vị này. Quân ta bên trong được tăng tổ chức còn quân địch bên trong bị mất tổ chức. Bán kính của đơn vị này đặc biệt mạnh, hãy giữ nó gần những đơn vị cần đến."
+      "description": "Vòng tròn xanh là bán kính tổ chức của đơn vị này. Quân ta bên trong được tăng tổ chức còn quân địch bên trong bị mất tổ chức."
     },
     "leaveSquare": {
       "title": "Bỏ đội hình vuông",
-      "description": "Không thấy kỵ binh địch. Đội hình <square>hình vuông</square> gần như không di chuyển được và chịu thêm sát thương từ hỏa lực, hãy chuyển lại sang <line>hàng</line> hoặc <column>cột</column> cho đến khi kỵ binh lại đe dọa."
+      "description": "Đội hình <square>hình vuông</square> gần như không di chuyển được và chịu thêm sát thương từ hỏa lực, hãy chuyển lại sang <line>hàng</line> hoặc <column>cột</column> cho đến khi kỵ binh lại đe dọa."
     },
     "shellsVsCover": {
       "title": "Đạn nổ chống công sự",
-      "description": "Một đơn vị địch trong tầm đang ẩn nấp. Đạn nổ bị rừng, nhà cửa và công sự đất cản ít hơn nhiều so với đạn đặc, nên khẩu pháo này là lựa chọn đúng để đánh quân đang ẩn nấp."
+      "description": "Đạn nổ bị rừng, nhà cửa và công sự đất cản ít hơn nhiều so với đạn đặc, nên khẩu pháo này là lựa chọn đúng để đánh quân đang ẩn nấp."
     },
     "infoPanel": {
       "title": "Chi tiết đơn vị",
@@ -637,11 +637,11 @@
     },
     "contestedCapture": {
       "title": "Mục tiêu tranh chấp",
-      "description": "Có một đơn vị địch trong vùng của mục tiêu này. Khi cả hai bên đều có quân ở đó, việc chiếm không tiến triển và tiến độ bị mất. Hãy đẩy lui hoặc đánh vỡ nó để chiếm mục tiêu."
+      "description": "Khi cả hai bên đều có quân ở đó, việc chiếm không tiến triển và tiến độ bị mất."
     },
     "roundShotHeight": {
       "title": "Đạn đặc và sườn dốc",
-      "description": "Một đơn vị địch trong tầm đang ở cao hơn hoặc thấp hơn hẳn khẩu đội này. Đạn đặc nảy dọc mặt đất, nên bắn lên hay xuống dốc sẽ làm đường nảy ngắn lại và mỗi phát trúng yếu đi. Khi có thể, hãy đặt pháo ngang tầm mục tiêu. Đạn nổ và đạn chùm không bị ảnh hưởng."
+      "description": "Đạn đặc nảy dọc mặt đất, nên bắn lên hay xuống dốc sẽ làm đường nảy ngắn lại và mỗi phát trúng yếu đi."
     }
   },
   "turn": "Lượt",
@@ -1353,7 +1353,7 @@
   "challengeClan": "Challenge",
   "firstSession": {
     "title": "Trận chiến đầu tiên của bạn",
-    "description": "Học cách ra lệnh khi đấu với máy theo nhịp độ của bạn. Bản đồ và quân đội đã sẵn sàng.",
+    "description": "Học cách ra lệnh khi đấu với máy theo nhịp độ của bạn.",
     "startPractice": "Bắt đầu luyện tập",
     "continuePractice": "Tiếp tục luyện tập",
     "customize": "Tùy chỉnh trận chiến",
@@ -1363,30 +1363,30 @@
     "title": "Cách dựng một trận luyện tập",
     "step1": "Chọn trận kéo dài bao lâu và bạn nhìn thấy địch tới đâu.",
     "step2": "Chọn một kịch bản và một loại trận, hoặc giữ nguyên mặc định.",
-    "step3": "Sắp quân ở bên dưới rồi tạo trận. Trận chạy trên thiết bị này nên bạn có thể dừng rồi quay lại."
+    "step3": "Sắp quân ở bên dưới rồi tạo trận."
   },
   "firstOrders": {
     "title": "Những mệnh lệnh đầu tiên",
     "skip": "Bỏ qua hướng dẫn",
     "select": {
-      "mouse": "Nhấp vào một đơn vị của bạn để chọn. Đơn vị được đánh dấu là chỗ bắt đầu tốt.",
-      "touch": "Chạm vào một đơn vị của bạn để chọn. Đơn vị được đánh dấu là chỗ bắt đầu tốt."
+      "mouse": "Nhấp vào một đơn vị của bạn để chọn.",
+      "touch": "Chạm vào một đơn vị của bạn để chọn."
     },
     "deploy": {
-      "mouse": "Nhấp chuột phải vào khoảng đất trống trong khu vực triển khai để đặt đơn vị đã chọn. Bạn đang sắp xếp quân đội trước trận chiến.",
-      "touch": "Chạm vào khoảng đất trống trong khu vực triển khai để đặt đơn vị đã chọn. Bạn đang sắp xếp quân đội trước trận chiến."
+      "mouse": "Nhấp chuột phải vào khoảng đất trống trong khu vực triển khai để đặt đơn vị đã chọn.",
+      "touch": "Chạm vào khoảng đất trống trong khu vực triển khai để đặt đơn vị đã chọn."
     },
     "deployReady": {
-      "mouse": "Đã đặt đơn vị. Bạn có thể sắp xếp các đơn vị còn lại, hoặc nhấn Gửi lệnh để bắt đầu trận chiến.",
-      "touch": "Đã đặt đơn vị. Bạn có thể sắp xếp các đơn vị còn lại, hoặc nhấn ✓ để bắt đầu trận chiến."
+      "mouse": "Bạn có thể sắp xếp các đơn vị còn lại, hoặc nhấn ✓ để bắt đầu trận chiến.",
+      "touch": "Bạn có thể sắp xếp các đơn vị còn lại, hoặc nhấn ✓ để bắt đầu trận chiến."
     },
     "move": {
-      "mouse": "Nhấp chuột phải vào khoảng đất trống để chọn điểm đến. Mũi tên cho xem trước đường di chuyển; đơn vị chờ đến khi bạn gửi lệnh.",
-      "touch": "Chạm vào khoảng đất trống để chọn điểm đến. Mũi tên cho xem trước đường di chuyển; đơn vị chờ đến khi bạn gửi lệnh."
+      "mouse": "Nhấp chuột phải vào khoảng đất trống để chọn điểm đến.",
+      "touch": "Chạm vào khoảng đất trống để chọn điểm đến."
     },
     "submit": {
-      "mouse": "Đã chuẩn bị di chuyển. Bạn có thể ra thêm lệnh hoặc nhấn Gửi lệnh bên dưới. Sau đó hai đội quân di chuyển cùng lúc.",
-      "touch": "Đã chuẩn bị di chuyển. Bạn có thể ra thêm lệnh hoặc nhấn ✓ bên dưới. Sau đó hai đội quân di chuyển cùng lúc."
+      "mouse": "Bạn có thể ra thêm lệnh hoặc nhấn ✓ bên dưới.",
+      "touch": "Bạn có thể ra thêm lệnh hoặc nhấn ✓ bên dưới."
     }
   }
 }
