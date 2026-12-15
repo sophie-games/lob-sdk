@@ -18,11 +18,6 @@
   "admin": "Administracja",
   "analytics": "Analityka",
   "language": "Język",
-  "tutorial": "Samouczek",
-  "skipTutorialTitle": "Pomiń samouczek",
-  "skipTutorialMessage": "Pominąć resztę samouczka i wrócić do menu? Nie pojawi się ponownie prośba o jego ukończenie.",
-  "goToTutorial": "Przejdź do samouczka",
-  "tutorials": "Samouczki",
   "play": "Graj",
   "ranking": "Ranking",
   "profile": "Profil",
@@ -422,10 +417,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Witaj w Lines of Battle 👋",
-    "thanks": "Dobrze cię tu widzieć {{name}}!",
-    "p1": "Nowy w <b>Lines of Battle</b>? Zacznij od <tutorialLink>samouczka</tutorialLink>, aby poznać podstawowe mechaniki przed pierwszą bitwą."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Punkty zwycięstwa",
+      "description": "Zostajesz w tyle w punktach zwycięstwa. Każda twoja strata i każdy cel w rękach wroga kosztują cię punkty. Otwórz podsumowanie bitwy, aby zobaczyć, skąd bierze się różnica."
+    },
+    "blockedFire": {
+      "title": "Zablokowany ogień",
+      "description": "Twoje wojska blokują strzały tej baterii. Odsłoń jej linię ognia, aby mogła strzelać."
+    },
+    "organization": {
+      "title": "Zachwiany oddział",
+      "description": "Organizacja tego oddziału jest niska. Walczy gorzej, a oddział, któremu skończy się organizacja, ucieka. Trzymaj go z dala od najcięższego ognia i w promieniu organizacji pewnego sojuszniczego oddziału, dopóki nie dojdzie do siebie."
+    },
+    "range": {
+      "title": "Zasięg ognia",
+      "description": "Dalekie strzały zadają mniej obrażeń. Podejdź bliżej lub ogranicz <autofire>automatyczny ostrzał</autofire>."
+    },
+    "flanks": {
+      "title": "Chroń flanki",
+      "description": "Ogień z flanki zadaje więcej obrażeń. Zwróć się ku zagrożeniu i osłoń boki innymi jednostkami."
+    },
+    "charge": {
+      "title": "Wybieraj szarże",
+      "description": "Szarże od frontu na zorganizowane wojska są ryzykowne. Osłab je ostrzałem lub zaatakuj flankę."
+    },
+    "objectives": {
+      "title": "Małe cele",
+      "description": "Małe gwiazdki pomagają uzupełniać rezerwę amunicji. Zajmuj je, by móc dalej strzelać."
+    },
+    "ammo": {
+      "view": "Zobacz amunicję",
+      "title": "Amunicja",
+      "description": "Artyleria zużywa twoją rezerwę amunicji, która uzupełnia się co turę. Bez amunicji nie może strzelać. Dostosuj <autofire>automatyczny ostrzał</autofire>, aby oszczędzać amunicję."
+    },
+    "running": {
+      "title": "Biegaj z rozmysłem",
+      "description": "Dla większości wojsk <run>bieg</run> zużywa wytrzymałość i ułatwia ich złamanie, jeśli potem przyjmą szarżę. <walk>Maszeruj</walk>, dopóki nie potrzebujesz szybkości lub nie chcesz szarżować."
+    },
+    "overlap": {
+      "title": "Nie nakładaj jednostek",
+      "description": "Nakładający się sojusznicy poruszają się wolniej, walczą mniej skutecznie w zwarciu, słabiej się wspierają i otrzymują więcej obrażeń organizacji."
+    },
+    "terrain": {
+      "title": "Wykorzystuj teren",
+      "description": "Teren pod tym oddziałem zmienia sposób, w jaki się porusza i walczy. Lasy, budynki i uprawy go spowalniają, ale dają osłonę; otwarty teren jest szybszy. Otwórz <info>Informacje</info>, aby zobaczyć dokładnie, co obowiązuje."
+    },
+    "howToWin": {
+      "title": "Jak wygrywa się bitwę",
+      "description": "Pasek u góry waży punkty zwycięstwa obu stron. Utrzymywanie celów i zadawanie strat przechyla go na twoją korzyść, a gdy kończy się ostatnia tura, przegrywa strona, która ma mniej punktów. Kliknij pasek, aby zobaczyć, skąd biorą się punkty."
+    },
+    "basicsSelect": {
+      "title": "Wydawanie rozkazów",
+      "description": "Przeciągnij ramkę po swoich jednostkach, aby je zaznaczyć, a potem przeciągnij od zaznaczenia, by wytyczyć trasę. Nic się nie ruszy, dopóki tura nie zostanie rozliczona."
+    },
+    "basicsOrderTypes": {
+      "title": "Rodzaje rozkazów",
+      "description": "Każdy ruch ma swoje tempo. <walk>Marsz</walk> oszczędza wytrzymałość, <run>Bieg</run> jest szybszy, ale męczy, <fireAndAdvance>Natarcie z ostrzałem</fireAndAdvance> strzela w trakcie zbliżania. Otwórz menu rozkazów, aby je zmienić."
+    },
+    "basicsFormations": {
+      "title": "Szyki",
+      "description": "Szyk decyduje o szerokości frontu i sile ognia. <column>Kolumna</column> maszeruje szybko, <line>linia</line> kieruje najwięcej muszkietów do przodu, a <square>czworobok</square> osłania każdy bok, gdy kawaleria zagraża flance lub tyłom."
+    },
+    "basicsSubmit": {
+      "title": "Zatwierdzenie tury",
+      "description": "Rozkazy czekają, aż <submitOrders>zatwierdzisz</submitOrders> turę. Obie armie rozliczają się jednocześnie, więc planuj tam, gdzie wróg będzie, a nie gdzie stoi."
+    },
+    "idleUnits": {
+      "title": "Jednostki bez rozkazów",
+      "description": "Część twoich jednostek nie ma w tej turze rozkazów. Wydaj je, bo inaczej będą stać w miejscu, gdy reszta linii ruszy naprzód."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Strzelcy przeciw artylerii",
+      "description": "Bateria wroga jest w zasięgu twoich harcowników. Ostrzeliwuj jej obsługę: harcownicy wykruszają nieosłonięte działa, zanim te zdążą odpowiedzieć."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Kawaleria blisko twoich strzelców",
+      "description": "Wroga kawaleria może dosięgnąć twoich harcowników, a ci nie przetrwają szarży na otwartym terenie. <fallback>Cofnij się</fallback> w stronę osłony albo własnych linii."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Piechota blisko twoich strzelców",
+      "description": "Wroga piechota zbliża się do twoich harcowników, a harcownicy są słabi w walce wręcz. Wycofaj ich, zanim dosięgną ich bagnety."
+    },
+    "infantryFormLine": {
+      "title": "Uformuj linię",
+      "description": "Przełącz te oddziały na <line>linię</line>. Gdy wroga piechota jest w zasięgu muszkietów albo kawaleria nadciąga od czoła, linia kieruje najwięcej muszkietów do przodu i najlepiej znosi salwy. Przeciw szarży od czoła linia jest lepsza niż czworobok, który straciłby połowę siły ognia."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Utrzymaj linię",
+      "description": "Wroga kawaleria szarżuje na czoło twojej piechoty, ale twoja piechota wciąż ma rozkazy w kolejce. <removeOrders>Wyczyść</removeOrders> je, by linia stała i strzelała, zamiast maszerować prosto na szarżę."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Uformuj czworobok",
+      "description": "Wroga kawaleria nadciąga na flankę lub tyły twojej piechoty, a linia zaatakowana z boku zostaje rozjechana. Uformuj <square>czworobok</square>, by każdy bok miał wystawione muszkiety."
+    },
+    "infantryBayonetCharge": {
+      "title": "Szarża na bagnety",
+      "description": "Słaba wroga piechota jest w zasięgu szarży. Uformuj <column>kolumnę</column> i <run>biegnij</run> na nią: szarża na bagnety w kolumnie łamie ją przy zetknięciu."
+    },
+    "infantryFallback": {
+      "title": "Wycofaj tę jednostkę",
+      "description": "Ten oddział zaraz się załamie: jeszcze jedna salwa może zmusić go do ucieczki. Wycofaj go z linii teraz, zanim jego ucieczka wstrząśnie sąsiednimi oddziałami."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Piechota przeciw strzelcom",
+      "description": "Wrodzy harcownicy są blisko, a nie masz kawalerii, którą można by wysłać. Ruszaj <walk>krokiem</walk> i zmuś ich do walki wręcz, w której harcownicy są najsłabsi."
+    },
+    "infantryVsArtillery": {
+      "title": "Piechota przeciw artylerii",
+      "description": "Wrogie działa są blisko i nic ich nie osłania. <run>Biegnij</run> prosto na obsługę, zanim zdąży obrócić działa i wystrzelić kartaczami."
+    },
+    "infantryColumnMarch": {
+      "title": "Marsz w kolumnie",
+      "description": "W pobliżu tego oddziału nie ma wroga. Przejdź do <column>kolumny</column>, by maszerować szybciej, a przed kontaktem znów uformuj <line>linię</line>."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Kawaleria przeciw słabszej kawalerii",
+      "description": "Wroga kawaleria w zasięgu szarży jest zachwiana, a twoi jeźdźcy są świeżsi. Szarżuj teraz, zanim dojdzie do siebie."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Kawaleria przeciw równej kawalerii",
+      "description": "Wroga kawaleria w kontakcie jest mniej więcej tak pewna jak twoja, więc szarża zużyłaby wytrzymałość bez zwycięstwa. Zbliż się <walk>krokiem</walk> i walcz na równych warunkach."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Kawaleria przeciw silniejszej kawalerii",
+      "description": "Wroga kawaleria w kontakcie jest pewniejsza niż twoja i walka wręcz byłaby tu przegrana. Oderwij się i przegrupuj, zanim wróg ponowi natarcie."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Uderz w skrzydło",
+      "description": "Flanka wrogiej piechoty jest odsłonięta, a piechota ta nie jest pewniejsza od twoich jeźdźców. Szarża w bok ją łamie; szarża od czoła nie."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Kawaleria przeciw zachwianej piechocie",
+      "description": "Organizacja tej wrogiej piechoty jest prawie wyczerpana. Jedna czysta szarża rozniesie ją, zanim zdąży się zebrać."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Kawaleria przeciw strzelcom",
+      "description": "Wrodzy harcownicy zostali przyłapani na otwartym terenie, z wolną drogą do twoich jeźdźców. Są słabi w walce wręcz i nie uciekną przed szarżą, więc rozjedź ich, zanim dotrą do osłony."
+    },
+    "cavalryVsArtillery": {
+      "title": "Kawaleria przeciw artylerii",
+      "description": "Wrogie działa stoją bez żadnej osłony przed twoimi jeźdźcami. Szarża na nieosłoniętą obsługę niszczy baterię, ale jeśli między was wejdzie linia ich piechoty, szarża rozbije się o nią."
+    },
+    "cavalryPursueRouter": {
+      "title": "Ścigaj uciekających",
+      "description": "Ten wrogi oddział jest rozbity i ucieka, bez wsparcia na tyle blisko, by powstrzymać pościg. Ścigaj go kawalerią, by go dobić, zanim się przegrupuje."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Kawaleria pod ogniem muszkietów",
+      "description": "Twoja kawaleria jest w zasięgu muszkietów pewnej piechoty liniowej, która będzie ją wykrwawiać. Wycofaj się i szukaj zamiast tego zachwianych oddziałów albo odsłoniętych flank."
+    },
+    "enemyInfantrySquare": {
+      "title": "Czworobok wroga",
+      "description": "Wroga piechota uformowała czworobok, z muszkietami na każdym boku. Trzymaj od niego kawalerię z dala i szukaj piechoty w linii lub kolumnie z odsłoniętą flanką."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Natarcie z ostrzałem",
+      "description": "Wróg jest na tyle daleko, że ta bateria może się zbliżać, strzelając. Przełącz ją na <fireAndAdvance>Natarcie z ostrzałem</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Zatrzymaj się, by strzelać",
+      "description": "Wróg jest blisko, a ta bateria ma czyste pole ostrzału, ale wciąż jest w ruchu. Zatrzymaj ją i obróć w stronę wroga, by <autofire>automatyczny ogień</autofire> mógł działać."
+    },
+    "artilleryCanisterRange": {
+      "title": "Prawie w zasięgu kartaczy",
+      "description": "Wróg jest tuż poza zasięgiem kartaczy tej baterii. Podejdź trochę bliżej, a zacznie strzelać kartaczami, które z bliska są dużo groźniejsze."
+    },
+    "pushObjective": {
+      "title": "Wykorzystaj przewagę",
+      "description": "Prowadzisz. Naciskaj na cel wroga: jego zdobycie powiększy różnicę i zostawi wrogowi niewiele szans na odrobienie strat."
+    },
+    "holdObjective": {
+      "title": "Pilnuj swojego celu",
+      "description": "Przegrywasz na punkty, a utrata także tego celu jeszcze powiększyłaby różnicę. Trzymaj na nim wojska, a potem szukaj celu wroga albo odsłoniętego oddziału, by odrobić punkty."
+    },
+    "runWithoutStamina": {
+      "title": "Biegnie bez zmęczenia",
+      "description": "Ten rodzaj oddziału się nie męczy, więc <run>bieg</run> nic go nie kosztuje. Na długim przemarszu bez wroga w pobliżu każ mu biec. Zaraz po biegu nie może strzelać, a w ruchu jest łatwym łupem dla szarży."
+    },
+    "routing": {
+      "title": "Oddział się załamał",
+      "description": "Ten oddział ucieka. Oddział, który właśnie się załamał, odbiera organizację sojuszniczym wojskom wokół siebie. Trzymaj od niego z dala nadwątlone oddziały i zamknij lukę świeżym odwodem."
+    },
+    "stamina": {
+      "title": "Zmęczone wojska",
+      "description": "Ten oddział ma mało wytrzymałości. Zmęczone wojska gorzej się poruszają, strzelają i walczą, a wytrzymałość wraca powoli. <walk>Maszeruj</walk> zamiast biec i daj mu odpocząć, zanim znów rzucisz go do walki."
+    },
+    "rearFire": {
+      "title": "Ogień w tyły",
+      "description": "Wróg w zasięgu stoi tyłem do tego oddziału. Ogień w tyły kosztuje go znacznie więcej organizacji, więc wykorzystaj to, zanim się odwróci."
+    },
+    "orgRadius": {
+      "title": "Promień organizacji",
+      "description": "Niebieskie koło to promień organizacji tego oddziału. Sojusznicze oddziały w jego obrębie zyskują organizację, a wrogowie ją tracą. Ten oddział ma go szczególnie silny, więc trzymaj go blisko wojsk, które go potrzebują."
+    },
+    "leaveSquare": {
+      "title": "Rozwiąż czworobok",
+      "description": "Nie widać wrogiej kawalerii. <square>Czworobok</square> ledwo się porusza i otrzymuje dodatkowe obrażenia od ognia, więc wróć do <line>linii</line> lub <column>kolumny</column>, dopóki kawaleria znów nie zagrozi."
+    },
+    "shellsVsCover": {
+      "title": "Granaty na osłony",
+      "description": "Wróg w zasięgu jest w osłonie. Granaty wybuchowe tracą na lasach, budynkach i szańcach znacznie mniej niż kule pełne, więc to działo najlepiej nadaje się na wojska w osłonie."
+    },
+    "infoPanel": {
+      "title": "Szczegóły jednostki",
+      "description": "Otwórz <info>Informacje</info> wybranej jednostki, aby zobaczyć jej broń i zasięgi, co zmienia każda formacja i każdy modyfikator, który teraz na nią działa."
+    },
+    "contestedCapture": {
+      "title": "Sporny cel",
+      "description": "W strefie tego celu stoi wrogi oddział. Dopóki obie strony mają tam wojska, zdobywanie nie postępuje, a postęp przepada. Wypchnij go lub złam, aby zająć cel."
+    },
+    "roundShotHeight": {
+      "title": "Kule pełne i stoki",
+      "description": "Wróg w zasięgu stoi wyraźnie wyżej lub niżej niż ta bateria. Kula pełna odbija się od ziemi, więc strzał pod górę lub w dół skraca jej rykoszet i osłabia każde trafienie. Ustawiaj działa na poziomie celów, gdy tylko możesz. Granaty i kartacze nie są objęte tą zasadą."
+    }
   },
   "turn": "Tura",
   "bank": "Rezerwa",
@@ -962,7 +1167,6 @@
   "artillery": "Artyleria",
   "special": "Specjalne",
   "academy": "Akademia",
-  "tutorialTips": "Wskazówki Tutorialu",
   "ammo": "Amunicja",
   "ammoConsumption": "Zużycie Amunicji",
   "allowsCharging": "Pozwala na szarżę",
@@ -1037,13 +1241,6 @@
     "damageReceived": "Otrzymane",
     "winrate": "Winrate"
   },
-  "tutorialSummary": {
-    "heading": "Podsumowanie samouczka",
-    "count": "{{seen}} z {{total}} lekcji pokazanych",
-    "description": "Każda lekcja obejmuje sytuację, którą warto poznać.",
-    "allSeen": "Zobaczyłeś wszystkie lekcje samouczka.",
-    "viewMissed": "Zobacz pominięte lekcje"
-  },
   "max": "Maksymalny",
   "noAmmoRegain": "Brak odzyskiwania amunicji",
   "flankMeleeOrgModifier": "Modyfikator org. wręcz z flanki",
@@ -1106,5 +1303,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "Twoja pierwsza bitwa",
+    "description": "Naucz się wydawać rozkazy przeciwko botowi we własnym tempie. Mapa i armie są gotowe.",
+    "startPractice": "Rozpocznij ćwiczenia",
+    "continuePractice": "Kontynuuj ćwiczenia",
+    "customize": "Dostosuj bitwę",
+    "playOnline": "Graj online"
+  },
+  "offlineSetup": {
+    "title": "Jak przygotować bitwę treningową",
+    "step1": "Wybierz, jak długo trwa bitwa i jak wiele widzisz u przeciwnika.",
+    "step2": "Wybierz scenariusz i rodzaj bitwy albo zostaw ustawienia domyślne.",
+    "step3": "Ustaw armie poniżej i stwórz bitwę. Działa na tym urządzeniu, więc możesz przerwać i wrócić."
+  },
+  "firstOrders": {
+    "title": "Twoje pierwsze rozkazy",
+    "skip": "Pomiń wskazówki",
+    "select": {
+      "mouse": "Kliknij jedną ze swoich jednostek, aby ją zaznaczyć. Oznaczona jednostka to dobry początek.",
+      "touch": "Dotknij jednej ze swoich jednostek, aby ją zaznaczyć. Oznaczona jednostka to dobry początek."
+    },
+    "deploy": {
+      "mouse": "Kliknij prawym przyciskiem wolny teren w swojej strefie rozstawienia, aby umieścić zaznaczoną jednostkę. Ustawiasz armię przed bitwą.",
+      "touch": "Dotknij wolnego terenu w swojej strefie rozstawienia, aby umieścić zaznaczoną jednostkę. Ustawiasz armię przed bitwą."
+    },
+    "deployReady": {
+      "mouse": "Jednostka ustawiona. Możesz rozstawić pozostałe albo nacisnąć Zatwierdź Rozkazy, aby rozpocząć bitwę.",
+      "touch": "Jednostka ustawiona. Możesz rozstawić pozostałe albo nacisnąć ✓, aby rozpocząć bitwę."
+    },
+    "move": {
+      "mouse": "Kliknij prawym przyciskiem wolny teren, aby wyznaczyć cel. Strzałka pokazuje planowany ruch; jednostka czeka, aż zatwierdzisz rozkazy.",
+      "touch": "Dotknij wolnego terenu, aby wyznaczyć cel. Strzałka pokazuje planowany ruch; jednostka czeka, aż zatwierdzisz rozkazy."
+    },
+    "submit": {
+      "mouse": "Ruch przygotowany. Możesz wydać kolejne rozkazy albo nacisnąć Zatwierdź Rozkazy na dole. Obie armie ruszą wtedy jednocześnie.",
+      "touch": "Ruch przygotowany. Możesz wydać kolejne rozkazy albo nacisnąć ✓ na dole. Obie armie ruszą wtedy jednocześnie."
+    }
+  }
 }

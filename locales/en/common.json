@@ -55,8 +55,6 @@
   },
   "analytics": "Analytics",
   "language": "Language",
-  "tutorial": "Tutorial",
-  "tutorials": "Tutorials",
   "play": "Play",
   "ranking": "Ranking",
   "profile": "Profile",
@@ -247,9 +245,6 @@
     "slowDescriptionPush": "One turn at a time. We notify you when it's your move.",
     "partyFastOnly": "Parties can only play live games for now."
   },
-  "skipTutorialTitle": "Skip tutorial",
-  "skipTutorialMessage": "Skip the rest of the tutorial and return to the menu? You won't be asked to complete it again.",
-  "goToTutorial": "Go to tutorial",
   "requiredInMatchmakingQueue": "Always in queue",
   "requiredScenarioBadge": "Required",
   "onlyPartyLeaderCanSearch": "Only the party leader can search for a match.",
@@ -562,10 +557,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Welcome to Lines of Battle 👋",
-    "thanks": "Thank you for joining, {{name}}!",
-    "p1": "New to <b>Lines of Battle</b>? Start with the <tutorialLink>tutorial</tutorialLink> to learn the core mechanics before your first battle."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Victory points",
+      "description": "You are falling behind on victory points. Every loss you take and every objective the enemy holds costs you points. Open the battle overview to see where the gap comes from."
+    },
+    "blockedFire": {
+      "title": "Blocked fire",
+      "description": "Your troops are blocking this battery’s shots. Clear its line of fire so it can shoot."
+    },
+    "organization": {
+      "title": "Shaken unit",
+      "description": "This unit's organization is low. It fights worse, and a unit that runs out of organization routs. Keep it out of the heaviest fire and inside a steady friendly unit's org radius until it recovers."
+    },
+    "range": {
+      "title": "Firing range",
+      "description": "Long-range shots deal less damage. Move closer or limit <autofire>autofire</autofire> to make your shots count."
+    },
+    "flanks": {
+      "title": "Flanks",
+      "description": "Flank fire deals more damage. Face the threat and protect your sides with other units."
+    },
+    "charge": {
+      "title": "Charges",
+      "description": "Frontal charges against organized troops are risky. Weaken them with fire or attack a flank."
+    },
+    "objectives": {
+      "title": "Small stars",
+      "description": "Small stars help replenish your ammo reserve. Capture them to keep your army firing."
+    },
+    "ammo": {
+      "view": "View ammo",
+      "title": "Ammunition",
+      "description": "Artillery consumes your ammo reserve, which replenishes each turn. Without ammo, it cannot fire. Adjust <autofire>autofire</autofire> to conserve ammo."
+    },
+    "running": {
+      "title": "Run deliberately",
+      "description": "For most troops, <run>running</run> spends stamina and makes them easier to break if charged afterward. <walk>Walk</walk> until you need speed or want to charge."
+    },
+    "overlap": {
+      "title": "Don't stack units",
+      "description": "Overlapping allies move slower, fight less effectively in melee, support each other less, and suffer more organization damage."
+    },
+    "terrain": {
+      "title": "Use the ground",
+      "description": "The ground under this unit is changing how it moves and fights. Woods, buildings and crops slow it down but give it cover; open ground is faster. Open <info>Info</info> to see exactly what applies."
+    },
+    "howToWin": {
+      "title": "How a battle is won",
+      "description": "The bar at the top weighs both sides' victory points. Holding objectives and inflicting losses tips it your way, and when the last turn ends, the side behind on points is beaten. Click the bar to see where the points come from."
+    },
+    "basicsSelect": {
+      "title": "Giving orders",
+      "description": "Drag a box over your units to pick them, then drag from the selection to draw where they go. Nothing moves until the turn resolves."
+    },
+    "basicsOrderTypes": {
+      "title": "Order types",
+      "description": "Every move has a pace. <walk>Walk</walk> keeps stamina, <run>Run</run> is faster but tires the unit, <fireAndAdvance>Fire and Advance</fireAndAdvance> shoots while it closes. Open the order menu to switch."
+    },
+    "basicsFormations": {
+      "title": "Formations",
+      "description": "Formation sets frontage and firepower. <column>Column</column> marches fast, <line>line</line> puts the most muskets forward, <square>square</square> guards every face when cavalry threatens a flank or the rear."
+    },
+    "basicsSubmit": {
+      "title": "Submitting the turn",
+      "description": "Orders stay queued until you <submitOrders>submit</submitOrders>. Both armies then resolve at the same time, so plan for where the enemy will be, not where they are."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Skirmishers against artillery",
+      "description": "An enemy battery is within your skirmishers' reach. Fire on its crew: skirmishers wear down unprotected guns before they can answer."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Cavalry near your skirmishers",
+      "description": "Enemy cavalry can reach your skirmishers, and they will not survive a charge in the open. <fallback>Fall back</fallback> toward cover or your own lines."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Infantry near your skirmishers",
+      "description": "Enemy infantry is closing on your skirmishers, and skirmishers are weak in melee. Pull them back before the bayonets reach them."
+    },
+    "infantryFormLine": {
+      "title": "Form line",
+      "description": "Switch these units to <line>line</line>. With enemy infantry in musket range or cavalry coming at the front, line puts the most muskets forward and stands up best to incoming volleys. Against a frontal charge, line is better than square, which would lose half its firepower."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Hold the line",
+      "description": "Enemy cavalry is charging the front of your infantry, but your infantry still has orders queued. <removeOrders>Clear</removeOrders> them so the line stands and fires instead of marching into the charge."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Form square",
+      "description": "Enemy cavalry is coming at the flank or rear of your infantry, and a line hit from the side is ridden down. Form <square>square</square> so every face has muskets out."
+    },
+    "infantryBayonetCharge": {
+      "title": "Bayonet charge",
+      "description": "Weak enemy infantry is within charge range. Form <column>column</column> and <run>run</run> into them: a bayonet charge in column breaks them on contact."
+    },
+    "infantryFallback": {
+      "title": "Withdraw this unit",
+      "description": "This unit is about to break: one more volley could rout it. Pull it out of the line now, before its rout shakes the units beside it."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Infantry against skirmishers",
+      "description": "Enemy skirmishers are close and you have no cavalry to send. Advance at a <walk>walk</walk> and force them into melee, where skirmishers are weakest."
+    },
+    "infantryVsArtillery": {
+      "title": "Infantry against artillery",
+      "description": "Enemy guns are close and nothing screens them. <run>Run</run> straight at the crew before they can turn and fire canister."
+    },
+    "infantryColumnMarch": {
+      "title": "March in column",
+      "description": "No enemy is near this unit. Switch to <column>column</column> to march faster, and form <line>line</line> again before contact."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Cavalry against weaker cavalry",
+      "description": "Enemy cavalry within charge range is shaken, and your horsemen are fresher. Charge now, before they recover."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Cavalry against equal cavalry",
+      "description": "Enemy cavalry in contact is about as steady as yours, so a charge would spend stamina without winning. Close at a <walk>walk</walk> and fight it out on even terms."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Cavalry against stronger cavalry",
+      "description": "Enemy cavalry in contact is steadier than yours, and a melee here would be lost. Break off and re-form before they press the attack."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Charge the flank",
+      "description": "The enemy infantry's flank is open, and they are no steadier than your horsemen. A charge into the side breaks them; a charge into the front does not."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Cavalry against shaken infantry",
+      "description": "This enemy infantry's organization is almost gone. One clean charge runs them down before they can rally."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Cavalry against skirmishers",
+      "description": "Enemy skirmishers are caught in the open with a clear path to your horsemen. They are weak in melee and cannot outrun a charge, so ride them down before they reach cover."
+    },
+    "cavalryVsArtillery": {
+      "title": "Cavalry against artillery",
+      "description": "Enemy guns stand with nothing screening them from your horsemen. A charge into an unprotected crew destroys the battery, but if a line of their infantry steps in between, the charge will break against it instead."
+    },
+    "cavalryPursueRouter": {
+      "title": "Pursue the routed",
+      "description": "That enemy unit is broken and running, with no support close enough to stop a chase. Pursue it with cavalry to finish it before it re-forms."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Cavalry under musket fire",
+      "description": "Your cavalry is within musket range of steady line infantry, which will wear it down. Pull back and look for shaken units or open flanks instead."
+    },
+    "enemyInfantrySquare": {
+      "title": "Enemy square",
+      "description": "Enemy infantry has formed square, with muskets on every face. Keep your cavalry away from it and look for infantry in line or column with an open flank."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Fire and advance",
+      "description": "The enemy is far enough away for this battery to keep closing while it fires. Switch it to <fireAndAdvance>Fire and Advance</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Stop to fire",
+      "description": "The enemy is close and this battery has a clear shot, but it is still moving. Stop it and turn it to face the target so <autofire>autofire</autofire> can work."
+    },
+    "artilleryCanisterRange": {
+      "title": "Close to canister range",
+      "description": "The enemy is just beyond this battery's canister range. Move a little closer and it will fire canister, which hits much harder up close."
+    },
+    "idleUnits": {
+      "title": "Units without orders",
+      "description": "Some of your units have no orders this turn. Give them one, or they will stand still while the rest of the line moves."
+    },
+    "pushObjective": {
+      "title": "Press your lead",
+      "description": "You hold the lead. Push toward the enemy objective: taking it widens the gap and leaves the enemy little room to come back."
+    },
+    "holdObjective": {
+      "title": "Guard your objective",
+      "description": "You are behind on points, and losing this objective as well would widen the gap. Keep troops on it, then look for an enemy objective or an exposed unit to win the points back."
+    },
+    "runWithoutStamina": {
+      "title": "Free to run",
+      "description": "This kind of unit does not tire, so <run>running</run> costs it nothing. On a long move with no enemy close, run it. It cannot fire right after running, and it is easy prey for a charge while it moves."
+    },
+    "routing": {
+      "title": "A unit has broken",
+      "description": "This unit is routing. A unit that has just broken drains the organization of friendly troops around it. Keep shaken units clear of it and bring up a fresh reserve to fill the gap."
+    },
+    "stamina": {
+      "title": "Tired troops",
+      "description": "This unit is low on stamina. Tired troops move, shoot and fight worse, and stamina comes back slowly. <walk>Walk</walk> instead of running, and rest it before you commit it again."
+    },
+    "rearFire": {
+      "title": "Fire into the rear",
+      "description": "An enemy in range has its back to this unit. Fire into the rear costs a unit far more organization, so make the most of it before the enemy turns."
+    },
+    "orgRadius": {
+      "title": "Org radius",
+      "description": "The blue circle is this unit's org radius. Friendly units inside it gain organization and enemies inside it lose it. This unit's is especially strong, so keep it near the troops that need it."
+    },
+    "leaveSquare": {
+      "title": "Leave the square",
+      "description": "No enemy cavalry is in sight. A <square>square</square> barely moves and takes extra damage from fire, so switch back to <line>line</line> or <column>column</column> until cavalry threatens again."
+    },
+    "shellsVsCover": {
+      "title": "Shells against cover",
+      "description": "An enemy in range is in cover. Explosive shells lose far less to woods, buildings and earthworks than round shot, so this gun is the right one to hit troops in cover."
+    },
+    "infoPanel": {
+      "title": "Unit details",
+      "description": "Open <info>Info</info> on a selected unit to see its weapons and ranges, what each formation changes, and every modifier acting on it right now."
+    },
+    "contestedCapture": {
+      "title": "Contested objective",
+      "description": "An enemy unit is inside this objective's zone. While both sides have troops there, the capture does not advance and any progress is lost. Drive it out or break it to take the objective."
+    },
+    "roundShotHeight": {
+      "title": "Round shot and slopes",
+      "description": "An enemy in range is well above or below this battery. Round shot skips along the ground, so firing up or down a slope shortens its skip and weakens each hit. Site guns level with their targets where you can. Shells and canister are not affected."
+    }
   },
   "turn": "Turn",
   "bank": "Bank",
@@ -1213,7 +1418,6 @@
   "encyclopediaNextPage": "Next page",
   "encyclopediaSearchWiki": "Search the Community Wiki for “{{query}}”",
   "encyclopediaSeeMore": "See more in the Community Wiki",
-  "tutorialTips": "Tutorial Tips",
   "ammo": "Ammo",
   "ammoConsumption": "Ammo Consumption",
   "allowsCharging": "Allows charging",
@@ -1293,13 +1497,6 @@
     "damageReceived": "Taken",
     "winrate": "Winrate"
   },
-  "tutorialSummary": {
-    "heading": "Tutorial summary",
-    "count": "{{seen}} of {{total}} lessons shown",
-    "description": "Each lesson covers a situation worth knowing.",
-    "allSeen": "You saw every lesson the tutorial has to offer.",
-    "viewMissed": "View missed lessons"
-  },
   "noAmmoRegain": "No ammo regain",
   "flankMeleeOrgModifier": "Flank melee org modifier",
   "rearCharge": "Rear charge",
@@ -1310,5 +1507,43 @@
     "message": "Your account will be scheduled for deletion in {{graceDays}} days. You can cancel any time before then by logging back in. After that, your account and personal data are permanently anonymized. Are you sure?",
     "scheduled": "Your account is scheduled for deletion in {{graceDays}} days. Log in again before then to cancel it.",
     "error": "Could not schedule account deletion. Please try again."
+  },
+  "firstSession": {
+    "title": "Your first battle",
+    "description": "Learn to give orders against the bot, at your own pace. Your map and armies are ready.",
+    "startPractice": "Start practice",
+    "continuePractice": "Continue practice",
+    "customize": "Customize battle",
+    "playOnline": "Play online"
+  },
+  "offlineSetup": {
+    "title": "Setting up a practice battle",
+    "step1": "Choose how long the battle runs and how much of the enemy you can see.",
+    "step2": "Pick a scenario and a battle type, or keep the defaults.",
+    "step3": "Set the armies below, then create the battle. It runs on this device, so you can stop and come back."
+  },
+  "firstOrders": {
+    "title": "Your first orders",
+    "skip": "Skip guidance",
+    "select": {
+      "mouse": "Click one of your units to select it. The marked unit is a good place to start.",
+      "touch": "Tap one of your units to select it. The marked unit is a good place to start."
+    },
+    "deploy": {
+      "mouse": "Right-click open ground inside your deployment zone to place the selected unit. You are arranging your army before the battle.",
+      "touch": "Tap open ground inside your deployment zone to place the selected unit. You are arranging your army before the battle."
+    },
+    "deployReady": {
+      "mouse": "Unit placed. You can arrange the rest, or press Submit orders to start the battle.",
+      "touch": "Unit placed. You can arrange the rest, or press ✓ to start the battle."
+    },
+    "move": {
+      "mouse": "Right-click open ground to set a destination. The arrow previews the movement; the unit waits for you to submit.",
+      "touch": "Tap open ground to set a destination. The arrow previews the movement; the unit waits for you to submit."
+    },
+    "submit": {
+      "mouse": "Movement prepared. You can give more orders or press Submit orders below. Both armies then move at the same time.",
+      "touch": "Movement prepared. You can give more orders or press ✓ below. Both armies then move at the same time."
+    }
   }
 }

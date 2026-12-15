@@ -18,11 +18,6 @@
   "admin": "Amministrazione",
   "analytics": "Analisi",
   "language": "Lingua",
-  "tutorial": "Tutorial",
-  "skipTutorialTitle": "Salta tutorial",
-  "skipTutorialMessage": "Saltare il resto del tutorial e tornare al menu? Non ti verrà più chiesto di completarlo.",
-  "goToTutorial": "Vai al tutorial",
-  "tutorials": "Tutorial",
   "play": "Gioca",
   "ranking": "Classifica",
   "profile": "Profilo",
@@ -420,10 +415,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Benvenuto in Lines of Battle 👋",
-    "thanks": "Grazie per esserti unito, {{name}}!",
-    "p1": "Nuovo su <b>Lines of Battle</b>? Inizia con il <tutorialLink>tutorial</tutorialLink> per imparare le meccaniche di base prima della tua prima battaglia."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Punti vittoria",
+      "description": "Stai restando indietro nei punti vittoria. Ogni perdita che subisci e ogni obiettivo tenuto dal nemico ti costa punti. Apri la panoramica della battaglia per vedere da dove nasce il distacco."
+    },
+    "blockedFire": {
+      "title": "Tiro bloccato",
+      "description": "Le tue truppe bloccano i colpi di questa batteria. Libera la sua linea di tiro perché possa sparare."
+    },
+    "organization": {
+      "title": "Unità scossa",
+      "description": "L'organizzazione di questa unità è bassa. Combatte peggio, e un'unità che esaurisce l'organizzazione va in rotta. Tienila lontana dal fuoco più intenso e dentro il raggio di organizzazione di un'unità amica salda finché non si riprende."
+    },
+    "range": {
+      "title": "Distanza di tiro",
+      "description": "I tiri da lontano infliggono meno danni. Avvicinati o limita il <autofire>fuoco automatico</autofire> per sfruttare meglio i colpi."
+    },
+    "flanks": {
+      "title": "Proteggi i fianchi",
+      "description": "Il fuoco sui fianchi causa più danni. Rivolgiti verso la minaccia e proteggi i lati con altre unità."
+    },
+    "charge": {
+      "title": "Scegli le cariche",
+      "description": "Caricare frontalmente truppe organizzate è rischioso. Indeboliscile con il fuoco o attacca un fianco."
+    },
+    "objectives": {
+      "title": "Obiettivi piccoli",
+      "description": "Le stelle piccole aiutano a rifornire la riserva di munizioni. Catturale per continuare a sparare."
+    },
+    "ammo": {
+      "view": "Vedi munizioni",
+      "title": "Munizioni",
+      "description": "L’artiglieria consuma la tua riserva di munizioni, che si ricarica ogni turno. Senza munizioni non può sparare. Regola il <autofire>fuoco automatico</autofire> per risparmiare munizioni."
+    },
+    "running": {
+      "title": "Corri con uno scopo",
+      "description": "Per la maggior parte delle truppe, <run>correre</run> consuma resistenza e le rende più facili da spezzare se subiscono poi una carica. <walk>Cammina</walk> finché non ti serve velocità o vuoi caricare."
+    },
+    "overlap": {
+      "title": "Non sovrapporre le unità",
+      "description": "Gli alleati sovrapposti si muovono più lentamente, combattono con minore efficacia in mischia, si sostengono meno e subiscono più danni all'organizzazione."
+    },
+    "terrain": {
+      "title": "Sfrutta il terreno",
+      "description": "Il terreno sotto questa unità cambia il modo in cui si muove e combatte. Boschi, edifici e coltivazioni la rallentano ma le danno copertura; il terreno aperto è più veloce. Apri <info>Info</info> per vedere esattamente cosa si applica."
+    },
+    "howToWin": {
+      "title": "Come si vince una battaglia",
+      "description": "La barra in alto pesa i punti vittoria di entrambe le parti. Tenere gli obiettivi e infliggere perdite la fa pendere dalla tua parte, e alla fine dell'ultimo turno chi è indietro nei punti è sconfitto. Fai clic sulla barra per vedere da dove vengono i punti."
+    },
+    "basicsSelect": {
+      "title": "Dare ordini",
+      "description": "Trascina un riquadro sulle tue unità per selezionarle, poi trascina dalla selezione per tracciare il loro percorso. Nulla si muove finché il turno non viene risolto."
+    },
+    "basicsOrderTypes": {
+      "title": "Tipi di ordine",
+      "description": "Ogni movimento ha un'andatura. <walk>Camminare</walk> risparmia vigore, <run>Correre</run> è più veloce ma stanca, <fireAndAdvance>Fuoco e Avanza</fireAndAdvance> spara mentre si avvicina. Apri il menu degli ordini per cambiare."
+    },
+    "basicsFormations": {
+      "title": "Formazioni",
+      "description": "La formazione decide il fronte e la potenza di fuoco. La <column>colonna</column> marcia veloce, la <line>linea</line> punta più moschetti in avanti, il <square>quadrato</square> protegge ogni lato quando la cavalleria minaccia un fianco o le spalle."
+    },
+    "basicsSubmit": {
+      "title": "Invia il turno",
+      "description": "Gli ordini restano in attesa finché non <submitOrders>invii</submitOrders> il turno. Entrambi gli eserciti si risolvono insieme, quindi prevedi dove sarà il nemico, non dov'è."
+    },
+    "idleUnits": {
+      "title": "Unità senza ordini",
+      "description": "Alcune delle tue unità non hanno ordini questo turno. Dagliene, o resteranno ferme mentre il resto della linea avanza."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Schermagliatori contro artiglieria",
+      "description": "Una batteria nemica è a portata dei tuoi schermagliatori. Fai fuoco sui serventi: gli schermagliatori logorano i cannoni senza protezione prima che possano rispondere."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Cavalleria vicino ai tuoi schermagliatori",
+      "description": "La cavalleria nemica può raggiungere i tuoi schermagliatori, che non sopravvivrebbero a una carica in campo aperto. <fallback>Ripiega</fallback> verso una copertura o verso le tue linee."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Fanteria vicino ai tuoi schermagliatori",
+      "description": "La fanteria nemica si sta avvicinando ai tuoi schermagliatori, che sono deboli in mischia. Ritirali prima che arrivino le baionette."
+    },
+    "infantryFormLine": {
+      "title": "Formare la linea",
+      "description": "Metti queste unità in <line>linea</line>. Con la fanteria nemica a portata di moschetto o la cavalleria che arriva di fronte, la linea porta avanti più moschetti e resiste meglio alle scariche. Contro una carica frontale la linea è migliore del quadrato, che perderebbe metà della sua potenza di fuoco."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Tenere la linea",
+      "description": "La cavalleria nemica carica il fronte della tua fanteria, ma la tua fanteria ha ancora ordini in coda. <removeOrders>Cancellali</removeOrders> così la linea resta ferma e spara invece di marciare incontro alla carica."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Formare il quadrato",
+      "description": "La cavalleria nemica arriva sul fianco o alle spalle della tua fanteria, e una linea colpita di lato viene travolta. Forma il <square>quadrato</square> perché ogni lato abbia i moschetti puntati."
+    },
+    "infantryBayonetCharge": {
+      "title": "Carica alla baionetta",
+      "description": "Della fanteria nemica debole è a portata di carica. Forma la <column>colonna</column> e <run>corri</run> contro di lei: una carica alla baionetta in colonna la spezza al contatto."
+    },
+    "infantryFallback": {
+      "title": "Ritirare questa unità",
+      "description": "Questa unità sta per cedere: un'altra scarica potrebbe mandarla in rotta. Toglila dalla linea adesso, prima che la sua rotta scuota le unità accanto."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Fanteria contro schermagliatori",
+      "description": "Ci sono schermagliatori nemici vicini e non hai cavalleria da mandare. Avanza <walk>al passo</walk> e costringili al corpo a corpo, dove gli schermagliatori sono più deboli."
+    },
+    "infantryVsArtillery": {
+      "title": "Fanteria contro artiglieria",
+      "description": "I cannoni nemici sono vicini e niente li protegge. <run>Corri</run> dritto sui serventi prima che possano girarsi e sparare a mitraglia."
+    },
+    "infantryColumnMarch": {
+      "title": "Marciare in colonna",
+      "description": "Non ci sono nemici vicini a questa unità. Passa alla <column>colonna</column> per marciare più veloce, e torna in <line>linea</line> prima del contatto."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Cavalleria contro cavalleria più debole",
+      "description": "La cavalleria nemica a portata di carica è scossa, e i tuoi cavalieri sono più freschi. Carica ora, prima che si riprenda."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Cavalleria contro cavalleria pari",
+      "description": "La cavalleria nemica a contatto è salda quanto la tua, quindi una carica consumerebbe resistenza senza vincere. Avvicinati <walk>al passo</walk> e combatti ad armi pari."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Cavalleria contro cavalleria più forte",
+      "description": "La cavalleria nemica a contatto è più salda della tua, e una mischia qui sarebbe persa. Sganciati e riordinati prima che incalzino con l'attacco."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Caricare il fianco",
+      "description": "Il fianco della fanteria nemica è scoperto, e non è più salda dei tuoi cavalieri. Una carica sul fianco la spezza; una carica frontale no."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Cavalleria contro fanteria scossa",
+      "description": "L'organizzazione di questa fanteria nemica è quasi esaurita. Una carica pulita la travolge prima che possa riorganizzarsi."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Cavalleria contro schermagliatori",
+      "description": "Degli schermagliatori nemici sono sorpresi allo scoperto, con la strada libera verso i tuoi cavalieri. Sono deboli in mischia e non possono sfuggire a una carica, quindi travolgili prima che raggiungano una copertura."
+    },
+    "cavalryVsArtillery": {
+      "title": "Cavalleria contro artiglieria",
+      "description": "I cannoni nemici non hanno nulla che li protegga dai tuoi cavalieri. Una carica contro serventi senza protezione distrugge la batteria, ma se una linea della loro fanteria si mette in mezzo, la carica si infrangerà contro di essa."
+    },
+    "cavalryPursueRouter": {
+      "title": "Inseguire chi fugge",
+      "description": "Quell'unità nemica è in rotta e fugge, senza supporto abbastanza vicino da fermare un inseguimento. Inseguila con la cavalleria per finirla prima che si riformi."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Cavalleria sotto il fuoco dei moschetti",
+      "description": "La tua cavalleria è a portata di moschetto di fanteria di linea salda, che la logorerà. Ritirala e cerca invece unità scosse o fianchi scoperti."
+    },
+    "enemyInfantrySquare": {
+      "title": "Quadrato nemico",
+      "description": "La fanteria nemica si è disposta in quadrato, con moschetti su ogni lato. Tieni la tua cavalleria lontana e cerca fanteria in linea o in colonna con un fianco scoperto."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Fuoco e avanza",
+      "description": "Il nemico è abbastanza lontano perché questa batteria continui ad avvicinarsi mentre spara. Passala a <fireAndAdvance>Fuoco e Avanza</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Fermarsi per sparare",
+      "description": "Il nemico è vicino e questa batteria ha un tiro libero, ma è ancora in movimento. Fermala e girala verso il bersaglio perché il <autofire>fuoco automatico</autofire> possa funzionare."
+    },
+    "artilleryCanisterRange": {
+      "title": "Quasi a tiro di mitraglia",
+      "description": "Il nemico è appena oltre la gittata a mitraglia di questa batteria. Avvicinati un po’ e sparerà a mitraglia, molto più letale da vicino."
+    },
+    "pushObjective": {
+      "title": "Sfrutta il vantaggio",
+      "description": "Sei in vantaggio. Spingi verso l'obiettivo nemico: prenderlo allarga il distacco e lascia al nemico poco margine per rimontare."
+    },
+    "holdObjective": {
+      "title": "Difendi il tuo obiettivo",
+      "description": "Sei indietro ai punti, e perdere anche questo obiettivo allargherebbe il distacco. Tieni delle truppe su di esso, poi cerca un obiettivo nemico o un'unità esposta per recuperare i punti."
+    },
+    "runWithoutStamina": {
+      "title": "Libera di correre",
+      "description": "Questo tipo di unità non si stanca, quindi <run>correre</run> non le costa nulla. In uno spostamento lungo senza nemici vicini, falla correre. Non può sparare subito dopo aver corso ed è una preda facile per una carica mentre si muove."
+    },
+    "routing": {
+      "title": "Un'unità ha ceduto",
+      "description": "Questa unità è in rotta. Un'unità che ha appena ceduto toglie organizzazione alle truppe amiche intorno a lei. Tieni lontane le unità scosse e porta avanti una riserva fresca per chiudere il varco."
+    },
+    "stamina": {
+      "title": "Truppe stanche",
+      "description": "Questa unità ha poca resistenza. Le truppe stanche si muovono, sparano e combattono peggio, e la resistenza torna lentamente. <walk>Cammina</walk> invece di correre e lasciala riposare prima di impegnarla di nuovo."
+    },
+    "rearFire": {
+      "title": "Fuoco alle spalle",
+      "description": "Un nemico a portata volta le spalle a questa unità. Il fuoco alle spalle gli costa molta più organizzazione, sfruttalo prima che si giri."
+    },
+    "orgRadius": {
+      "title": "Raggio di organizzazione",
+      "description": "Il cerchio blu è il raggio di organizzazione di questa unità. Le unità amiche al suo interno guadagnano organizzazione e i nemici la perdono. Quello di questa unità è particolarmente forte, tienila vicina alle truppe che ne hanno bisogno."
+    },
+    "leaveSquare": {
+      "title": "Sciogli il quadrato",
+      "description": "Nessuna cavalleria nemica in vista. Un <square>quadrato</square> si muove a malapena e subisce danni extra dal fuoco, torna in <line>linea</line> o in <column>colonna</column> finché la cavalleria non minaccia di nuovo."
+    },
+    "shellsVsCover": {
+      "title": "Granate contro il riparo",
+      "description": "Un nemico a portata è al riparo. Le granate esplosive perdono molto meno delle palle piene contro boschi, edifici e terrapieni, quindi questo pezzo è quello giusto per colpire truppe al riparo."
+    },
+    "infoPanel": {
+      "title": "Dettagli dell'unità",
+      "description": "Apri <info>Info</info> su un'unità selezionata per vedere armi e gittate, cosa cambia ogni formazione e ogni modificatore che agisce su di essa in questo momento."
+    },
+    "contestedCapture": {
+      "title": "Obiettivo conteso",
+      "description": "Un'unità nemica è dentro la zona di questo obiettivo. Finché entrambe le parti vi hanno truppe, la conquista non avanza e il progresso va perso. Scacciala o spezzala per prendere l'obiettivo."
+    },
+    "roundShotHeight": {
+      "title": "Palle piene e pendii",
+      "description": "Un nemico a portata è molto più in alto o più in basso di questa batteria. La palla piena rimbalza sul terreno, quindi sparare in salita o in discesa accorcia il rimbalzo e indebolisce ogni colpo. Piazza i cannoni alla stessa altezza dei bersagli quando puoi. Granate e mitraglia non sono influenzate."
+    }
   },
   "turn": "Turno",
   "bank": "Riserva",
@@ -815,7 +1020,6 @@
     "scriptedEvents": "Eventi sceneggiati"
   },
   "academy": "Accademia",
-  "tutorialTips": "Suggerimenti Tutorial",
   "ammo": "Munizioni",
   "ammoConsumption": "Consumo Munizioni",
   "allowsCharging": "Permette di caricare",
@@ -927,13 +1131,6 @@
     "iron-1": "Ferro I",
     "unranked": "Senza classifica"
   },
-  "tutorialSummary": {
-    "heading": "Riepilogo tutorial",
-    "count": "{{seen}} su {{total}} lezioni mostrate",
-    "description": "Ogni lezione tratta una situazione che vale la pena conoscere.",
-    "allSeen": "Hai visto tutte le lezioni del tutorial.",
-    "viewMissed": "Vedi lezioni mancate"
-  },
   "matchFoundModal": {
     "title": "Partita trovata!",
     "message": "La tua partita lenta è pronta.",
@@ -1014,5 +1211,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "La tua prima battaglia",
+    "description": "Impara a dare ordini contro il bot, al tuo ritmo. La mappa e gli eserciti sono pronti.",
+    "startPractice": "Inizia la pratica",
+    "continuePractice": "Continua la pratica",
+    "customize": "Personalizza battaglia",
+    "playOnline": "Gioca online"
+  },
+  "offlineSetup": {
+    "title": "Preparare una battaglia di allenamento",
+    "step1": "Scegli quanto dura la battaglia e quanto vedi del nemico.",
+    "step2": "Scegli uno scenario e un tipo di battaglia, o lascia i valori predefiniti.",
+    "step3": "Componi gli eserciti qui sotto, poi crea la battaglia. Gira su questo dispositivo, quindi puoi fermarti e riprendere."
+  },
+  "firstOrders": {
+    "title": "I tuoi primi ordini",
+    "skip": "Salta la guida",
+    "select": {
+      "mouse": "Fai clic su una delle tue unità per selezionarla. L’unità evidenziata è un buon punto di partenza.",
+      "touch": "Tocca una delle tue unità per selezionarla. L’unità evidenziata è un buon punto di partenza."
+    },
+    "deploy": {
+      "mouse": "Fai clic destro sul terreno libero nella tua zona di schieramento per posizionare l’unità selezionata. Stai disponendo l’esercito prima della battaglia.",
+      "touch": "Tocca il terreno libero nella tua zona di schieramento per posizionare l’unità selezionata. Stai disponendo l’esercito prima della battaglia."
+    },
+    "deployReady": {
+      "mouse": "Unità posizionata. Puoi disporre le altre o premere Invia ordini per iniziare la battaglia.",
+      "touch": "Unità posizionata. Puoi disporre le altre o premere ✓ per iniziare la battaglia."
+    },
+    "move": {
+      "mouse": "Fai clic destro sul terreno libero per fissare una destinazione. La freccia mostra il movimento in anteprima; l’unità aspetta che tu invii gli ordini.",
+      "touch": "Tocca il terreno libero per fissare una destinazione. La freccia mostra il movimento in anteprima; l’unità aspetta che tu invii gli ordini."
+    },
+    "submit": {
+      "mouse": "Movimento preparato. Puoi dare altri ordini o premere Invia ordini in basso. I due eserciti si muovono poi nello stesso momento.",
+      "touch": "Movimento preparato. Puoi dare altri ordini o premere ✓ in basso. I due eserciti si muovono poi nello stesso momento."
+    }
+  }
 }
