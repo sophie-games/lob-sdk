@@ -13,14 +13,11 @@
   "rotateCamera": "Pivoter",
   "skip": "Passer",
   "home": "Menu",
+  "homeExploreGuide": "Chaque unité, ordre, terrain et formation",
+  "lobopedia": "LoBopedia",
   "admin": "Administration",
   "analytics": "Analytique",
   "language": "Langue",
-  "tutorial": "Tutoriel",
-  "skipTutorialTitle": "Passer le tutoriel",
-  "skipTutorialMessage": "Passer le reste du tutoriel et revenir au menu ? Il ne vous sera plus demandé de le terminer.",
-  "goToTutorial": "Aller au tutoriel",
-  "tutorials": "Tutoriels",
   "play": "Jouer",
   "ranking": "Classement",
   "history": "Historique",
@@ -407,10 +404,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Bienvenue sur Lines of Battle 👋",
-    "thanks": "Merci de nous joindre, {{name}}!",
-    "p1": "Nouveau sur <b>Lines of Battle</b> ? Commencez par le <tutorialLink>tutoriel</tutorialLink> pour apprendre les mécaniques de base avant votre première bataille."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Points de victoire",
+      "description": "Vous prenez du retard aux points de victoire. Ouvrez le résumé de la bataille pour voir d'où vient l'écart."
+    },
+    "blockedFire": {
+      "title": "Tir bloqué",
+      "description": "Vos troupes bloquent les tirs de cette batterie."
+    },
+    "organization": {
+      "title": "Unité ébranlée",
+      "description": "L'organisation de cette unité est basse. Elle combat moins bien, et une unité qui n'a plus d'organisation se débande."
+    },
+    "range": {
+      "title": "Portée de tir",
+      "description": "Les tirs lointains infligent moins de dégâts. Rapprochez-vous ou limitez le <autofire>tir automatique</autofire> pour mieux tirer."
+    },
+    "flanks": {
+      "title": "Protégez vos flancs",
+      "description": "Les tirs de flanc infligent plus de dégâts. Faites face à la menace et protégez vos côtés avec d’autres unités."
+    },
+    "charge": {
+      "title": "Choisissez vos charges",
+      "description": "Charger de front des troupes organisées est risqué. Affaiblissez-les par le feu ou attaquez un flanc."
+    },
+    "objectives": {
+      "title": "Petits objectifs",
+      "description": "Les petites étoiles aident à reconstituer votre réserve de munitions. Capturez-les pour continuer à tirer."
+    },
+    "ammo": {
+      "view": "Voir les munitions",
+      "title": "Munitions",
+      "description": "L’artillerie consomme votre réserve de munitions, qui se reconstitue chaque tour. Réglez le <autofire>tir automatique</autofire> pour économiser les munitions."
+    },
+    "running": {
+      "title": "Courez à bon escient",
+      "description": "Pour la plupart des troupes, <run>courir</run> consomme de l'endurance et les rend plus faciles à briser si elles subissent ensuite une charge."
+    },
+    "overlap": {
+      "title": "N'empilez pas les unités",
+      "description": "Les alliés qui se chevauchent se déplacent plus lentement, combattent moins efficacement au corps à corps, se soutiennent moins et subissent davantage de dégâts d'organisation."
+    },
+    "terrain": {
+      "title": "Utilisez le terrain",
+      "description": "Les bois, les bâtiments et les cultures la ralentissent mais lui offrent un couvert ; le terrain dégagé est plus rapide."
+    },
+    "howToWin": {
+      "title": "Comment gagner une bataille",
+      "description": "Prenez des objectifs et infligez des pertes. Celui qui a le moins de points à la fin perd."
+    },
+    "basicsSelect": {
+      "title": "Donner des ordres",
+      "description": "Rien ne bouge avant la résolution du tour."
+    },
+    "basicsOrderTypes": {
+      "title": "Types d'ordre",
+      "description": "<walk>Marcher</walk> préserve l'endurance, <run>Courir</run> est plus rapide mais fatigue, <fireAndAdvance>Tirer en avançant</fireAndAdvance> tire en se rapprochant."
+    },
+    "basicsFormations": {
+      "title": "Formations",
+      "description": "La <column>colonne</column> marche vite, la <line>ligne</line> présente le plus de mousquets, le <square>carré</square> protège chaque face quand la cavalerie menace un flanc ou l'arrière."
+    },
+    "basicsSubmit": {
+      "title": "Valider le tour",
+      "description": "Les deux armées se résolvent en même temps : anticipez où sera l'ennemi, pas où il est."
+    },
+    "idleUnits": {
+      "title": "Unités sans ordres",
+      "description": "Certaines de vos unités n'ont pas d'ordres ce tour-ci."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Tirailleurs contre artillerie",
+      "description": "Tirez sur ses servants : les tirailleurs usent les pièces sans protection avant qu'elles puissent répondre."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Cavalerie près de vos tirailleurs",
+      "description": "<fallback>Reculez</fallback> vers un couvert ou vers vos propres lignes."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Infanterie près de vos tirailleurs",
+      "description": "Repliez-les avant que les baïonnettes ne les atteignent."
+    },
+    "infantryFormLine": {
+      "title": "Former la ligne",
+      "description": "Passez ces unités en <line>ligne</line>."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Tenir la ligne",
+      "description": "La cavalerie charge votre front. <removeOrders>Effacez</removeOrders> les ordres de cette unité pour qu’elle tienne et tire."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Former le carré",
+      "description": "Formez le <square>carré</square> pour présenter des mousquets sur chaque face."
+    },
+    "infantryBayonetCharge": {
+      "title": "Charge à la baïonnette",
+      "description": "Formez la <column>colonne</column> et <run>courez</run> sur elle : une charge à la baïonnette en colonne la brise au contact."
+    },
+    "infantryFallback": {
+      "title": "Retirer cette unité",
+      "description": "Retirez-la de la ligne maintenant, avant que sa déroute n'ébranle les unités voisines."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Infanterie contre tirailleurs",
+      "description": "Avancez <walk>au pas</walk> et forcez-les au corps à corps, là où les tirailleurs sont le plus faibles."
+    },
+    "infantryVsArtillery": {
+      "title": "Infanterie contre artillerie",
+      "description": "<run>Courez</run> droit sur les servants avant qu'ils puissent pivoter et tirer à mitraille."
+    },
+    "infantryColumnMarch": {
+      "title": "Marcher en colonne",
+      "description": "Passez en <column>colonne</column> pour marcher plus vite, et reformez la <line>ligne</line> avant le contact."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Cavalerie contre cavalerie plus faible",
+      "description": "Chargez maintenant, avant qu'elle ne se reprenne."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Cavalerie contre cavalerie égale",
+      "description": "Approchez <walk>au pas</walk> et battez-vous à armes égales."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Cavalerie contre cavalerie plus forte",
+      "description": "Rompez le contact et reformez-vous avant qu'elle ne pousse son attaque."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Charger le flanc",
+      "description": "Une charge de flanc la brise ; une charge de front, non."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Cavalerie contre infanterie ébranlée",
+      "description": "Une seule charge nette la balaie avant qu'elle puisse se rallier."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Cavalerie contre tirailleurs",
+      "description": "Ils sont faibles au corps à corps et ne peuvent pas distancer une charge : sabrez-les avant qu'ils n'atteignent un couvert."
+    },
+    "cavalryVsArtillery": {
+      "title": "Cavalerie contre artillerie",
+      "description": "Une charge sur des servants sans protection détruit la batterie, mais si une ligne de leur infanterie s'interpose, c'est contre elle que la charge se brisera."
+    },
+    "cavalryPursueRouter": {
+      "title": "Poursuivre les fuyards",
+      "description": "Poursuivez-la avec de la cavalerie pour l'achever avant qu'elle ne se reforme."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Cavalerie sous le feu des mousquets",
+      "description": "Repliez-vous et cherchez plutôt des unités ébranlées ou des flancs découverts."
+    },
+    "enemyInfantrySquare": {
+      "title": "Carré ennemi",
+      "description": "Tenez votre cavalerie à distance et cherchez de l'infanterie en ligne ou en colonne avec un flanc découvert."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Tirer en avançant",
+      "description": "Passez-la en <fireAndAdvance>Tirer en avançant</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "S'arrêter pour tirer",
+      "description": "Arrêtez-la et tournez-la face à la cible pour que le <autofire>tir automatique</autofire> puisse agir."
+    },
+    "artilleryCanisterRange": {
+      "title": "Presque à portée de mitraille",
+      "description": "Rapprochez-vous un peu et elle tirera à mitraille, bien plus meurtrière de près."
+    },
+    "pushObjective": {
+      "title": "Exploitez votre avance",
+      "description": "Poussez vers l'objectif ennemi : le prendre creuse l'écart et laisse peu de chances à l'ennemi de revenir."
+    },
+    "holdObjective": {
+      "title": "Gardez votre objectif",
+      "description": "Laissez des troupes dessus, puis cherchez un objectif ennemi ou une unité exposée pour regagner des points."
+    },
+    "runWithoutStamina": {
+      "title": "Libre de courir",
+      "description": "Ce type d'unité ne se fatigue pas, donc <run>courir</run> ne lui coûte rien."
+    },
+    "routing": {
+      "title": "Une unité a rompu",
+      "description": "Éloignez-en les unités ébranlées et amenez une réserve fraîche pour combler le trou."
+    },
+    "stamina": {
+      "title": "Troupes fatiguées",
+      "description": "<walk>Marchez</walk> au lieu de courir et laissez-la se reposer avant de l'engager à nouveau."
+    },
+    "rearFire": {
+      "title": "Feu dans le dos",
+      "description": "Le feu dans le dos lui coûte bien plus d'organisation, profitez-en avant qu'il ne se retourne."
+    },
+    "orgRadius": {
+      "title": "Rayon d'organisation",
+      "description": "Le cercle bleu est le rayon d'organisation de cette unité. Les unités alliées à l'intérieur gagnent de l'organisation et les ennemis en perdent."
+    },
+    "leaveSquare": {
+      "title": "Quittez le carré",
+      "description": "Un <square>carré</square> bouge à peine et subit des dégâts supplémentaires du feu, repassez en <line>ligne</line> ou en <column>colonne</column> jusqu'à ce que la cavalerie menace à nouveau."
+    },
+    "shellsVsCover": {
+      "title": "Obus contre couvert",
+      "description": "Les obus explosifs perdent bien moins que les boulets contre les bois, les bâtiments et les ouvrages de terre, cette pièce est donc la bonne pour frapper des troupes à couvert."
+    },
+    "infoPanel": {
+      "title": "Détails de l'unité",
+      "description": "Ouvrez <info>Infos</info> sur une unité sélectionnée pour voir ses armes et portées, ce que change chaque formation et chaque modificateur qui agit sur elle en ce moment."
+    },
+    "contestedCapture": {
+      "title": "Objectif disputé",
+      "description": "Tant que les deux camps y ont des troupes, la capture n'avance pas et la progression est perdue."
+    },
+    "roundShotHeight": {
+      "title": "Boulets et pentes",
+      "description": "Le boulet ricoche sur le sol, donc tirer en montée ou en descente raccourcit son ricochet et affaiblit chaque impact."
+    }
   },
   "turn": "Tour",
   "bank": "Réserve",
@@ -825,10 +1032,6 @@
     "scriptedEvents": "Événements scénarisés"
   },
   "academy": "Académie",
-  "encyclopedia": "Encyclopédie",
-  "tutorialTips": "Conseils du Tutoriel",
-  "loadingScreenTips": "Conseils d'Écran de Chargement",
-  "gameConstants": "Constantes du Jeu",
   "ammo": "Munitions",
   "ammoConsumption": "Consommation de Munitions",
   "allowsCharging": "Permet de charger",
@@ -940,13 +1143,6 @@
     "iron-1": "Fer I",
     "unranked": "Non classé"
   },
-  "tutorialSummary": {
-    "heading": "Résumé du tutoriel",
-    "count": "{{seen}} leçons sur {{total}} affichées",
-    "description": "Chaque leçon couvre une situation qui vaut la peine d'être connue.",
-    "allSeen": "Tu as vu toutes les leçons du tutoriel.",
-    "viewMissed": "Voir les leçons manquées"
-  },
   "matchFoundModal": {
     "title": "Partie trouvée !",
     "message": "Ta partie lente est prête.",
@@ -1025,5 +1221,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "Votre première bataille",
+    "description": "Apprenez à donner des ordres contre le bot, à votre rythme.",
+    "startPractice": "Commencer l’entraînement",
+    "continuePractice": "Reprendre l’entraînement",
+    "customize": "Personnaliser la bataille",
+    "playOnline": "Jouer en ligne"
+  },
+  "offlineSetup": {
+    "title": "Préparer une bataille d'entraînement",
+    "step1": "Choisissez la durée de la bataille et ce que vous voyez de l'ennemi.",
+    "step2": "Choisissez un scénario et un type de bataille, ou gardez les valeurs par défaut.",
+    "step3": "Composez les armées ci-dessous, puis créez la bataille."
+  },
+  "firstOrders": {
+    "title": "Vos premiers ordres",
+    "skip": "Passer l’aide",
+    "select": {
+      "mouse": "Cliquez sur l’une de vos unités pour la sélectionner.",
+      "touch": "Touchez l’une de vos unités pour la sélectionner."
+    },
+    "deploy": {
+      "mouse": "Faites un clic droit sur un terrain libre de votre zone de déploiement pour placer l’unité sélectionnée.",
+      "touch": "Touchez un terrain libre de votre zone de déploiement pour placer l’unité sélectionnée."
+    },
+    "deployReady": {
+      "mouse": "Vous pouvez disposer les autres ou appuyer sur ✓ pour commencer la bataille.",
+      "touch": "Vous pouvez disposer les autres ou appuyer sur ✓ pour commencer la bataille."
+    },
+    "move": {
+      "mouse": "Faites un clic droit sur un terrain libre pour fixer une destination.",
+      "touch": "Touchez un terrain libre pour fixer une destination."
+    },
+    "submit": {
+      "mouse": "Vous pouvez donner d’autres ordres ou appuyer sur ✓ en bas.",
+      "touch": "Vous pouvez donner d’autres ordres ou appuyer sur ✓ en bas."
+    }
+  }
 }

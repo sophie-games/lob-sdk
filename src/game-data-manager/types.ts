@@ -709,13 +709,6 @@ export interface AllyCollisionRule {
   maxOrgRadiusModifier: number;
 }
 
-export interface TutorialRule {
-  /**
-   * Single tutorial scenario for the era. `null` means the era has no tutorial.
-   */
-  scenario: ScenarioName | null;
-}
-
 export interface OrganizationRule {
   /** Speed modifier applied based on organization level */
   speedModifier: number;
@@ -802,7 +795,6 @@ export interface GameRules {
   objectives: ObjectivesRule;
   organization: OrganizationRule;
   allyCollision?: AllyCollisionRule;
-  tutorial?: TutorialRule;
 }
 
 export interface UnitSkin {

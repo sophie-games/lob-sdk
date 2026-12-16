@@ -21,6 +21,7 @@
   "homeCheckRanking": "See the leaderboard",
   "homeBuildArmies": "Build your armies",
   "homeWatchBattles": "Finished games and replays",
+  "homeExploreGuide": "Every unit, order, terrain and formation",
   "homeDiscordPrompt": "Let other players find you after a battle.",
   "homeBattles": {
     "title": "Your battles",
@@ -54,8 +55,6 @@
   },
   "analytics": "Analytics",
   "language": "Language",
-  "tutorial": "Tutorial",
-  "tutorials": "Tutorials",
   "play": "Play",
   "ranking": "Ranking",
   "profile": "Profile",
@@ -170,7 +169,7 @@
   "armyCompositions": "Army Compositions",
   "account": "Account",
   "scenarioEditor": "Scenario Editor",
-  "wiki": "Wiki",
+  "wiki": "Community Wiki",
   "gameCard": {
     "title": "Game {{id}}",
     "turn": "Turn {{turnNumber}}/{{maxTurn}}"
@@ -246,9 +245,6 @@
     "slowDescriptionPush": "One turn at a time. We notify you when it's your move.",
     "partyFastOnly": "Parties can only play live games for now."
   },
-  "skipTutorialTitle": "Skip tutorial",
-  "skipTutorialMessage": "Skip the rest of the tutorial and return to the menu? You won't be asked to complete it again.",
-  "goToTutorial": "Go to tutorial",
   "requiredInMatchmakingQueue": "Always in queue",
   "requiredScenarioBadge": "Required",
   "onlyPartyLeaderCanSearch": "Only the party leader can search for a match.",
@@ -561,10 +557,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Welcome to Lines of Battle 👋",
-    "thanks": "Thank you for joining, {{name}}!",
-    "p1": "New to <b>Lines of Battle</b>? Start with the <tutorialLink>tutorial</tutorialLink> to learn the core mechanics before your first battle."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Victory points",
+      "description": "You're behind on points. Open the battle overview to see why."
+    },
+    "blockedFire": {
+      "title": "Blocked fire",
+      "description": "Your own troops are in this battery's way."
+    },
+    "organization": {
+      "title": "Shaken unit",
+      "description": "This unit's organization is low. At zero it routs."
+    },
+    "range": {
+      "title": "Firing range",
+      "description": "Long shots do less damage. Get closer or shorten <autofire>autofire</autofire>."
+    },
+    "flanks": {
+      "title": "Flanks",
+      "description": "Fire into the side hurts more. Face the threat and cover your flanks."
+    },
+    "charge": {
+      "title": "Charges",
+      "description": "Charging steady troops head-on is risky. Shoot them first or hit the side."
+    },
+    "objectives": {
+      "title": "Small stars",
+      "description": "Small stars refill your ammo reserve."
+    },
+    "ammo": {
+      "view": "View ammo",
+      "title": "Ammunition",
+      "description": "Artillery uses up your ammo reserve. Shorten <autofire>autofire</autofire> to save it."
+    },
+    "running": {
+      "title": "Run deliberately",
+      "description": "<run>Running</run> tires most troops and makes them easier to break in a charge."
+    },
+    "overlap": {
+      "title": "Don't stack units",
+      "description": "Units on top of each other move slower and fight worse."
+    },
+    "terrain": {
+      "title": "Use the ground",
+      "description": "Woods, buildings and crops slow this unit down but give it cover."
+    },
+    "howToWin": {
+      "title": "How a battle is won",
+      "description": "Take objectives and cause losses. Whoever has fewer points at the end loses."
+    },
+    "basicsSelect": {
+      "title": "Giving orders",
+      "description": "Nothing moves until you end the turn."
+    },
+    "basicsOrderTypes": {
+      "title": "Order types",
+      "description": "<walk>Walk</walk> saves stamina, <run>Run</run> is faster, <fireAndAdvance>Fire and Advance</fireAndAdvance> shoots on the way."
+    },
+    "basicsFormations": {
+      "title": "Formations",
+      "description": "<column>Column</column> moves fast, <line>line</line> shoots best, <square>square</square> stops cavalry."
+    },
+    "basicsSubmit": {
+      "title": "Submitting the turn",
+      "description": "Both armies move at once. Aim for where the enemy will be."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Skirmishers against artillery",
+      "description": "Shoot the gun crews. Skirmishers beat unprotected guns."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Cavalry near your skirmishers",
+      "description": "<fallback>Fall back</fallback> to cover or your own lines."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Infantry near your skirmishers",
+      "description": "Pull them back. Skirmishers lose in melee."
+    },
+    "infantryFormLine": {
+      "title": "Form line",
+      "description": "Switch these units to <line>line</line>."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Hold the line",
+      "description": "Cavalry is charging your front. <removeOrders>Clear</removeOrders> this unit's orders so it stands and fires."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Form square",
+      "description": "Cavalry is coming at your side. Form <square>square</square>."
+    },
+    "infantryBayonetCharge": {
+      "title": "Bayonet charge",
+      "description": "Form <column>column</column> and <run>run</run> into them. They'll break."
+    },
+    "infantryFallback": {
+      "title": "Withdraw this unit",
+      "description": "This unit is about to break. Pull it out now."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Infantry against skirmishers",
+      "description": "<walk>Walk</walk> into them. Skirmishers are weak in melee."
+    },
+    "infantryVsArtillery": {
+      "title": "Infantry against artillery",
+      "description": "<run>Run</run> at the guns before they fire canister."
+    },
+    "infantryColumnMarch": {
+      "title": "March in column",
+      "description": "March in <column>column</column>, then form <line>line</line> before contact."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Cavalry against weaker cavalry",
+      "description": "Charge now, before they recover."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Cavalry against equal cavalry",
+      "description": "It's an even fight. <walk>Walk</walk> in and save your stamina."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Cavalry against stronger cavalry",
+      "description": "You'd lose this one. Pull back."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Charge the flank",
+      "description": "Their side is open. Charge it, not the front."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Cavalry against shaken infantry",
+      "description": "They're about to break. Charge them."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Cavalry against skirmishers",
+      "description": "Ride them down before they reach cover."
+    },
+    "cavalryVsArtillery": {
+      "title": "Cavalry against artillery",
+      "description": "Nobody is guarding these guns. Charge them."
+    },
+    "cavalryPursueRouter": {
+      "title": "Pursue the routed",
+      "description": "Chase it down before it recovers."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Cavalry under musket fire",
+      "description": "Pull back and look for an open flank."
+    },
+    "enemyInfantrySquare": {
+      "title": "Enemy square",
+      "description": "Keep your cavalry away from squares."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Fire and advance",
+      "description": "Switch it to <fireAndAdvance>Fire and Advance</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Stop to fire",
+      "description": "Stop and turn this battery to the enemy so <autofire>autofire</autofire> can work."
+    },
+    "artilleryCanisterRange": {
+      "title": "Close to canister range",
+      "description": "Move a bit closer to fire canister. It hits much harder."
+    },
+    "idleUnits": {
+      "title": "Units without orders",
+      "description": "Some of your units have no orders this turn."
+    },
+    "pushObjective": {
+      "title": "Press your lead",
+      "description": "You're ahead. Go for the enemy objective."
+    },
+    "holdObjective": {
+      "title": "Guard your objective",
+      "description": "You're behind. Don't lose this one too."
+    },
+    "runWithoutStamina": {
+      "title": "Free to run",
+      "description": "This unit never tires, so <run>run</run> it."
+    },
+    "routing": {
+      "title": "A unit has broken",
+      "description": "Keep other units away from it, or they may break too."
+    },
+    "stamina": {
+      "title": "Tired troops",
+      "description": "This unit is tired. <walk>Walk</walk> or let it rest."
+    },
+    "rearFire": {
+      "title": "Fire into the rear",
+      "description": "An enemy has its back to this unit. Shoot it."
+    },
+    "orgRadius": {
+      "title": "Org radius",
+      "description": "Friendly units inside the blue circle gain organization. Enemies lose it."
+    },
+    "leaveSquare": {
+      "title": "Leave the square",
+      "description": "No cavalry around. Leave the <square>square</square> for <line>line</line> or <column>column</column>."
+    },
+    "shellsVsCover": {
+      "title": "Shells against cover",
+      "description": "Shells hit troops in cover harder than round shot does."
+    },
+    "infoPanel": {
+      "title": "Unit details",
+      "description": "Open <info>Info</info> to see this unit's weapons, ranges and modifiers."
+    },
+    "contestedCapture": {
+      "title": "Contested objective",
+      "description": "You can't capture it while enemy troops are inside."
+    },
+    "roundShotHeight": {
+      "title": "Round shot and slopes",
+      "description": "Round shot is weaker up or down a slope."
+    }
   },
   "turn": "Turn",
   "bank": "Bank",
@@ -1195,10 +1401,23 @@
   "artillery": "Artillery",
   "special": "Special",
   "academy": "Academy",
-  "encyclopedia": "Encyclopedia",
-  "tutorialTips": "Tutorial Tips",
-  "loadingScreenTips": "Loading Screen Tips",
-  "gameConstants": "Game Constants",
+  "lobopedia": "LoBopedia",
+  "lobopediaSubtitle": "The field guide to Lines of Battle, straight from the game data",
+  "encyclopediaUnitCount_one": "{{count}} unit",
+  "encyclopediaUnitCount_other": "{{count}} units",
+  "encyclopediaSearchPlaceholder": "Search the LoBopedia",
+  "encyclopediaSearchResults": "Search: {{query}}",
+  "encyclopediaNoResults": "No unit matches “{{query}}”.",
+  "encyclopediaTopic": {
+    "units": "Units",
+    "orders": "Orders",
+    "terrain": "Terrain",
+    "formations": "Formations"
+  },
+  "encyclopediaPreviousPage": "Previous page",
+  "encyclopediaNextPage": "Next page",
+  "encyclopediaSearchWiki": "Search the Community Wiki for “{{query}}”",
+  "encyclopediaSeeMore": "See more in the Community Wiki",
   "ammo": "Ammo",
   "ammoConsumption": "Ammo Consumption",
   "allowsCharging": "Allows charging",
@@ -1278,13 +1497,6 @@
     "damageReceived": "Taken",
     "winrate": "Winrate"
   },
-  "tutorialSummary": {
-    "heading": "Tutorial summary",
-    "count": "{{seen}} of {{total}} lessons shown",
-    "description": "Each lesson covers a situation worth knowing.",
-    "allSeen": "You saw every lesson the tutorial has to offer.",
-    "viewMissed": "View missed lessons"
-  },
   "noAmmoRegain": "No ammo regain",
   "flankMeleeOrgModifier": "Flank melee org modifier",
   "rearCharge": "Rear charge",
@@ -1295,5 +1507,43 @@
     "message": "Your account will be scheduled for deletion in {{graceDays}} days. You can cancel any time before then by logging back in. After that, your account and personal data are permanently anonymized. Are you sure?",
     "scheduled": "Your account is scheduled for deletion in {{graceDays}} days. Log in again before then to cancel it.",
     "error": "Could not schedule account deletion. Please try again."
+  },
+  "firstSession": {
+    "title": "Your first battle",
+    "description": "Learn to give orders against the bot.",
+    "startPractice": "Start practice",
+    "continuePractice": "Continue practice",
+    "customize": "Customize battle",
+    "playOnline": "Play online"
+  },
+  "offlineSetup": {
+    "title": "How to set up a battle",
+    "step1": "Pick the length and the fog of war.",
+    "step2": "Pick a scenario and a battle type.",
+    "step3": "Set the armies, then create the battle."
+  },
+  "firstOrders": {
+    "title": "Your first orders",
+    "skip": "Skip guidance",
+    "select": {
+      "mouse": "Click the marked unit to select it.",
+      "touch": "Tap the marked unit to select it."
+    },
+    "deploy": {
+      "mouse": "Right-click inside your zone to place it.",
+      "touch": "Tap inside your zone to place it."
+    },
+    "deployReady": {
+      "mouse": "Place the rest, or press ✓ to start.",
+      "touch": "Place the rest, or press ✓ to start."
+    },
+    "move": {
+      "mouse": "Right-click where you want it to go.",
+      "touch": "Tap where you want it to go."
+    },
+    "submit": {
+      "mouse": "Give more orders, or press ✓ to end the turn.",
+      "touch": "Give more orders, or press ✓ to end the turn."
+    }
   }
 }

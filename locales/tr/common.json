@@ -13,14 +13,11 @@
   "rotateCamera": "Döndür",
   "skip": "Atla",
   "home": "Ana Sayfa",
+  "homeExploreGuide": "Her birlik, emir, arazi ve düzen",
+  "lobopedia": "LoBopedia",
   "admin": "Yönetici",
   "analytics": "Analitik",
   "language": "Dil",
-  "tutorial": "Eğitim",
-  "skipTutorialTitle": "Eğitimi atla",
-  "skipTutorialMessage": "Eğitimin geri kalanını atlayıp menüye dönmek ister misin? Tamamlaman tekrar istenmeyecek.",
-  "goToTutorial": "Eğitime git",
-  "tutorials": "Öğreticiler",
   "play": "Oyna",
   "ranking": "Sıralama",
   "profile": "Profil",
@@ -418,10 +415,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Savaş Çizgilerine Hoş Geldiniz 👋",
-    "thanks": "Katıldığınız için teşekkürler, {{name}}!",
-    "p1": "<b>Lines of Battle</b>'da yeni misin? İlk savaşından önce temel mekanikleri öğrenmek için <tutorialLink>eğitimle</tutorialLink> başla."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Zafer puanları",
+      "description": "Zafer puanlarında geride kalıyorsun. Farkın nereden geldiğini görmek için savaş genel bakış ekranını aç."
+    },
+    "blockedFire": {
+      "title": "Atış engellendi",
+      "description": "Askerlerin bu bataryanın atışlarını engelliyor."
+    },
+    "organization": {
+      "title": "Sarsılmış birlik",
+      "description": "Bu birliğin organizasyonu düşük. Daha kötü savaşır ve organizasyonu tükenen bir birlik bozguna uğrar."
+    },
+    "range": {
+      "title": "Atış mesafesi",
+      "description": "Uzak atışlar daha az hasar verir. Yaklaş veya daha etkili atışlar için <autofire>otomatik ateşi</autofire> sınırla."
+    },
+    "flanks": {
+      "title": "Kanatlarını koru",
+      "description": "Yandan gelen ateş daha çok hasar verir. Tehdide dön ve yanlarını diğer birliklerle koru."
+    },
+    "charge": {
+      "title": "Hücumlarını seç",
+      "description": "Düzenli birliklere önden hücum risklidir. Ateşle zayıflat veya bir kanada saldır."
+    },
+    "objectives": {
+      "title": "Küçük hedefler",
+      "description": "Küçük yıldızlar mühimmat rezervini yenilemeye yardım eder. Ordunun ateşi sürdürmesi için onları ele geçir."
+    },
+    "ammo": {
+      "view": "Mühimmatı gör",
+      "title": "Mühimmat",
+      "description": "Topçu, her tur yenilenen mühimmat rezervini tüketir. Mühimmat tasarrufu için <autofire>otomatik ateşi</autofire> ayarla."
+    },
+    "running": {
+      "title": "Amaca yönelik koş",
+      "description": "Çoğu birlikte <run>koşmak</run> dayanıklılık harcar ve ardından bir hücuma uğrarlarsa daha kolay bozulmalarına yol açar."
+    },
+    "overlap": {
+      "title": "Birlikleri üst üste bindirme",
+      "description": "Üst üste binen müttefikler daha yavaş hareket eder, yakın dövüşte daha az etkili savaşır, birbirini daha az destekler ve daha fazla organizasyon hasarı alır."
+    },
+    "terrain": {
+      "title": "Araziyi kullan",
+      "description": "Ormanlar, binalar ve ekinler onu yavaşlatır ama siper sağlar; açık arazi daha hızlıdır."
+    },
+    "howToWin": {
+      "title": "Bir savaş nasıl kazanılır",
+      "description": "Hedefleri ele geçir ve kayıp verdir. Sonda puanı az olan kaybeder."
+    },
+    "basicsSelect": {
+      "title": "Emir vermek",
+      "description": "Tur çözülene kadar hiçbir şey hareket etmez."
+    },
+    "basicsOrderTypes": {
+      "title": "Emir türleri",
+      "description": "<walk>Yürüyüş</walk> dayanıklılığı korur, <run>Koşu</run> daha hızlıdır ama yorar, <fireAndAdvance>Ateş ve İlerle</fireAndAdvance> yaklaşırken ateş eder."
+    },
+    "basicsFormations": {
+      "title": "Düzenler",
+      "description": "<column>Kol</column> hızlı yürür, <line>hat</line> en çok tüfeği öne çıkarır, <square>kare</square> süvari bir kanadı ya da arkayı tehdit ettiğinde her yönü korur."
+    },
+    "basicsSubmit": {
+      "title": "Turu gönderme",
+      "description": "İki ordu aynı anda çözülür, bu yüzden düşmanın nerede olacağını planlayın, nerede olduğunu değil."
+    },
+    "idleUnits": {
+      "title": "Emirsiz birlikler",
+      "description": "Bazı birlikleriniz bu turda emir almadı."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Avcı piyade topçuya karşı",
+      "description": "Mürettebatına ateş aç: avcı erleri korumasız topları onlar karşılık veremeden yıpratır."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Avcı piyadenizin yakınında süvari",
+      "description": "Sipere ya da kendi hatlarına doğru <fallback>geri çekil</fallback>."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Avcı piyadenizin yakınında piyade",
+      "description": "Süngüler onlara ulaşmadan onları geri çek."
+    },
+    "infantryFormLine": {
+      "title": "Hat düzenine geç",
+      "description": "Bu birlikleri <line>hat</line> düzenine geçir."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Hattı koru",
+      "description": "Süvari cephene hücum ediyor. Bu birliğin emirlerini <removeOrders>temizle</removeOrders>, dursun ve ateş etsin."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Kare düzenine geç",
+      "description": "Her yüzde tüfekler dışarı baksın diye <square>kare</square> düzenine geç."
+    },
+    "infantryBayonetCharge": {
+      "title": "Süngü hücumu",
+      "description": "<column>Kol</column> düzenine geç ve üzerlerine <run>koş</run>: kol düzeninde bir süngü hücumu onları temas anında kırar."
+    },
+    "infantryFallback": {
+      "title": "Bu birliği geri çek",
+      "description": "Bozgunu yanındaki birlikleri sarsmadan önce onu şimdi hattan çek."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Piyade avcı piyadeye karşı",
+      "description": "<walk>Yürüyerek</walk> ilerle ve onları avcı erlerinin en zayıf olduğu yakın dövüşe zorla."
+    },
+    "infantryVsArtillery": {
+      "title": "Piyade topçuya karşı",
+      "description": "Dönüp misket ateşi açamadan mürettebatın üzerine doğrudan <run>koş</run>."
+    },
+    "infantryColumnMarch": {
+      "title": "Sütun düzeninde yürü",
+      "description": "Daha hızlı yürümek için <column>kol</column> düzenine geç ve temastan önce yeniden <line>hat</line> düzeni al."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Süvari daha zayıf süvariye karşı",
+      "description": "Onlar toparlanmadan şimdi hücum et."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Süvari denk süvariye karşı",
+      "description": "<walk>Yürüyerek</walk> yaklaş ve eşit şartlarda çarpış."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Süvari daha güçlü süvariye karşı",
+      "description": "Onlar saldırıyı sürdürmeden temastan çık ve yeniden düzen al."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Kanada hücum et",
+      "description": "Yana yapılan bir hücum onları kırar; önden yapılan kırmaz."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Süvari sarsılmış piyadeye karşı",
+      "description": "Temiz bir hücum, toparlanamadan onları ezip geçer."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Süvari avcı piyadeye karşı",
+      "description": "Yakın dövüşte zayıftırlar ve bir hücumdan kaçamazlar, bu yüzden sipere ulaşmadan onları ezip geç."
+    },
+    "cavalryVsArtillery": {
+      "title": "Süvari topçuya karşı",
+      "description": "Korumasız bir mürettebata hücum bataryayı yok eder, ama araya bir piyade hattı girerse hücum onun karşısında kırılır."
+    },
+    "cavalryPursueRouter": {
+      "title": "Kaçanları kovala",
+      "description": "Yeniden düzen almadan onu bitirmek için süvariyle takip et."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Tüfek ateşi altındaki süvari",
+      "description": "Geri çek ve bunun yerine sarsılmış birlikler ya da açık kanatlar ara."
+    },
+    "enemyInfantrySquare": {
+      "title": "Düşman karesi",
+      "description": "Süvarini ondan uzak tut ve kanadı açık, hat ya da kol düzenindeki piyadeyi ara."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Ateş ve ilerle",
+      "description": "Onu <fireAndAdvance>Ateş ve İlerle</fireAndAdvance> moduna geçir."
+    },
+    "artilleryRotateToFire": {
+      "title": "Ateş için dur",
+      "description": "<autofire>Otomatik ateş</autofire> çalışabilsin diye onu durdur ve hedefe çevir."
+    },
+    "artilleryCanisterRange": {
+      "title": "Misket menziline yakın",
+      "description": "Biraz yaklaş ve yakından çok daha ağır hasar veren misket atmaya başlasın."
+    },
+    "pushObjective": {
+      "title": "Üstünlüğünü kullan",
+      "description": "Düşman hedefine doğru ilerle: onu almak farkı açar ve düşmana geri dönmek için çok az şans bırakır."
+    },
+    "holdObjective": {
+      "title": "Hedefini koru",
+      "description": "Üzerinde birlik tut, sonra puanları geri kazanmak için bir düşman hedefi ya da açıkta kalmış bir birlik ara."
+    },
+    "runWithoutStamina": {
+      "title": "Rahatça koşabilir",
+      "description": "Bu tür birlik yorulmaz, bu yüzden <run>koşmak</run> ona hiçbir şeye mal olmaz."
+    },
+    "routing": {
+      "title": "Bir birlik bozuldu",
+      "description": "Sarsılmış birlikleri ondan uzak tut ve boşluğu taze bir yedekle kapat."
+    },
+    "stamina": {
+      "title": "Yorgun birlikler",
+      "description": "Koşmak yerine <walk>yürü</walk> ve tekrar savaşa sokmadan önce dinlendir."
+    },
+    "rearFire": {
+      "title": "Arkadan ateş",
+      "description": "Arkadan gelen ateş ona çok daha fazla organizasyona mal olur, o dönmeden bundan yararlan."
+    },
+    "orgRadius": {
+      "title": "Organizasyon yarıçapı",
+      "description": "Mavi daire bu birliğin organizasyon yarıçapıdır. İçindeki dost birlikler organizasyon kazanır, düşmanlar ise kaybeder."
+    },
+    "leaveSquare": {
+      "title": "Kareyi boz",
+      "description": "Bir <square>kare</square> neredeyse hiç hareket etmez ve ateşten ek hasar alır, bu yüzden süvari tekrar tehdit edene kadar <line>hat</line> ya da <column>kol</column> düzenine dön."
+    },
+    "shellsVsCover": {
+      "title": "Siper karşısında humbara",
+      "description": "Patlayıcı humbaralar ormanlarda, binalarda ve toprak tabyalarda dolu güllelerden çok daha az etki kaybeder, bu yüzden siperdeki birliklere karşı doğru top budur."
+    },
+    "infoPanel": {
+      "title": "Birlik ayrıntıları",
+      "description": "Seçili bir birliğin silahlarını ve menzillerini, her düzenin neyi değiştirdiğini ve şu anda ona etki eden tüm değiştiricileri görmek için <info>Bilgi</info>'yi aç."
+    },
+    "contestedCapture": {
+      "title": "Çekişmeli hedef",
+      "description": "İki tarafın da orada birliği olduğu sürece ele geçirme ilerlemez ve ilerleme kaybolur."
+    },
+    "roundShotHeight": {
+      "title": "Dolu gülle ve yamaçlar",
+      "description": "Dolu gülle yerde seker, bu yüzden yokuş yukarı ya da aşağı ateş etmek sekmesini kısaltır ve her isabeti zayıflatır."
+    }
   },
   "turn": "Tur",
   "bank": "Rezerv",
@@ -742,10 +949,6 @@
     "scriptedEvents": "Senaryolu olaylar"
   },
   "academy": "Akademi",
-  "encyclopedia": "Ansiklopedi",
-  "tutorialTips": "Eğitim İpuçları",
-  "loadingScreenTips": "Yükleme Ekranı İpuçları",
-  "gameConstants": "Oyun Sabitleri",
   "ammo": "Cephane",
   "ammoConsumption": "Cephane Tüketimi",
   "arenas": "Arenalar",
@@ -927,13 +1130,6 @@
     "iron-1": "Demir I",
     "unranked": "Derecesiz"
   },
-  "tutorialSummary": {
-    "heading": "Eğitim özeti",
-    "count": "{{total}} dersten {{seen}} tanesi gösterildi",
-    "description": "Her ders bilmeye değer bir durumu kapsar.",
-    "allSeen": "Eğitimdeki tüm dersleri gördün.",
-    "viewMissed": "Kaçırılan dersleri gör"
-  },
   "matchFoundModal": {
     "title": "Maç bulundu!",
     "message": "Yavaş maçın oynamaya hazır.",
@@ -1014,5 +1210,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "İlk savaşın",
+    "description": "Bota karşı kendi hızında emir vermeyi öğren.",
+    "startPractice": "Alıştırmaya başla",
+    "continuePractice": "Alıştırmaya devam et",
+    "customize": "Savaşı özelleştir",
+    "playOnline": "Çevrimiçi oyna"
+  },
+  "offlineSetup": {
+    "title": "Antrenman savaşı nasıl kurulur",
+    "step1": "Savaşın ne kadar süreceğini ve düşmanı ne kadar görebileceğinizi seçin.",
+    "step2": "Bir senaryo ve savaş türü seçin ya da varsayılanları bırakın.",
+    "step3": "Aşağıdan orduları kurun, sonra savaşı oluşturun."
+  },
+  "firstOrders": {
+    "title": "İlk emirlerin",
+    "skip": "Rehberi geç",
+    "select": {
+      "mouse": "Seçmek için birliklerinden birine tıkla.",
+      "touch": "Seçmek için birliklerinden birine dokun."
+    },
+    "deploy": {
+      "mouse": "Seçili birliği yerleştirmek için konuşlanma bölgendeki boş araziye sağ tıkla.",
+      "touch": "Seçili birliği yerleştirmek için konuşlanma bölgendeki boş araziye dokun."
+    },
+    "deployReady": {
+      "mouse": "Kalanları düzenleyebilir ya da savaşı başlatmak için ✓ düğmesine basabilirsin.",
+      "touch": "Kalanları düzenleyebilir ya da savaşı başlatmak için ✓ düğmesine basabilirsin."
+    },
+    "move": {
+      "mouse": "Hedef belirlemek için boş araziye sağ tıkla.",
+      "touch": "Hedef belirlemek için boş araziye dokun."
+    },
+    "submit": {
+      "mouse": "Başka emirler verebilir ya da aşağıdaki ✓ düğmesine basabilirsin.",
+      "touch": "Başka emirler verebilir ya da aşağıdaki ✓ düğmesine basabilirsin."
+    }
+  }
 }

@@ -13,14 +13,11 @@
   "rotateCamera": "Drehen",
   "skip": "Überspringen",
   "home": "Startseite",
+  "homeExploreGuide": "Jede Einheit, jeder Befehl, jedes Gelände und jede Formation",
+  "lobopedia": "LoBopedia",
   "admin": "Admin",
   "analytics": "Analytik",
   "language": "Sprache",
-  "tutorial": "Tutorial",
-  "skipTutorialTitle": "Tutorial überspringen",
-  "skipTutorialMessage": "Den Rest des Tutorials überspringen und zum Menü zurückkehren? Du wirst nicht erneut aufgefordert, es abzuschließen.",
-  "goToTutorial": "Zum Tutorial",
-  "tutorials": "Tutorials",
   "play": "Spielen",
   "ranking": "Rangliste",
   "profile": "Profil",
@@ -418,10 +415,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Willkommen bei Lines of Battle 👋",
-    "thanks": "Schön das Sie dabei sind, {{name}}!",
-    "p1": "Neu bei <b>Lines of Battle</b>? Beginne mit dem <tutorialLink>Tutorial</tutorialLink>, um die grundlegenden Mechaniken vor deiner ersten Schlacht zu lernen."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Siegpunkte",
+      "description": "Du fällst bei den Siegpunkten zurück. Öffne die Schlachtübersicht, um zu sehen, woher der Rückstand kommt."
+    },
+    "blockedFire": {
+      "title": "Feuer blockiert",
+      "description": "Deine Truppen blockieren die Schüsse dieser Batterie."
+    },
+    "organization": {
+      "title": "Erschütterte Einheit",
+      "description": "Die Organisation dieser Einheit ist niedrig. Sie kämpft schlechter, und eine Einheit ohne Organisation flieht."
+    },
+    "range": {
+      "title": "Schussweite",
+      "description": "Schüsse auf große Entfernung richten weniger Schaden an. Rücke näher oder begrenze das <autofire>automatische Feuer</autofire>."
+    },
+    "flanks": {
+      "title": "Flanken schützen",
+      "description": "Flankenfeuer verursacht mehr Schaden. Wende dich der Bedrohung zu und sichere die Seiten mit anderen Einheiten."
+    },
+    "charge": {
+      "title": "Sturmangriffe abwägen",
+      "description": "Frontalangriffe auf geordnete Truppen sind riskant. Schwäche sie durch Beschuss oder greife eine Flanke an."
+    },
+    "objectives": {
+      "title": "Kleine Ziele",
+      "description": "Kleine Sterne helfen, deine Munitionsreserve aufzufüllen. Erobere sie, um weiterfeuern zu können."
+    },
+    "ammo": {
+      "view": "Munition anzeigen",
+      "title": "Munition",
+      "description": "Artillerie verbraucht deine Munitionsreserve, die sich jede Runde auffüllt. Passe das <autofire>automatische Feuer</autofire> an, um Munition zu sparen."
+    },
+    "running": {
+      "title": "Laufe gezielt",
+      "description": "Bei den meisten Truppen kostet <run>Laufen</run> Ausdauer und macht sie leichter zu brechen, wenn sie danach einen Sturmangriff abfangen."
+    },
+    "overlap": {
+      "title": "Staple keine Einheiten",
+      "description": "Überlappende Verbündete bewegen sich langsamer, kämpfen im Nahkampf weniger effektiv, unterstützen sich weniger und erleiden mehr Organisationsschaden."
+    },
+    "terrain": {
+      "title": "Nutze das Gelände",
+      "description": "Wälder, Gebäude und Felder bremsen sie, geben ihr aber Deckung; offenes Gelände ist schneller."
+    },
+    "howToWin": {
+      "title": "Wie eine Schlacht gewonnen wird",
+      "description": "Nimm Ziele ein und füge Verluste zu. Wer am Ende weniger Punkte hat, verliert."
+    },
+    "basicsSelect": {
+      "title": "Befehle geben",
+      "description": "Nichts bewegt sich, bis die Runde abgerechnet wird."
+    },
+    "basicsOrderTypes": {
+      "title": "Befehlsarten",
+      "description": "<walk>Gehen</walk> spart Ausdauer, <run>Laufen</run> ist schneller, ermüdet aber, <fireAndAdvance>Feuern und Vorrücken</fireAndAdvance> schießt im Vorgehen."
+    },
+    "basicsFormations": {
+      "title": "Formationen",
+      "description": "Die <column>Kolonne</column> marschiert schnell, die <line>Linie</line> bringt die meisten Musketen nach vorn, das <square>Karree</square> schützt jede Seite, wenn Kavallerie eine Flanke oder den Rücken bedroht."
+    },
+    "basicsSubmit": {
+      "title": "Runde abschicken",
+      "description": "Beide Heere werden gleichzeitig abgerechnet, plane also, wo der Feind sein wird, nicht wo er ist."
+    },
+    "idleUnits": {
+      "title": "Einheiten ohne Befehle",
+      "description": "Einige deiner Einheiten haben diese Runde keine Befehle."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Schützen gegen Artillerie",
+      "description": "Feuere auf ihre Bedienung: Plänkler reiben ungeschützte Geschütze auf, bevor diese antworten können."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Kavallerie nahe deinen Schützen",
+      "description": "Zieh sie in Deckung oder zu deinen eigenen Linien <fallback>zurück</fallback>."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Infanterie nahe deinen Schützen",
+      "description": "Zieh sie zurück, bevor die Bajonette sie erreichen."
+    },
+    "infantryFormLine": {
+      "title": "Linie formieren",
+      "description": "Stelle diese Einheiten in <line>Linie</line> auf."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Die Linie halten",
+      "description": "Kavallerie greift deine Front an. <removeOrders>Lösche</removeOrders> die Befehle dieser Einheit, damit sie steht und feuert."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Karree bilden",
+      "description": "Bilde ein <square>Karree</square>, damit jede Seite Musketen nach außen hat."
+    },
+    "infantryBayonetCharge": {
+      "title": "Bajonettangriff",
+      "description": "Bilde eine <column>Kolonne</column> und <run>lauf</run> in sie hinein: Ein Bajonettangriff in Kolonne bricht sie beim Aufprall."
+    },
+    "infantryFallback": {
+      "title": "Diese Einheit zurückziehen",
+      "description": "Zieh sie jetzt aus der Linie, bevor ihre Flucht die Einheiten neben ihr erschüttert."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Infanterie gegen Schützen",
+      "description": "Rücke <walk>im Schritt</walk> vor und zwinge sie in den Nahkampf, wo Plänkler am schwächsten sind."
+    },
+    "infantryVsArtillery": {
+      "title": "Infanterie gegen Artillerie",
+      "description": "<run>Lauf</run> direkt auf die Bedienung zu, bevor sie schwenken und Kartätschen feuern kann."
+    },
+    "infantryColumnMarch": {
+      "title": "In Kolonne marschieren",
+      "description": "Wechsle in <column>Kolonne</column>, um schneller zu marschieren, und bilde vor dem Kontakt wieder <line>Linie</line>."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Kavallerie gegen schwächere Kavallerie",
+      "description": "Greif jetzt an, bevor sie sich erholt."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Kavallerie gegen ebenbürtige Kavallerie",
+      "description": "Nähere dich <walk>im Schritt</walk> und kämpfe es zu gleichen Bedingungen aus."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Kavallerie gegen stärkere Kavallerie",
+      "description": "Löse dich vom Feind und formiere dich neu, bevor er den Angriff fortsetzt."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Die Flanke angreifen",
+      "description": "Ein Angriff in die Seite bricht sie, ein Angriff in die Front nicht."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Kavallerie gegen erschütterte Infanterie",
+      "description": "Ein sauberer Angriff reitet sie nieder, bevor sie sich sammeln kann."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Kavallerie gegen Schützen",
+      "description": "Sie sind im Nahkampf schwach und können einem Angriff nicht davonlaufen, also reite sie nieder, bevor sie Deckung erreichen."
+    },
+    "cavalryVsArtillery": {
+      "title": "Kavallerie gegen Artillerie",
+      "description": "Ein Angriff auf eine ungeschützte Bedienung vernichtet die Batterie, aber wenn eine Linie ihrer Infanterie dazwischentritt, bricht sich der Angriff stattdessen an ihr."
+    },
+    "cavalryPursueRouter": {
+      "title": "Fliehende verfolgen",
+      "description": "Verfolge sie mit Kavallerie, um sie zu erledigen, bevor sie sich neu formiert."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Kavallerie im Musketenfeuer",
+      "description": "Zieh dich zurück und suche stattdessen erschütterte Einheiten oder offene Flanken."
+    },
+    "enemyInfantrySquare": {
+      "title": "Feindliches Karree",
+      "description": "Halte deine Kavallerie davon fern und suche Infanterie in Linie oder Kolonne mit einer offenen Flanke."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Feuern und vorrücken",
+      "description": "Stelle sie auf <fireAndAdvance>Feuern und Vorrücken</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Halten und feuern",
+      "description": "Halte sie an und richte sie auf das Ziel aus, damit das <autofire>automatische Feuern</autofire> greifen kann."
+    },
+    "artilleryCanisterRange": {
+      "title": "Fast in Kartätschenreichweite",
+      "description": "Rücke etwas näher heran, dann feuert sie Kartätschen, die aus der Nähe viel mehr Schaden anrichten."
+    },
+    "pushObjective": {
+      "title": "Nutze deinen Vorsprung",
+      "description": "Stoße zum feindlichen Ziel vor: Es einzunehmen vergrößert den Abstand und lässt dem Feind wenig Raum für eine Aufholjagd."
+    },
+    "holdObjective": {
+      "title": "Sichere dein Ziel",
+      "description": "Lass Truppen darauf stehen und suche dann ein feindliches Ziel oder eine ungedeckte Einheit, um die Punkte zurückzuholen."
+    },
+    "runWithoutStamina": {
+      "title": "Laufen ohne Ermüdung",
+      "description": "Diese Art Einheit ermüdet nicht, also kostet sie <run>Laufen</run> nichts."
+    },
+    "routing": {
+      "title": "Eine Einheit ist gebrochen",
+      "description": "Halte angeschlagene Einheiten von ihr fern und schließe die Lücke mit einer frischen Reserve."
+    },
+    "stamina": {
+      "title": "Erschöpfte Truppen",
+      "description": "<walk>Gehe</walk> statt zu laufen und lass sie ruhen, bevor du sie wieder einsetzt."
+    },
+    "rearFire": {
+      "title": "Feuer in den Rücken",
+      "description": "Feuer in den Rücken kostet ihn weit mehr Organisation, also nutze es, bevor er sich umdreht."
+    },
+    "orgRadius": {
+      "title": "Organisationsradius",
+      "description": "Der blaue Kreis ist der Organisationsradius dieser Einheit. Befreundete Einheiten darin gewinnen Organisation, Feinde darin verlieren sie."
+    },
+    "leaveSquare": {
+      "title": "Karree auflösen",
+      "description": "Ein <square>Karree</square> bewegt sich kaum und nimmt zusätzlichen Schaden durch Beschuss, also wechsle zurück in <line>Linie</line> oder <column>Kolonne</column>, bis wieder Kavallerie droht."
+    },
+    "shellsVsCover": {
+      "title": "Granaten gegen Deckung",
+      "description": "Sprenggranaten verlieren an Wäldern, Gebäuden und Erdwerken weit weniger als Vollkugeln, also ist dieses Geschütz das richtige gegen Truppen in Deckung."
+    },
+    "infoPanel": {
+      "title": "Einheitendetails",
+      "description": "Unter <info>Info</info> siehst du bei einer ausgewählten Einheit ihre Waffen und Reichweiten, was jede Formation ändert, und jeden Modifikator, der gerade auf sie wirkt."
+    },
+    "contestedCapture": {
+      "title": "Umkämpftes Ziel",
+      "description": "Solange beide Seiten dort Truppen haben, kommt die Eroberung nicht voran und der Fortschritt geht verloren."
+    },
+    "roundShotHeight": {
+      "title": "Vollkugeln am Hang",
+      "description": "Vollkugeln springen über den Boden, daher verkürzt Feuer bergauf oder bergab ihren Sprung und schwächt jeden Treffer."
+    }
   },
   "turn": "Runde",
   "bank": "Zeitreserve",
@@ -812,10 +1019,6 @@
     "scriptedEvents": "Skriptereignisse"
   },
   "academy": "Akademie",
-  "encyclopedia": "Enzyklopädie",
-  "tutorialTips": "Tutorial-Tipps",
-  "loadingScreenTips": "Ladebildschirm-Tipps",
-  "gameConstants": "Spielkonstanten",
   "ammo": "Munition",
   "ammoConsumption": "Munitionsverbrauch",
   "allowsCharging": "Ermöglicht Laden",
@@ -927,13 +1130,6 @@
     "iron-1": "Eisen I",
     "unranked": "Nicht eingestuft"
   },
-  "tutorialSummary": {
-    "heading": "Tutorial-Zusammenfassung",
-    "count": "{{seen}} von {{total}} Lektionen gezeigt",
-    "description": "Jede Lektion behandelt eine wissenswerte Situation.",
-    "allSeen": "Du hast alle Lektionen des Tutorials gesehen.",
-    "viewMissed": "Verpasste Lektionen ansehen"
-  },
   "matchFoundModal": {
     "title": "Spiel gefunden!",
     "message": "Dein langsames Spiel ist spielbereit.",
@@ -1015,5 +1211,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "Deine erste Schlacht",
+    "description": "Lerne in deinem Tempo, im Kampf gegen den Bot Befehle zu geben.",
+    "startPractice": "Übung starten",
+    "continuePractice": "Übung fortsetzen",
+    "customize": "Schlacht anpassen",
+    "playOnline": "Online spielen"
+  },
+  "offlineSetup": {
+    "title": "Eine Übungsschlacht einrichten",
+    "step1": "Wähle, wie lange die Schlacht dauert und wie viel du vom Feind siehst.",
+    "step2": "Wähle ein Szenario und eine Schlachtart, oder behalte die Vorgaben.",
+    "step3": "Stelle unten die Heere auf und erstelle die Schlacht."
+  },
+  "firstOrders": {
+    "title": "Deine ersten Befehle",
+    "skip": "Anleitung überspringen",
+    "select": {
+      "mouse": "Klicke auf eine deiner Einheiten, um sie auszuwählen.",
+      "touch": "Tippe auf eine deiner Einheiten, um sie auszuwählen."
+    },
+    "deploy": {
+      "mouse": "Klicke mit der rechten Maustaste auf freies Gelände in deiner Aufstellungszone, um die ausgewählte Einheit zu platzieren.",
+      "touch": "Tippe auf freies Gelände in deiner Aufstellungszone, um die ausgewählte Einheit zu platzieren."
+    },
+    "deployReady": {
+      "mouse": "Du kannst die übrigen anordnen oder auf ✓ drücken, um die Schlacht zu beginnen.",
+      "touch": "Du kannst die übrigen anordnen oder auf ✓ drücken, um die Schlacht zu beginnen."
+    },
+    "move": {
+      "mouse": "Klicke mit der rechten Maustaste auf freies Gelände, um ein Ziel zu setzen.",
+      "touch": "Tippe auf freies Gelände, um ein Ziel zu setzen."
+    },
+    "submit": {
+      "mouse": "Du kannst weitere Befehle geben oder unten auf ✓ drücken.",
+      "touch": "Du kannst weitere Befehle geben oder unten auf ✓ drücken."
+    }
+  }
 }

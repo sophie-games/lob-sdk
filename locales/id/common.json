@@ -13,14 +13,11 @@
   "rotateCamera": "Putar",
   "skip": "Lewati",
   "home": "Halaman Utama",
+  "homeExploreGuide": "Setiap unit, perintah, medan, dan formasi",
+  "lobopedia": "LoBopedia",
   "admin": "Admin",
   "analytics": "Analitik",
   "language": "Bahasa",
-  "tutorial": "Tutorial",
-  "skipTutorialTitle": "Lewati tutorial",
-  "skipTutorialMessage": "Lewati sisa tutorial dan kembali ke menu? Anda tidak akan diminta menyelesaikannya lagi.",
-  "goToTutorial": "Ke tutorial",
-  "tutorials": "Tutorial",
   "play": "Bermain",
   "ranking": "Ranking",
   "profile": "Profil",
@@ -419,10 +416,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "Selamat Datang di Lines of Battle 👋",
-    "thanks": "Terimakasih sudah bergabung, {{name}}!",
-    "p1": "Baru di <b>Lines of Battle</b>? Mulailah dengan <tutorialLink>tutorial</tutorialLink> untuk mempelajari mekanik dasar sebelum pertempuran pertamamu."
+  "gameTips": {
+    "victoryPoints": {
+      "title": "Poin kemenangan",
+      "description": "Anda tertinggal dalam poin kemenangan. Buka Ringkasan Pertempuran untuk melihat dari mana selisih itu berasal."
+    },
+    "blockedFire": {
+      "title": "Tembakan terhalang",
+      "description": "Pasukanmu menghalangi tembakan baterai ini."
+    },
+    "organization": {
+      "title": "Unit goyah",
+      "description": "Organisasi unit ini rendah. Ia bertempur lebih buruk, dan unit yang kehabisan organisasi akan melarikan diri."
+    },
+    "range": {
+      "title": "Jarak tembak",
+      "description": "Tembakan jauh menimbulkan lebih sedikit kerusakan. Mendekatlah atau batasi <autofire>tembakan otomatis</autofire>."
+    },
+    "flanks": {
+      "title": "Lindungi sisi",
+      "description": "Tembakan dari samping lebih merusak. Hadapi ancaman dan lindungi sisi dengan unit lain."
+    },
+    "charge": {
+      "title": "Pilih serbuan",
+      "description": "Menyerbu pasukan terorganisasi dari depan berisiko. Lemahkan dengan tembakan atau serang sisi."
+    },
+    "objectives": {
+      "title": "Sasaran kecil",
+      "description": "Bintang kecil membantu mengisi cadangan amunisi. Rebut agar pasukanmu terus menembak."
+    },
+    "ammo": {
+      "view": "Lihat amunisi",
+      "title": "Amunisi",
+      "description": "Artileri menghabiskan cadangan amunisimu, yang terisi kembali setiap giliran. Atur <autofire>tembakan otomatis</autofire> untuk menghemat amunisi."
+    },
+    "running": {
+      "title": "Berlari dengan tujuan",
+      "description": "Bagi sebagian besar pasukan, <run>berlari</run> menghabiskan stamina dan membuat mereka lebih mudah dipatahkan jika menerima serbuan sesudahnya."
+    },
+    "overlap": {
+      "title": "Jangan tumpuk unit",
+      "description": "Sekutu yang bertumpuk bergerak lebih lambat, bertarung kurang efektif dalam pertempuran jarak dekat, saling mendukung lebih sedikit, dan menerima lebih banyak kerusakan organisasi."
+    },
+    "terrain": {
+      "title": "Manfaatkan medan",
+      "description": "Hutan, bangunan, dan ladang memperlambatnya tetapi memberi perlindungan; medan terbuka lebih cepat."
+    },
+    "howToWin": {
+      "title": "Cara memenangkan pertempuran",
+      "description": "Rebut objektif dan timbulkan kerugian. Yang poinnya lebih sedikit di akhir akan kalah."
+    },
+    "basicsSelect": {
+      "title": "Memberi perintah",
+      "description": "Tidak ada yang bergerak sampai giliran diselesaikan."
+    },
+    "basicsOrderTypes": {
+      "title": "Jenis perintah",
+      "description": "<walk>Berjalan</walk> menghemat stamina, <run>Berlari</run> lebih cepat tetapi melelahkan, <fireAndAdvance>Tembak dan Maju</fireAndAdvance> menembak sambil mendekat."
+    },
+    "basicsFormations": {
+      "title": "Formasi",
+      "description": "<column>Kolom</column> berbaris cepat, <line>baris</line> mengarahkan paling banyak musket ke depan, <square>kotak</square> melindungi semua sisi saat kavaleri mengancam sayap atau bagian belakang."
+    },
+    "basicsSubmit": {
+      "title": "Mengirim giliran",
+      "description": "Kedua pasukan diselesaikan bersamaan, jadi rencanakan ke mana musuh akan berada, bukan di mana ia sekarang."
+    },
+    "idleUnits": {
+      "title": "Pasukan tanpa perintah",
+      "description": "Beberapa pasukan Anda belum punya perintah giliran ini."
+    },
+    "skirmisherVsArtillery": {
+      "title": "Penembak lawan artileri",
+      "description": "Tembaki awaknya: skirmisher menggerus meriam yang tidak terlindungi sebelum meriam itu sempat membalas."
+    },
+    "skirmisherVsCavalry": {
+      "title": "Kavaleri dekat penembak Anda",
+      "description": "<fallback>Mundur</fallback> ke perlindungan atau ke barisan Anda sendiri."
+    },
+    "skirmisherVsInfantry": {
+      "title": "Infanteri dekat penembak Anda",
+      "description": "Tarik mereka mundur sebelum bayonet mencapai mereka."
+    },
+    "infantryFormLine": {
+      "title": "Bentuk baris",
+      "description": "Ubah unit-unit ini ke formasi <line>baris</line>."
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "Pertahankan baris",
+      "description": "Kavaleri menyerbu bagian depanmu. <removeOrders>Hapus</removeOrders> perintah pasukan ini agar bertahan dan menembak."
+    },
+    "infantryVsCavalryFlank": {
+      "title": "Bentuk kotak",
+      "description": "Bentuk <square>kotak</square> agar setiap sisinya menghadapkan musket."
+    },
+    "infantryBayonetCharge": {
+      "title": "Serbuan bayonet",
+      "description": "Bentuk <column>kolom</column> dan <run>berlari</run> ke arah mereka: serbuan bayonet dalam kolom mematahkan mereka saat bersentuhan."
+    },
+    "infantryFallback": {
+      "title": "Tarik mundur pasukan ini",
+      "description": "Tarik keluar dari barisan sekarang, sebelum pelariannya mengguncang unit-unit di sebelahnya."
+    },
+    "infantryVsSkirmishers": {
+      "title": "Infanteri lawan penembak",
+      "description": "Maju dengan <walk>berjalan</walk> dan paksa mereka bertarung jarak dekat, tempat skirmisher paling lemah."
+    },
+    "infantryVsArtillery": {
+      "title": "Infanteri lawan artileri",
+      "description": "<run>Berlari</run> langsung ke arah awaknya sebelum mereka sempat berputar dan menembakkan peluru canister."
+    },
+    "infantryColumnMarch": {
+      "title": "Berbaris dalam kolom",
+      "description": "Beralih ke <column>kolom</column> untuk berbaris lebih cepat, lalu bentuk <line>baris</line> lagi sebelum kontak."
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "Kavaleri lawan kavaleri lebih lemah",
+      "description": "Serbu sekarang, sebelum mereka pulih."
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "Kavaleri lawan kavaleri seimbang",
+      "description": "Dekati dengan <walk>berjalan</walk> dan bertarunglah secara seimbang."
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "Kavaleri lawan kavaleri lebih kuat",
+      "description": "Lepaskan diri dan susun ulang sebelum mereka melanjutkan serangan."
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "Serang sisi",
+      "description": "Serbuan ke sisi mematahkan mereka; serbuan ke depan tidak."
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "Kavaleri lawan infanteri goyah",
+      "description": "Satu serbuan bersih akan melindas mereka sebelum mereka sempat berkumpul kembali."
+    },
+    "cavalryVsSkirmishers": {
+      "title": "Kavaleri lawan penembak",
+      "description": "Mereka lemah dalam pertarungan jarak dekat dan tidak bisa lolos dari serbuan, jadi lindas mereka sebelum mencapai perlindungan."
+    },
+    "cavalryVsArtillery": {
+      "title": "Kavaleri lawan artileri",
+      "description": "Serbuan ke awak yang tidak terlindungi menghancurkan baterai itu, tetapi jika barisan infanteri mereka menghadang di antaranya, serbuan Anda justru akan patah di sana."
+    },
+    "cavalryPursueRouter": {
+      "title": "Kejar yang kabur",
+      "description": "Kejar dengan kavaleri untuk menghabisinya sebelum ia menyusun diri kembali."
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "Kavaleri dalam jangkauan musket",
+      "description": "Tarik mundur dan carilah unit yang goyah atau sayap yang terbuka."
+    },
+    "enemyInfantrySquare": {
+      "title": "Kotak musuh",
+      "description": "Jauhkan kavaleri Anda darinya dan carilah infanteri dalam baris atau kolom dengan sayap terbuka."
+    },
+    "artilleryFireAndAdvance": {
+      "title": "Tembak dan maju",
+      "description": "Ganti ke <fireAndAdvance>Tembak dan Maju</fireAndAdvance>."
+    },
+    "artilleryRotateToFire": {
+      "title": "Berhenti untuk menembak",
+      "description": "Hentikan dan putar menghadap target agar <autofire>tembak otomatis</autofire> bisa bekerja."
+    },
+    "artilleryCanisterRange": {
+      "title": "Hampir dalam jangkauan peluru kaleng",
+      "description": "Mendekatlah sedikit dan baterai akan menembakkan peluru kaleng, yang jauh lebih mematikan dari dekat."
+    },
+    "pushObjective": {
+      "title": "Manfaatkan keunggulan",
+      "description": "Dorong menuju sasaran musuh: merebutnya memperlebar selisih dan hanya menyisakan sedikit peluang bagi musuh untuk bangkit."
+    },
+    "holdObjective": {
+      "title": "Jaga sasaran Anda",
+      "description": "Tempatkan pasukan di sana, lalu cari sasaran musuh atau unit yang terbuka untuk merebut kembali poin."
+    },
+    "runWithoutStamina": {
+      "title": "Bebas berlari",
+      "description": "Jenis unit ini tidak mengenal lelah, jadi <run>berlari</run> tidak merugikannya sama sekali."
+    },
+    "routing": {
+      "title": "Sebuah unit patah",
+      "description": "Jauhkan unit yang goyah darinya dan datangkan cadangan segar untuk menutup celah."
+    },
+    "stamina": {
+      "title": "Pasukan lelah",
+      "description": "<walk>Berjalanlah</walk> alih-alih berlari, dan istirahatkan sebelum mengerahkannya lagi."
+    },
+    "rearFire": {
+      "title": "Tembakan ke belakang",
+      "description": "Tembakan ke belakang membuatnya kehilangan jauh lebih banyak organisasi, jadi manfaatkan sebelum ia berbalik."
+    },
+    "orgRadius": {
+      "title": "Radius organisasi",
+      "description": "Lingkaran biru adalah radius organisasi unit ini. Unit kawan di dalamnya mendapat organisasi dan musuh di dalamnya kehilangannya."
+    },
+    "leaveSquare": {
+      "title": "Bubarkan formasi kotak",
+      "description": "Formasi <square>kotak</square> nyaris tidak bisa bergerak dan menerima kerusakan tambahan dari tembakan, jadi kembali ke <line>barisan</line> atau <column>kolom</column> sampai kavaleri mengancam lagi."
+    },
+    "shellsVsCover": {
+      "title": "Granat melawan perlindungan",
+      "description": "Granat peledak kehilangan jauh lebih sedikit daripada peluru padat di hutan, bangunan, dan kubu tanah, jadi meriam inilah yang tepat untuk menghantam pasukan yang berlindung."
+    },
+    "infoPanel": {
+      "title": "Detail unit",
+      "description": "Buka <info>Info</info> pada unit yang dipilih untuk melihat senjata dan jangkauannya, apa yang diubah setiap formasi, dan setiap pengubah yang sedang berlaku padanya."
+    },
+    "contestedCapture": {
+      "title": "Tujuan diperebutkan",
+      "description": "Selama kedua pihak punya pasukan di sana, perebutan tidak maju dan kemajuannya hilang."
+    },
+    "roundShotHeight": {
+      "title": "Peluru padat dan lereng",
+      "description": "Peluru padat memantul di tanah, jadi menembak naik atau turun lereng memperpendek pantulannya dan melemahkan setiap hantaman."
+    }
   },
   "turn": "Giliran",
   "bank": "Cadangan",
@@ -752,10 +959,6 @@
     "scriptedEvents": "Peristiwa berskrip"
   },
   "academy": "Akademi",
-  "encyclopedia": "Ensiklopedia",
-  "tutorialTips": "Tips Tutorial",
-  "loadingScreenTips": "Tips Layar Pemuatan",
-  "gameConstants": "Konstanta Permainan",
   "ammo": "Ammunisi",
   "ammoConsumption": "Konsumsi Amunis",
   "arenas": "Arena",
@@ -931,13 +1134,6 @@
     "iron-1": "Besi I",
     "unranked": "Tidak berperingkat"
   },
-  "tutorialSummary": {
-    "heading": "Ringkasan tutorial",
-    "count": "{{seen}} dari {{total}} pelajaran ditampilkan",
-    "description": "Setiap pelajaran membahas situasi yang patut diketahui.",
-    "allSeen": "Kamu telah melihat semua pelajaran tutorial.",
-    "viewMissed": "Lihat pelajaran yang terlewat"
-  },
   "matchFoundModal": {
     "title": "Pertandingan ditemukan!",
     "message": "Pertandingan lambatmu siap dimainkan.",
@@ -1017,5 +1213,43 @@
   "clanChatPlaceholder": "Message your coalition…",
   "clanChatWarning": "Coalition chat is private and persistent. Community rules still apply.",
   "chatSendFailed": "Failed to send message.",
-  "challengeClan": "Challenge"
+  "challengeClan": "Challenge",
+  "firstSession": {
+    "title": "Pertempuran pertamamu",
+    "description": "Belajar memberi perintah melawan bot sesuai kecepatanmu.",
+    "startPractice": "Mulai latihan",
+    "continuePractice": "Lanjutkan latihan",
+    "customize": "Sesuaikan pertempuran",
+    "playOnline": "Main online"
+  },
+  "offlineSetup": {
+    "title": "Menyiapkan pertempuran latihan",
+    "step1": "Pilih berapa lama pertempuran berlangsung dan seberapa jauh Anda melihat musuh.",
+    "step2": "Pilih skenario dan jenis pertempuran, atau biarkan pengaturan bawaan.",
+    "step3": "Susun pasukan di bawah, lalu buat pertempurannya."
+  },
+  "firstOrders": {
+    "title": "Perintah pertamamu",
+    "skip": "Lewati panduan",
+    "select": {
+      "mouse": "Klik salah satu pasukanmu untuk memilihnya.",
+      "touch": "Ketuk salah satu pasukanmu untuk memilihnya."
+    },
+    "deploy": {
+      "mouse": "Klik kanan lahan kosong di dalam zona penempatanmu untuk menempatkan pasukan terpilih.",
+      "touch": "Ketuk lahan kosong di dalam zona penempatanmu untuk menempatkan pasukan terpilih."
+    },
+    "deployReady": {
+      "mouse": "Kamu bisa menata sisanya, atau tekan ✓ untuk memulai pertempuran.",
+      "touch": "Kamu bisa menata sisanya, atau tekan ✓ untuk memulai pertempuran."
+    },
+    "move": {
+      "mouse": "Klik kanan lahan kosong untuk menentukan tujuan.",
+      "touch": "Ketuk lahan kosong untuk menentukan tujuan."
+    },
+    "submit": {
+      "mouse": "Kamu bisa memberi perintah lain atau menekan ✓ di bawah.",
+      "touch": "Kamu bisa memberi perintah lain atau menekan ✓ di bawah."
+    }
+  }
 }

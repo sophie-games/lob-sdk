@@ -11,8 +11,24 @@
   "tools": "工具",
   "rotateCamera": "旋转",
   "continue": "继续",
+  "firstSession": {
+    "title": "你的第一场战斗",
+    "description": "与电脑对战，按自己的节奏学习下达命令。",
+    "startPractice": "开始练习",
+    "continuePractice": "继续练习",
+    "customize": "自定义战斗",
+    "playOnline": "在线对战"
+  },
+  "offlineSetup": {
+    "title": "如何设置一场练习战斗",
+    "step1": "选择战斗持续多久，以及你能看到敌人多少。",
+    "step2": "挑选一个场景和战斗类型，或者保留默认设置。",
+    "step3": "在下方编成你的军队，然后创建战斗。"
+  },
   "skip": "跳过",
   "home": "主页",
+  "homeExploreGuide": "每种单位、命令、地形和阵型",
+  "lobopedia": "LoBopedia",
   "homeStartBattle": "开始或继续一场战斗",
   "homeBrowseStore": "单位，头像以及其他内容",
   "homeCreateBattles": "制作你自己的战役",
@@ -53,8 +69,6 @@
   },
   "analytics": "分析",
   "language": "语言",
-  "tutorial": "教程",
-  "tutorials": "教程",
   "play": "游玩",
   "ranking": "排行",
   "profile": "个人信息",
@@ -245,9 +259,6 @@
     "slowDescriptionPush": "一次一回合。轮到你时我们会通知你。",
     "partyFastOnly": "队伍目前只能进行实时对战。"
   },
-  "skipTutorialTitle": "跳过教程",
-  "skipTutorialMessage": "跳过剩余的教程并返回菜单？系统不会再要求你完成它。",
-  "goToTutorial": "前往教程",
   "requiredInMatchmakingQueue": "始终在匹配队列中",
   "requiredScenarioBadge": "必选",
   "onlyPartyLeaderCanSearch": "只有队长才可以开始匹配。",
@@ -560,10 +571,220 @@
       }
     }
   },
-  "welcomeModal": {
-    "title": "欢迎来到 战线统帅：拿破仑 👋",
-    "thanks": "欢迎您的加入，{{name}}！",
-    "p1": "初次接触 <b>Lines of Battle</b>？先从<tutorialLink>教程</tutorialLink>开始，在首场战斗前掌握核心机制。"
+  "gameTips": {
+    "victoryPoints": {
+      "title": "胜利点数",
+      "description": "你的胜利点数正在落后。打开战斗总览，看看差距从何而来。"
+    },
+    "blockedFire": {
+      "title": "射击受阻",
+      "description": "你的部队挡住了这支炮兵的射线。"
+    },
+    "organization": {
+      "title": "动摇的部队",
+      "description": "该部队的组织度很低。它的战斗力会下降，而组织度耗尽的部队会溃逃。"
+    },
+    "range": {
+      "title": "射击距离",
+      "description": "远距离射击造成的伤害较低。靠近敌人或限制<autofire>自动射击</autofire>距离，提高射击效果。"
+    },
+    "flanks": {
+      "title": "保护侧翼",
+      "description": "侧翼火力造成更高伤害。转向威胁，并用其他单位保护两侧。"
+    },
+    "charge": {
+      "title": "选择冲锋时机",
+      "description": "正面冲击组织有序的部队很危险。先用火力削弱敌人，或攻击侧翼。"
+    },
+    "objectives": {
+      "title": "小型目标",
+      "description": "小星星有助于补充弹药储备。占领它们，让军队持续开火。"
+    },
+    "ammo": {
+      "view": "查看弹药",
+      "title": "弹药",
+      "description": "炮兵会消耗你的储备弹药，储备会在每回合补充。调整<autofire>自动射击</autofire>设置以节省弹药。"
+    },
+    "running": {
+      "title": "有目的地奔跑",
+      "description": "对大多数部队来说，<run>奔跑</run>会消耗耐力，并使其在随后遭受冲锋时更容易崩溃。"
+    },
+    "overlap": {
+      "title": "不要堆叠部队",
+      "description": "重叠的友军移动更慢，近战效率更低，相互支援更弱，并会承受更多组织度伤害。"
+    },
+    "terrain": {
+      "title": "利用地形",
+      "description": "树林、建筑和农田会减慢它的速度，但能提供掩护；开阔地则更快。"
+    },
+    "howToWin": {
+      "title": "如何赢得战斗",
+      "description": "夺取目标并造成伤亡。结束时分数较少的一方落败。"
+    },
+    "basicsSelect": {
+      "title": "下达命令",
+      "description": "回合结算之前没有任何单位会移动。"
+    },
+    "basicsOrderTypes": {
+      "title": "命令类型",
+      "description": "<walk>步行</walk>节省体力，<run>奔跑</run>更快但会疲劳，<fireAndAdvance>移动射击</fireAndAdvance>会一边接近一边开火。"
+    },
+    "basicsFormations": {
+      "title": "阵型",
+      "description": "<column>纵队</column>行军快，<line>横队</line>让最多的火枪朝前，<square>空心方阵</square>在骑兵威胁侧翼或后方时守住每一面。"
+    },
+    "basicsSubmit": {
+      "title": "提交回合",
+      "description": "双方同时结算，所以要按敌人将会在哪里来计划，而不是他现在在哪里。"
+    },
+    "idleUnits": {
+      "title": "没有命令的部队",
+      "description": "你有部队本回合还没有命令。"
+    },
+    "skirmisherVsArtillery": {
+      "title": "散兵对炮兵",
+      "description": "向它的炮组开火：散兵能在缺乏掩护的火炮还击之前将其消耗殆尽。"
+    },
+    "skirmisherVsCavalry": {
+      "title": "骑兵逼近你的散兵",
+      "description": "<fallback>后撤</fallback>到掩体或你自己的战线。"
+    },
+    "skirmisherVsInfantry": {
+      "title": "步兵逼近你的散兵",
+      "description": "在刺刀到来之前把他们撤回来。"
+    },
+    "infantryFormLine": {
+      "title": "结成横队",
+      "description": "将这些部队切换为<line>横队</line>。"
+    },
+    "infantryVsCavalryFrontal": {
+      "title": "守住横队",
+      "description": "骑兵正冲向你的正面。<removeOrders>清除</removeOrders>该部队的命令，让它原地射击。"
+    },
+    "infantryVsCavalryFlank": {
+      "title": "结成方阵",
+      "description": "结成<square>空心方阵</square>，让每一面都有火枪朝外。"
+    },
+    "infantryBayonetCharge": {
+      "title": "刺刀冲锋",
+      "description": "组成<column>纵队</column>并<run>冲向</run>他们：纵队刺刀冲锋会在接触时将其击溃。"
+    },
+    "infantryFallback": {
+      "title": "撤下这支部队",
+      "description": "立即把它撤出战线，以免它的溃逃动摇旁边的部队。"
+    },
+    "infantryVsSkirmishers": {
+      "title": "步兵对散兵",
+      "description": "以<walk>步行</walk>推进，迫使他们近战，那是散兵最弱的地方。"
+    },
+    "infantryVsArtillery": {
+      "title": "步兵对炮兵",
+      "description": "<run>冲向</run>炮组，赶在他们转向并发射霰弹之前。"
+    },
+    "infantryColumnMarch": {
+      "title": "以纵队行军",
+      "description": "切换为<column>纵队</column>以加快行军，并在接敌前重新展开成<line>横队</line>。"
+    },
+    "cavalryVsWeakerCavalry": {
+      "title": "骑兵对较弱骑兵",
+      "description": "趁他们恢复之前立即冲锋。"
+    },
+    "cavalryVsEqualCavalry": {
+      "title": "骑兵对势均力敌的骑兵",
+      "description": "以<walk>步行</walk>接近，势均力敌地缠斗。"
+    },
+    "cavalryVsStrongerCavalry": {
+      "title": "骑兵对较强骑兵",
+      "description": "脱离接触并重新整队，以免他们乘势进逼。"
+    },
+    "cavalryVsInfantryFlank": {
+      "title": "冲击侧翼",
+      "description": "冲击侧面能击溃他们，冲击正面则不能。"
+    },
+    "cavalryVsShakenInfantry": {
+      "title": "骑兵对动摇的步兵",
+      "description": "一次干净利落的冲锋就能在他们重整之前将其冲垮。"
+    },
+    "cavalryVsSkirmishers": {
+      "title": "骑兵对散兵",
+      "description": "散兵不擅长近战，也跑不过冲锋，趁他们躲进掩体之前把他们踏平。"
+    },
+    "cavalryVsArtillery": {
+      "title": "骑兵对炮兵",
+      "description": "冲击无掩护的炮组能摧毁整个炮兵连，但如果敌方步兵横队插到中间，冲锋就会撞碎在步兵身上。"
+    },
+    "cavalryPursueRouter": {
+      "title": "追击溃兵",
+      "description": "派骑兵追击，在它重新整队之前将其歼灭。"
+    },
+    "cavalryFallbackFromInfantry": {
+      "title": "火枪射程内的骑兵",
+      "description": "撤回来，转而寻找动摇的部队或暴露的侧翼。"
+    },
+    "enemyInfantrySquare": {
+      "title": "敌军方阵",
+      "description": "让你的骑兵远离它，去寻找侧翼暴露的横队或纵队步兵。"
+    },
+    "artilleryFireAndAdvance": {
+      "title": "移动射击",
+      "description": "将它切换为<fireAndAdvance>移动射击</fireAndAdvance>。"
+    },
+    "artilleryRotateToFire": {
+      "title": "停下开火",
+      "description": "让它停下并转向目标，以便<autofire>自动开火</autofire>生效。"
+    },
+    "artilleryCanisterRange": {
+      "title": "接近霰弹射程",
+      "description": "再靠近一点，它就会发射霰弹，近距离杀伤力大得多。"
+    },
+    "pushObjective": {
+      "title": "扩大领先",
+      "description": "向敌方目标推进：夺下它会拉大差距，让敌人几乎没有翻盘的余地。"
+    },
+    "holdObjective": {
+      "title": "守住你的目标",
+      "description": "在这里留下部队，然后寻找敌方目标或暴露的敌军部队来夺回点数。"
+    },
+    "runWithoutStamina": {
+      "title": "尽管奔跑",
+      "description": "这类部队不会疲劳，因此<run>奔跑</run>对它没有任何代价。"
+    },
+    "routing": {
+      "title": "有部队崩溃了",
+      "description": "让动摇的部队远离它，并调上一支生力军填补缺口。"
+    },
+    "stamina": {
+      "title": "疲惫的部队",
+      "description": "用<walk>行走</walk>代替奔跑，并在再次投入战斗前让它休息。"
+    },
+    "rearFire": {
+      "title": "射击后背",
+      "description": "射击后背会让敌人损失多得多的组织度，趁它转身之前好好利用。"
+    },
+    "orgRadius": {
+      "title": "组织半径",
+      "description": "蓝色圆圈是该部队的组织半径。圈内的友军会获得组织度，圈内的敌人则会失去组织度。"
+    },
+    "leaveSquare": {
+      "title": "解散方阵",
+      "description": "<square>空心方阵</square>几乎无法移动，还会受到更多火力伤害，在骑兵再次构成威胁前，换回<line>横队</line>或<column>纵队</column>。"
+    },
+    "shellsVsCover": {
+      "title": "用榴弹对付掩体",
+      "description": "爆破榴弹受树林、建筑和土木工事的削弱远小于实心弹，因此这门炮最适合打击掩体中的部队。"
+    },
+    "infoPanel": {
+      "title": "部队详情",
+      "description": "选中部队后打开“<info>信息</info>”，可查看其武器与射程、每种阵型带来的变化，以及当前作用于它的所有修正效果。"
+    },
+    "contestedCapture": {
+      "title": "争夺中的目标",
+      "description": "只要双方都有部队在那里，占领就不会推进，已有进度也会丢失。"
+    },
+    "roundShotHeight": {
+      "title": "实心弹与坡地",
+      "description": "实心弹沿地面弹跳，向坡上或坡下射击会缩短弹跳距离并削弱每次命中。"
+    }
   },
   "turn": "回合",
   "bank": "储备",
@@ -1178,10 +1399,6 @@
   "artillery": "炮兵",
   "special": "特殊",
   "academy": "学院",
-  "encyclopedia": "百科",
-  "tutorialTips": "教学提示",
-  "loadingScreenTips": "加载界面提示",
-  "gameConstants": "游戏常量",
   "ammo": "弹药",
   "ammoConsumption": "弹药消耗",
   "allowsCharging": "允许冲锋",
@@ -1261,13 +1478,6 @@
     "damageReceived": "承受",
     "winrate": "胜率"
   },
-  "tutorialSummary": {
-    "heading": "教程摘要",
-    "count": "已显示 {{seen}} / {{total}} 节课",
-    "description": "每节课都涵盖一个值得了解的情境。",
-    "allSeen": "你已查看教程中的所有课程。",
-    "viewMissed": "查看错过的课程"
-  },
   "noAmmoRegain": "弹药不可补充",
   "flankMeleeOrgModifier": "侧翼近战组织度修正",
   "rearCharge": "背后冲锋",
@@ -1278,5 +1488,29 @@
     "message": "您的账户将在 {{graceDays}} 天后被安排删除。在此之前，您随时可以通过重新登录取消。之后，您的账户和个人数据将被永久匿名化。您确定吗？",
     "scheduled": "您的账户已安排在 {{graceDays}} 天后删除。请在期限之前重新登录以取消。",
     "error": "无法安排账户删除。请重试。"
+  },
+  "firstOrders": {
+    "title": "你的第一批指令",
+    "skip": "跳过引导",
+    "select": {
+      "mouse": "点击你的一个部队将其选中。",
+      "touch": "轻触你的一个部队将其选中。"
+    },
+    "deploy": {
+      "mouse": "在部署区内的空地上点击右键，放置选中的部队。",
+      "touch": "轻触部署区内的空地，放置选中的部队。"
+    },
+    "deployReady": {
+      "mouse": "你可以继续布置其余部队，或按✓开始战斗。",
+      "touch": "你可以继续布置其余部队，或按✓开始战斗。"
+    },
+    "move": {
+      "mouse": "在空地上点击右键设定目的地。",
+      "touch": "轻触空地设定目的地。"
+    },
+    "submit": {
+      "mouse": "你可以继续下达指令，或按下方的✓。",
+      "touch": "你可以继续下达指令，或按下方的✓。"
+    }
   }
 }
