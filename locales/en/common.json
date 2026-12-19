@@ -938,7 +938,6 @@
   "receivedOrgDamage": "Received org damage",
   "receivedMeleeDamage": "Received melee damage",
   "noModifiers": "No modifiers",
-  "orderModifiers": "Order modifiers",
   "submitOrders": "Submit orders",
   "submitOrdersAction": "Submit",
   "submitOrdersConfirmation": "Once submitted, you can't take them back.",
@@ -1977,7 +1976,20 @@
     "commandBar": "Battle commands",
     "turnActions": "Turn actions"
   },
+  "behaviour": {
+    "run": "Run",
+    "fallback": "Fallback",
+    "melee": "Melee",
+    "fireOnMove": "Fire on the move"
+  },
   "hudHelp": {
+    "behaviour": {
+      "run": "Move at a run. With Fire on the move, runs until an enemy is in range, then walks firing. Double right-click turns it on.",
+      "fallback": "The next order falls back. Press again or give it to take it back.",
+      "melee": "A right-click on an enemy charges it. Alt + right-click does the opposite.",
+      "fireOnMove": "Fire while moving, and stop to fire at an enemy you advance on. Off, a right-click on an enemy fires from where the unit stands.",
+      "none": "No selected unit has this."
+    },
     "help": "Help: {{control}}",
     "army": "Tap to open or close the army tree. Drag to change its height.",
     "selectAll": "Select your whole army, or clear the selection.",
@@ -2010,15 +2022,7 @@
     "selectDivision": "Select units still waiting for orders, or the whole division when all have orders. Double-tap or double-click to centre the map.",
     "selectUnit": "Select this unit. Double-tap or double-click to centre the map.",
     "formation": "Apply this formation to selected units that support it.",
-    "orderType": "Choose the order the next map drag gives the selection.",
-    "orders": {
-      "1": "Choose walking for the next movement order.",
-      "2": "Choose running for the next movement order.",
-      "3": "Choose a shooting order and then its target.",
-      "4": "Advance while firing; melee units walk instead.",
-      "6": "Choose a fallback movement order.",
-      "7": "Change the direction the selected units face."
-    },
+    "orderType": "Run, Fallback, Melee and Fire on the move for the selection.",
     "commands": {
       "supplyView": "Show or hide supply lines on the map.",
       "drawLine": "Draw a line to rearrange one complete brigade or division, or to place multiple groups and units.",

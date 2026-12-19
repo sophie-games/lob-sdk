@@ -46,10 +46,6 @@
     "title": "Path finding",
     "description": "Use pathfinding for movement instead of straight lines."
   },
-  "openSelectOrderModal": {
-    "title": "Open Select Order Modal",
-    "description": "Enable this option to show a modal for selecting orders during gameplay."
-  },
   "showPlayableGamesAvailableModal": {
     "title": "Show Playable Games Available Modal"
   },
@@ -195,13 +191,9 @@
     "title": "Idle selection includes unchanged orders",
     "description": "Off: only units with no orders. On: also units that still have last turn's order if you did not change it this turn."
   },
-  "applyOrderTypeToSelection": {
-    "title": "Order type applies to selection",
-    "description": "On: changing the movement type also retypes the selected units' current orders. Off: it only sets the type for the next order you draw (classic)."
-  },
   "doubleClickRun": {
     "title": "Double right-click runs",
-    "description": "On desktop, double right-clicking the ground, an ally or an enemy gives the selected units that order at a run."
+    "description": "On desktop, double right-clicking the ground, an ally or an enemy turns Run on for the selected units."
   },
   "chatVisibility": {
     "title": "Chat",
@@ -222,16 +214,15 @@
     "info": "Info",
     "submitOrders": "Submit orders",
     "deselect": "Deselect",
-    "moveOrder": "Move order",
-    "runOrder": "Run order",
-    "shootOrder": "Shoot order",
-    "fireAndAdvanceOrder": "Fire and advance order",
-    "fallbackOrder": "Fallback order",
+    "toggleRunKeys": "Run",
+    "toggleFireOnMoveKeys": "Fire on the move",
+    "toggleFireAtWillKeys": "Fire at will",
+    "toggleMeleeKeys": "Melee",
+    "armFallbackKeys": "Fallback",
     "toggleSmartCurvedMovements": "Movement path: Direct / Curved",
     "togglePathFinding": "Toggle Path finding",
     "toggleFowPerspective": "Toggle Fog of War Perspective",
     "toggleMultiTurnPathOrders": "Toggle Multi-turn Path Orders",
-    "toggleApplyOrderTypeToSelection": "Toggle Order Type Applies to Selection",
     "openChat": "Open chat",
     "openTacticsModal": "Open tactics menu",
     "showBattleOverview": "Hold for Battle Overview",

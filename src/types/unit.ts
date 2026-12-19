@@ -1,3 +1,4 @@
+import type { UnitBehaviour } from "@lob-sdk/unit/behaviour";
 import type { OrderType } from "./order";
 import { Point2, Vector2 } from "@lob-sdk/vector";
 import { EntityId } from "@lob-sdk/types";
@@ -93,6 +94,11 @@ export interface UnitDto {
    * Hold fire: no autofire or panic fire. Omitted when false.
    */
   hf?: boolean;
+
+  /**
+   * Run, Fire on the move and Melee where they differ from the template's defaults. Own units only.
+   */
+  bv?: Partial<UnitBehaviour>;
 
   /**
    * Current formation

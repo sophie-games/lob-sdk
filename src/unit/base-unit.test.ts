@@ -112,6 +112,33 @@ describe("BaseUnit", () => {
     });
   });
 
+  describe("behaviour", () => {
+    it("starts with its category's defaults", () => {
+      expect(unit.behaviour).toEqual({ run: false, fireOnMove: true, melee: false });
+    });
+
+    it("takes the changes a turn carries and keeps what it omits", () => {
+      unit.applyAutofireConfig({ unitId: 10, autofireRange: EngagementRange.Max, run: true, melee: true });
+      expect(unit.behaviour).toEqual({ run: true, fireOnMove: true, melee: true });
+
+      unit.applyAutofireConfig({ unitId: 10, autofireRange: EngagementRange.Max, fireOnMove: false });
+      expect(unit.behaviour).toEqual({ run: true, fireOnMove: false, melee: true });
+    });
+
+    it("carries on the wire only what differs from the defaults", () => {
+      unit.applyAutofireConfig({ unitId: 10, autofireRange: EngagementRange.Max, run: true, fireOnMove: true });
+      expect(unit.behaviourWire).toEqual({ run: true });
+
+      unit.applyAutofireConfig({ unitId: 10, autofireRange: EngagementRange.Max, run: false });
+      expect(unit.behaviourWire).toBeUndefined();
+    });
+
+    it("starts as its template's initial order: a gun runs and does not fire on the move", () => {
+      unit.template = { ...template, initialOrder: OrderType.Run };
+      expect(unit.behaviour).toEqual({ run: true, fireOnMove: false, melee: false });
+    });
+  });
+
   describe("hold fire", () => {
     it("opens fire by default", () => {
       expect(unit.holdFire).toBe(false);

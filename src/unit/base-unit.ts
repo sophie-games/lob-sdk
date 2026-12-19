@@ -29,6 +29,7 @@ import {
 } from "@lob-sdk/game-data-manager";
 import { MIN_COLLISION_LEVEL } from "@lob-sdk/constants";
 import { AmmoWire, ammoToWire } from "@lob-sdk/unit/ammo-wire";
+import { BEHAVIOUR_KEYS, DEFAULT_BEHAVIOUR, UnitBehaviour, behaviourForInitialOrder } from "@lob-sdk/unit/behaviour";
 import { effectiveApproachTier, standoffDistance as computeStandoffDistance } from "@lob-sdk/unit/weapon-range";
 import {
   checkCollision,
@@ -96,6 +97,8 @@ export abstract class BaseUnit extends Entity {
   abstract approachRange: EngagementRange | undefined;
   /** Holds all fire it is not ordered to give, panic fire included; `autofireRange` is kept for when it reopens. */
   holdFire = false;
+  /** The behaviours the player changed from the defaults its template gives. */
+  private _behaviourChanges: Partial<UnitBehaviour> = {};
   /**
    * If true, the unit cannot change formation in the current tick.
    */
@@ -186,11 +189,44 @@ export abstract class BaseUnit extends Entity {
     return effectiveApproachTier(this.approachRange, this.autofireRange);
   }
 
-  applyAutofireConfig({ autofireRange, approachRange, holdFire }: UnitAutofireConfigChange): void {
+  applyAutofireConfig({ autofireRange, approachRange, holdFire, run, fireOnMove, melee }: UnitAutofireConfigChange): void {
     // Default to Max (no throttle) for submissions from clients sent before the field swap.
     this.autofireRange = autofireRange ?? EngagementRange.Max;
     this.approachRange = approachRange;
     this.holdFire = holdFire ?? false;
+    this.setBehaviour({ run, fireOnMove, melee });
+  }
+
+  get defaultBehaviour(): UnitBehaviour {
+    return { ...DEFAULT_BEHAVIOUR, ...behaviourForInitialOrder(this.template.initialOrder) };
+  }
+
+  get behaviour(): UnitBehaviour {
+    return { ...this.defaultBehaviour, ...this._behaviourChanges };
+  }
+
+  /** Sets the behaviours given; one left undefined is kept. */
+  setBehaviour(patch: Partial<UnitBehaviour>): void {
+    const defaults = this.defaultBehaviour;
+    const changes = { ...this._behaviourChanges };
+    for (const key of BEHAVIOUR_KEYS) {
+      const value = patch[key];
+      if (value === undefined) continue;
+      if (value === defaults[key]) delete changes[key];
+      else changes[key] = value;
+    }
+    this._behaviourChanges = changes;
+  }
+
+  /** What differs from the defaults, as the wire carries it; undefined when nothing does. */
+  get behaviourWire(): Partial<UnitBehaviour> | undefined {
+    return Object.keys(this._behaviourChanges).length > 0 ? { ...this._behaviourChanges } : undefined;
+  }
+
+  /** Replaces every change from the wire's: what it omits is back at the default. */
+  setBehaviourWire(wire: Partial<UnitBehaviour> | undefined): void {
+    this._behaviourChanges = {};
+    if (wire) this.setBehaviour(wire);
   }
 
   /**
