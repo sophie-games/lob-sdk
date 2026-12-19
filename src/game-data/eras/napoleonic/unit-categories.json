@@ -61,6 +61,8 @@
   },
   {
     "id": "midCavalry",
+    "hasRanMeleeAttackModifier": 0.25,
+    "chainsCharges": true,
     "chargeStaminaCost": 2500,
     "chargeBacklashMultiplier": 0.75,
     "deploymentSection": "front",
@@ -69,7 +71,7 @@
       "baseSpeed": "run"
     },
     "damageTypeResistances": {
-      "bayonet": -0.25,
+      "bayonet": 0,
       "cavalry-sabre": 0,
       "musket": -0.35,
       "marksman-musket": -0.35,
@@ -163,6 +165,8 @@
   },
   {
     "id": "scoutCavalry",
+    "hasRanMeleeAttackModifier": 0.25,
+    "chainsCharges": true,
     "chargeStaminaCost": 2500,
     "chargeBacklashMultiplier": 0.75,
     "deploymentSection": "front",
@@ -171,7 +175,7 @@
       "baseSpeed": "run"
     },
     "damageTypeResistances": {
-      "bayonet": -0.25,
+      "bayonet": 0,
       "dragoon-sword": 0,
       "cavalry-sword": 0,
       "musket": -0.5,
@@ -209,6 +213,8 @@
   },
   {
     "id": "lightCavalry",
+    "hasRanMeleeAttackModifier": 0.25,
+    "chainsCharges": true,
     "chargeStaminaCost": 2500,
     "chargeBacklashMultiplier": 0.75,
     "deploymentSection": "front",
@@ -217,7 +223,7 @@
       "baseSpeed": "run"
     },
     "damageTypeResistances": {
-      "bayonet": -0.25,
+      "bayonet": 0,
       "cavalry-sword": 0,
       "dragoon-sword": 0,
       "cavalry-sabre": 0,
@@ -255,6 +261,8 @@
   },
   {
     "id": "heavyCavalry",
+    "hasRanMeleeAttackModifier": 0.25,
+    "chainsCharges": true,
     "chargeStaminaCost": 2500,
     "chargeBacklashMultiplier": 0.75,
     "deploymentSection": "front",
@@ -263,7 +271,7 @@
       "baseSpeed": "run"
     },
     "damageTypeResistances": {
-      "bayonet": -0.25,
+      "bayonet": 0,
       "cavalry-sabre": 0,
       "dragoon-sword": 0,
       "musket": -0.4,

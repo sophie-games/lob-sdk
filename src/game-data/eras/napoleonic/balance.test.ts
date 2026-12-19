@@ -19,13 +19,13 @@ describe("Napoleonic balance", () => {
     const expectedByName = {
       hussars: {
         rotationSpeed: 0.37,
-        runRotationSpeed: 0.34,
+        runRotationSpeed: 0.17,
         pushStrength: 12,
         pushDistance: 0.8,
       },
       lancers: {
         rotationSpeed: 0.37,
-        runRotationSpeed: 0.3,
+        runRotationSpeed: 0.15,
         pushStrength: 12,
         pushDistance: 0.8,
       },
@@ -37,13 +37,13 @@ describe("Napoleonic balance", () => {
       },
       dragoons: {
         rotationSpeed: 0.35,
-        runRotationSpeed: 0.27,
+        runRotationSpeed: 0.135,
         pushStrength: 16,
         pushDistance: 1,
       },
       cuirassiers: {
         rotationSpeed: 0.33,
-        runRotationSpeed: 0.25,
+        runRotationSpeed: 0.125,
         pushStrength: 20,
         pushDistance: 1.2,
       },
@@ -346,31 +346,44 @@ describe("Napoleonic balance", () => {
     });
   });
 
+  it("lets neighbours add at most 10% charge resistance", () => {
+    expect(
+      gameDataManager.getGameConstants().NEARBY_UNITS_CHARGE_RESISTANCE_MODIFIER_CAP,
+    ).toBe(0.1);
+  });
+
+  it("braces a square against charges by 50%", () => {
+    expect(
+      gameDataManager.getFormationManager().getTemplate("square")
+        ?.chargeResistanceModifier,
+    ).toBe(0.5);
+  });
+
   it("uses the requested cavalry charge and organization balance", () => {
     const expectedByName = {
       cuirassiers: {
-        chargeBonus: 140,
+        chargeBonus: 126,
         chargeResistance: 0.35,
-        orgRadiusBonus: 9,
+        orgRadiusBonus: 14,
         timeToRun: 5,
       },
       lancers: {
-        chargeBonus: 140,
+        chargeBonus: 126,
         chargeResistance: 0.2,
-        orgRadiusBonus: 6,
+        orgRadiusBonus: 8,
         timeToRun: 5,
       },
       dragoons: {
-        chargeBonus: 125,
+        chargeBonus: 113,
         chargeResistance: 0.3,
-        orgRadiusBonus: 6,
+        orgRadiusBonus: 9,
         org: 850,
         timeToRun: 4,
       },
       hussars: {
-        chargeBonus: 100,
+        chargeBonus: 90,
         chargeResistance: 0.2,
-        orgRadiusBonus: 4,
+        orgRadiusBonus: 5,
         timeToRun: 3,
       },
       horse_archers: {
@@ -461,7 +474,9 @@ describe("Napoleonic balance", () => {
     ]) {
       const cavalry = gameDataManager.getUnitCategoryTemplate(category);
 
-      expect(cavalry.damageTypeResistances?.bayonet).toBe(-0.25);
+      expect(cavalry.damageTypeResistances?.bayonet).toBe(0);
+      expect(cavalry.chainsCharges).toBe(true);
+      expect(cavalry.hasRanMeleeAttackModifier).toBe(0.25);
       expect(cavalry.chargeStaminaCost! / STAT_PRECISION_SCALE).toBe(25);
     }
   });

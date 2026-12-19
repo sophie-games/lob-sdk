@@ -102,8 +102,12 @@ export interface UnitCategoryTemplate {
   chargeBacklashMultiplier?: number;
   /** Backlash multiplier when the defender has run (HasRan) and can't brace; falls back to chargeBacklashMultiplier. */
   runChargeBacklashMultiplier?: number;
+  /** Melee attack modifier while the unit has run (HasRan), so cavalry fights best straight off a charge. Defaults to 0. */
+  hasRanMeleeAttackModifier?: number;
   /** Max stamina a charge drains from this category (scaled by STAT_PRECISION_SCALE), floored at 25%: the charger pays it head-on, a defender when flanked. Defaults to 0 (no cost) when unset. */
   chargeStaminaCost?: number;
+  /** If true, a charge that routs or destroys every unit it hit keeps the charger running into the next. */
+  chainsCharges?: boolean;
 
   /**
    * List of allowed order names for this category.
