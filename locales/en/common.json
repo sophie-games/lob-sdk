@@ -1980,7 +1980,10 @@
     "run": "Run",
     "fallback": "Fallback",
     "melee": "Melee",
-    "fireOnMove": "Fire on the move"
+    "fireOnMove": "Fire on the move",
+    "fireAtWill": "Fire at will",
+    "approachPalette": "Approach up to",
+    "fireRangePalette": "Fire range"
   },
   "hudHelp": {
     "behaviour": {
@@ -1988,7 +1991,11 @@
       "fallback": "The next order falls back. Press again or give it to take it back.",
       "melee": "A right-click on an enemy charges it. Alt + right-click does the opposite.",
       "fireOnMove": "Fire while moving, and stop to fire at an enemy you advance on. Off, a right-click on an enemy fires from where the unit stands.",
-      "none": "No selected unit has this."
+      "none": "No selected unit has this.",
+      "fireAtWill": "Fire on its own at enemies in range. Off, the unit holds fire, keeping its range for when it opens fire again.",
+      "fireOnMoveHeld": "Not used on Hold fire.",
+      "meleeLocked": "These units have no ranged weapon, so they always charge.",
+      "palette": "{{palette}}: right-click, the arrow or {{key}}."
     },
     "help": "Help: {{control}}",
     "army": "Tap to open or close the army tree. Drag to change its height.",
@@ -2006,7 +2013,7 @@
     "noOrders": "The selection has no orders that can be removed.",
     "deployment": "Order types are unavailable during deployment.",
     "submitted": "Orders have already been submitted for this turn.",
-    "approachBeyondFire": "A unit never stops further out than its autofire range. Raise the autofire range first.",
+    "approachRaisesFire": "Farther than the fire range, which rises with it: a unit never stops further out than it fires.",
     "holdingFire": "Holding fire. Pick an autofire range to open fire again.",
     "finished": "The battle has ended.",
     "busy": "Wait for the current battle action to finish.",
