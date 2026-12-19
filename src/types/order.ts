@@ -19,7 +19,14 @@ export enum OrderType {
   Fallback = 6,
   /** Order to rotate toward a target or location. */
   Rotate = 7,
+  /** Move along a path or follow a friend, carried out by the unit's behaviour (Run, Fire on the move). */
+  Move = 8,
+  /** Attack an enemy, carried out by the unit's behaviour (Melee, Fire on the move). */
+  Attack = 9,
 }
+
+/** Order types that carry intent only: the unit's behaviour decides how each tick. */
+export type IntentOrderType = OrderType.Move | OrderType.Attack;
 
 /**
  * Base interface for all orders.
@@ -221,6 +228,43 @@ export interface FireAndAdvanceOnPathOrder
 }
 
 /**
+ * Order to move along a path, at the pace and fire its unit's behaviour gives.
+ */
+export interface MoveOrder
+  extends BaseOrder, Omit<ExclusiveOrderProps, "path">, FormationBodyProps {
+  type: OrderType.Move;
+  path: OrderPathPoint[];
+  /** Final rotation in radians after completing the path. */
+  rotation?: number;
+  /** Keep clear of hard allied formations while executing this path. */
+  maintainAllySpacing?: boolean;
+  /** The body's pace: each member is slowed by this over its own walk. */
+  pace?: number;
+}
+
+/**
+ * Order to follow one of your own or an ally's units.
+ */
+export interface MoveFollowOrder
+  extends BaseOrder, Omit<ExclusiveOrderProps, "targetId"> {
+  type: OrderType.Move;
+  targetId: EntityId;
+}
+
+/**
+ * Order to attack an enemy: a charge with Melee on, else fire on it.
+ */
+export interface AttackOrder
+  extends BaseOrder, Omit<ExclusiveOrderProps, "targetId"> {
+  type: OrderType.Attack;
+  targetId: EntityId;
+  /** The opposite of the unit's Melee for this order (Alt + right-click). */
+  meleeOverride?: boolean;
+}
+
+export type IntentOrder = MoveOrder | MoveFollowOrder | AttackOrder;
+
+/**
  * Order to place an entity at a specific location.
  */
 export interface PlaceEntityOrder
@@ -249,7 +293,13 @@ export type AnyOrder =
   | FireAndAdvanceOnPathOrder
   | PlaceEntityOrder
   | FallbackOrder
-  | FallbackFollowOrder;
+  | FallbackFollowOrder
+  | MoveOrder
+  | MoveFollowOrder
+  | AttackOrder;
+
+/** An order the battle carries out as it is given: any but an intent order. */
+export type ConcreteOrder = Exclude<AnyOrder, IntentOrder>;
 
 /**
  * Order types that use paths for movement.
@@ -266,7 +316,8 @@ export type PathOrder =
   | WalkOrder
   | RunOrder
   | FallbackOrder
-  | FireAndAdvanceOnPathOrder;
+  | FireAndAdvanceOnPathOrder
+  | MoveOrder;
 
 /**
  * Template configuration for an order type.
@@ -343,6 +394,12 @@ export interface UnitAutofireConfigChange {
   approachRange?: EngagementRange;
   /** Hold all fire the unit is not ordered to give. Omitted when false. */
   holdFire?: boolean;
+  /** Run. Omitted, the unit keeps what it has, so older clients change nothing. */
+  run?: boolean;
+  /** Fire on the move. Omitted, kept. */
+  fireOnMove?: boolean;
+  /** Melee: a right-click on an enemy charges it. Omitted, kept. */
+  melee?: boolean;
 }
 
 /**
