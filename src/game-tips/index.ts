@@ -3,6 +3,7 @@ export type {
   GameTipCondition,
   GameTipEvent,
   GameTipAction,
+  GameTipRules,
   GameSituationKey,
 } from "./types";
 export { gameTips } from "../game-data/shared/game-tips";

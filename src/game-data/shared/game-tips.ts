@@ -126,6 +126,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.overlap.title",
     descriptionKey: "gameTips.overlap.description",
+    rules: "shooting",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -171,6 +172,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.organization.title",
     descriptionKey: "gameTips.organization.description",
+    rules: "organization",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -185,6 +187,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.routing.title",
     descriptionKey: "gameTips.routing.description",
+    rules: "organization",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -243,6 +246,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.flanks.title",
     descriptionKey: "gameTips.flanks.description",
+    rules: "shooting",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -258,6 +262,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     maxShows: TACTICAL_SHOWS,
     titleKey: "gameTips.rearFire.title",
     descriptionKey: "gameTips.rearFire.description",
+    rules: "shooting",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -287,6 +292,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.orgRadius.title",
     descriptionKey: "gameTips.orgRadius.description",
+    rules: "organization",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -301,6 +307,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.range.title",
     descriptionKey: "gameTips.range.description",
+    rules: "shooting",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -315,6 +322,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.charge.title",
     descriptionKey: "gameTips.charge.description",
+    rules: "melee",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -330,6 +338,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     },
     titleKey: "gameTips.blockedFire.title",
     descriptionKey: "gameTips.blockedFire.description",
+    rules: "shooting",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -410,6 +419,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     maxShows: TACTICAL_SHOWS,
     titleKey: "gameTips.infantryVsCavalryFrontal.title",
     descriptionKey: "gameTips.infantryVsCavalryFrontal.description",
+    rules: "melee",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -426,6 +436,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     maxShows: TACTICAL_SHOWS,
     titleKey: "gameTips.infantryVsCavalryFlank.title",
     descriptionKey: "gameTips.infantryVsCavalryFlank.description",
+    rules: "melee",
     action: {
       type: "unit",
       labelKey: "game-messages:view",
@@ -466,6 +477,7 @@ export const gameTips: readonly GameTipDefinition[] = [
     maxShows: TACTICAL_SHOWS,
     titleKey: "gameTips.infantryBayonetCharge.title",
     descriptionKey: "gameTips.infantryBayonetCharge.description",
+    rules: "melee",
     action: {
       type: "unit",
       labelKey: "game-messages:view",

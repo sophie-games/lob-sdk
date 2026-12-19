@@ -90,6 +90,9 @@ export type GameTipAction =
   | "ammoReserve"
   | "battleOverview";
 
+/** A LoBopedia combat rules page a lesson links to. */
+export type GameTipRules = "shooting" | "melee" | "organization";
+
 /** Serializable content: mechanics are named predicates, never executable scripts. */
 export interface GameTipDefinition {
   /** Stable preference key; changing it makes this a new lesson. */
@@ -109,4 +112,6 @@ export interface GameTipDefinition {
   titleKey: string;
   descriptionKey: string;
   action?: { type: GameTipAction; labelKey: string };
+  /** The rules page that explains this lesson's mechanic. */
+  rules?: GameTipRules;
 }
