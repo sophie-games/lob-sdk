@@ -3,12 +3,12 @@
   "title": "Peta jalan",
   "subtitle": "Yang sedang kami kerjakan dan yang akan datang",
   "vision": {
-    "sharedBase": "Lines of Battle adalah gim strategi taktis dengan giliran serentak: setiap pemain merencanakan gerakan, lalu semua gerakan diselesaikan sekaligus. Kami sedang mengembangkan dua versi dengan dasar yang sama: <twoD>Lines of Battle Web</twoD> (Web dan Seluler), gratis dan berfokus pada pertandingan peringkat daring, serta <threeD>Lines of Battle</threeD> (Steam), gim desktop berbayar yang terpisah dengan kampanye sejarah dan pertempuran yang lebih panjang.",
+    "sharedBase": "Lines of Battle adalah gim strategi taktis dengan giliran serentak: setiap pemain merencanakan gerakan, lalu semua gerakan diselesaikan sekaligus. Kami sedang mengembangkan dua versi dengan dasar yang sama: <twoD>{{name}}</twoD> (Web dan Seluler), gratis dan berfokus pada pertandingan peringkat daring, serta <threeD>Lines of Battle</threeD> (Steam), gim desktop berbayar yang terpisah dengan kampanye sejarah dan pertempuran yang lebih panjang.",
     "separateGames": "Hal yang Anda pelajari berlaku di keduanya, tetapi <twoD>2D</twoD> dan <threeD>3D</threeD> adalah gim terpisah dengan mesin dan sistem multipemain yang berbeda. Pemain Web dan Seluler dapat bertanding bersama dalam 2D; multipemain 3D tetap berada di Steam."
   },
   "twoD": {
     "platform": "Web dan Seluler",
-    "title": "Lines of Battle Web",
+    "title": "{{name}}",
     "focus": "Gratis di Web, Android, dan iOS.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "Inilah gim yang dapat Anda mainkan sekarang. Gim ini gratis dan didanai melalui kosmetik serta fitur kenyamanan yang tidak memengaruhi hasil pertandingan. Sebagian pekerjaan ini sedang berlangsung dan sisanya sudah direncanakan. Ikuti perkembangannya di <projectLink>proyek GitHub publik kami</projectLink>.",

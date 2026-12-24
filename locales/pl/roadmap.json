@@ -3,12 +3,12 @@
   "title": "Plan rozwoju",
   "subtitle": "Nad czym pracujemy i co będzie dalej",
   "vision": {
-    "sharedBase": "Lines of Battle to taktyczna gra strategiczna z jednoczesnymi turami: każdy gracz planuje ruch, a następnie wszystkie ruchy są rozpatrywane naraz. Pracujemy nad dwiema wersjami opartymi na tej samej podstawie: <twoD>Lines of Battle Web</twoD> (przeglądarka i urządzenia mobilne), darmową i skupioną na rankingowych rozgrywkach online, oraz <threeD>Lines of Battle</threeD> (Steam), osobną płatną grą na komputery z historycznymi kampaniami i dłuższymi bitwami.",
+    "sharedBase": "Lines of Battle to taktyczna gra strategiczna z jednoczesnymi turami: każdy gracz planuje ruch, a następnie wszystkie ruchy są rozpatrywane naraz. Pracujemy nad dwiema wersjami opartymi na tej samej podstawie: <twoD>{{name}}</twoD> (przeglądarka i urządzenia mobilne), darmową i skupioną na rankingowych rozgrywkach online, oraz <threeD>Lines of Battle</threeD> (Steam), osobną płatną grą na komputery z historycznymi kampaniami i dłuższymi bitwami.",
     "separateGames": "Zdobyte umiejętności przydadzą się w obu wersjach, ale <twoD>2D</twoD> i <threeD>3D</threeD> to osobne gry z różnymi silnikami i systemami wieloosobowymi. Gracze przeglądarkowi i mobilni mogą grać razem w 2D; tryb wieloosobowy 3D pozostaje na Steam."
   },
   "twoD": {
     "platform": "Przeglądarka i urządzenia mobilne",
-    "title": "Lines of Battle Web",
+    "title": "{{name}}",
     "focus": "Za darmo w przeglądarce, na Androidzie i iOS.",
     "badges": { "web": "Przeglądarka", "android": "Android", "ios": "iOS" },
     "intro": "To gra, w którą możesz zagrać już teraz. Jest darmowa i finansowana przez elementy kosmetyczne oraz udogodnienia, które nie wpływają na wyniki meczów. Część prac już trwa, a reszta jest zaplanowana. Postępy możesz śledzić w naszym <projectLink>publicznym projekcie na GitHubie</projectLink>.",

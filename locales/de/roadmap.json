@@ -3,12 +3,12 @@
   "title": "Roadmap",
   "subtitle": "Woran wir arbeiten und was als Nächstes kommt",
   "vision": {
-    "sharedBase": "Lines of Battle ist ein taktisches Strategiespiel mit gleichzeitigen Zügen: Jeder Spieler plant einen Zug, dann werden alle Züge gleichzeitig ausgeführt. Wir arbeiten an zwei Versionen mit derselben Grundlage: <twoD>Lines of Battle Web</twoD> (Web und Mobil), kostenlos und auf gewertete Online-Partien ausgerichtet, sowie <threeD>Lines of Battle</threeD> (Steam), ein separates kostenpflichtiges Desktop-Spiel mit historischen Kampagnen und längeren Schlachten.",
+    "sharedBase": "Lines of Battle ist ein taktisches Strategiespiel mit gleichzeitigen Zügen: Jeder Spieler plant einen Zug, dann werden alle Züge gleichzeitig ausgeführt. Wir arbeiten an zwei Versionen mit derselben Grundlage: <twoD>{{name}}</twoD> (Web und Mobil), kostenlos und auf gewertete Online-Partien ausgerichtet, sowie <threeD>Lines of Battle</threeD> (Steam), ein separates kostenpflichtiges Desktop-Spiel mit historischen Kampagnen und längeren Schlachten.",
     "separateGames": "Das Gelernte lässt sich übertragen, aber <twoD>2D</twoD> und <threeD>3D</threeD> sind getrennte Spiele mit unterschiedlichen Engines und Mehrspielersystemen. Web- und Mobilspieler können in 2D gemeinsam spielen; der 3D-Mehrspielermodus bleibt auf Steam."
   },
   "twoD": {
     "platform": "Web und Mobil",
-    "title": "Lines of Battle Web",
+    "title": "{{name}}",
     "focus": "Kostenlos im Web, auf Android und iOS.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "Das ist das Spiel, das du jetzt spielen kannst. Es ist kostenlos und wird durch kosmetische Inhalte und Komfortfunktionen finanziert, die den Ausgang von Partien nicht beeinflussen. Ein Teil dieser Arbeiten läuft bereits, der Rest ist geplant. Verfolge den Fortschritt in unserem <projectLink>öffentlichen GitHub-Projekt</projectLink>.",

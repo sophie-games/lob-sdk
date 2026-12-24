@@ -3,12 +3,12 @@
   "title": "ロードマップ",
   "subtitle": "現在取り組んでいることと今後の予定",
   "vision": {
-    "sharedBase": "Lines of Battleは、全員が同時にターンを進める戦術ストラテジーゲームです。各プレイヤーが行動を計画した後、すべての行動が一斉に解決されます。現在、この基盤を共有する2つのバージョンを開発しています。オンラインのランク戦を中心とした無料の<twoD>Lines of Battle Web</twoD>（Web・モバイル）と、歴史キャンペーンや長時間の戦闘を楽しめる独立した有料デスクトップゲーム、<threeD>Lines of Battle</threeD>（Steam）です。",
+    "sharedBase": "Lines of Battleは、全員が同時にターンを進める戦術ストラテジーゲームです。各プレイヤーが行動を計画した後、すべての行動が一斉に解決されます。現在、この基盤を共有する2つのバージョンを開発しています。オンラインのランク戦を中心とした無料の<twoD>{{name}}</twoD>（Web・モバイル）と、歴史キャンペーンや長時間の戦闘を楽しめる独立した有料デスクトップゲーム、<threeD>Lines of Battle</threeD>（Steam）です。",
     "separateGames": "身につけた知識はどちらにも活かせますが、<twoD>2D</twoD>と<threeD>3D</threeD>は異なるエンジンとマルチプレイヤーシステムを持つ別々のゲームです。2DではWeb版とモバイル版のプレイヤーが一緒に対戦できますが、3DのマルチプレイヤーはSteam内で完結します。"
   },
   "twoD": {
     "platform": "Web・モバイル",
-    "title": "Lines of Battle Web",
+    "title": "{{name}}",
     "focus": "Web、Android、iOSで無料。",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "今すぐプレイできるバージョンです。無料で提供され、対戦結果に影響しない外見アイテムや利便性機能によって開発を支えています。一部はすでに開発中で、残りも計画されています。進捗は<projectLink>公開GitHubプロジェクト</projectLink>で確認できます。",

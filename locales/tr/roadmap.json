@@ -3,12 +3,12 @@
   "title": "Yol haritası",
   "subtitle": "Üzerinde çalıştıklarımız ve sırada olanlar",
   "vision": {
-    "sharedBase": "Lines of Battle, eş zamanlı turlara sahip taktiksel bir strateji oyunudur: her oyuncu bir hamle planlar, ardından tüm hamleler aynı anda çözülür. Aynı temeli paylaşan iki sürüm üzerinde çalışıyoruz: ücretsiz ve çevrimiçi dereceli maçlara odaklanan <twoD>Lines of Battle Web</twoD> (Web ve Mobil) ile tarihî seferler ve daha uzun savaşlar içeren, masaüstüne özel ücretli <threeD>Lines of Battle</threeD> (Steam).",
+    "sharedBase": "Lines of Battle, eş zamanlı turlara sahip taktiksel bir strateji oyunudur: her oyuncu bir hamle planlar, ardından tüm hamleler aynı anda çözülür. Aynı temeli paylaşan iki sürüm üzerinde çalışıyoruz: ücretsiz ve çevrimiçi dereceli maçlara odaklanan <twoD>{{name}}</twoD> (Web ve Mobil) ile tarihî seferler ve daha uzun savaşlar içeren, masaüstüne özel ücretli <threeD>Lines of Battle</threeD> (Steam).",
     "separateGames": "Öğrendikleriniz iki sürüme de aktarılır, ancak <twoD>2D</twoD> ve <threeD>3D</threeD> farklı motorlara ve çok oyunculu sistemlere sahip ayrı oyunlardır. Web ve Mobil oyuncuları 2D'de birlikte eşleşebilir; 3D çok oyunculu modu Steam'de kalır."
   },
   "twoD": {
     "platform": "Web ve Mobil",
-    "title": "Lines of Battle Web",
+    "title": "{{name}}",
     "focus": "Web, Android ve iOS'ta ücretsiz.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "Şu anda oynayabileceğiniz oyun budur. Ücretsizdir ve maç sonuçlarını etkilemeyen kozmetiklerle ve kullanım kolaylığı özellikleriyle finanse edilir. Bu çalışmaların bir kısmı sürüyor, geri kalanı planlandı. Gelişmeleri <projectLink>herkese açık GitHub projemizden</projectLink> takip edebilirsiniz.",
