@@ -3,12 +3,12 @@
   "title": "Fejlesztési terv",
   "subtitle": "Amin dolgozunk, és ami ezután következik",
   "vision": {
-    "sharedBase": "A Lines of Battle egy taktikai stratégiai játék egyidejű körökkel: minden játékos megtervezi a lépését, majd minden lépés egyszerre hajtódik végre. Két, közös alapokra épülő változaton dolgozunk: az ingyenes, online rangsorolt mérkőzésekre összpontosító Lines of Battle <twoD>2D</twoD>-n (web és mobil), valamint a Lines of Battle <threeD>3D</threeD>-n (Steam), amely egy különálló, fizetős asztali játék történelmi hadjáratokkal és hosszabb csatákkal.",
+    "sharedBase": "A Lines of Battle egy taktikai stratégiai játék egyidejű körökkel: minden játékos megtervezi a lépését, majd minden lépés egyszerre hajtódik végre. Két, közös alapokra épülő változaton dolgozunk: az ingyenes, online rangsorolt mérkőzésekre összpontosító <twoD>Lines of Battle Web</twoD>-en (web és mobil), valamint a <threeD>Lines of Battle</threeD>-en (Steam), amely egy különálló, fizetős asztali játék történelmi hadjáratokkal és hosszabb csatákkal.",
     "separateGames": "A megszerzett tudás mindkettőben hasznos, de a <twoD>2D</twoD> és a <threeD>3D</threeD> különálló játék, eltérő motorral és többjátékos rendszerrel. A webes és mobilos játékosok együtt játszhatnak 2D-ben; a 3D többjátékos módja a Steamen marad."
   },
   "twoD": {
     "platform": "Web és mobil",
-    "title": "Lines of Battle 2D",
+    "title": "Lines of Battle Web",
     "focus": "Ingyenes weben, Androidon és iOS-en.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "Ezzel a játékkal már most játszhatsz. Ingyenes, és olyan kozmetikai elemekből és kényelmi funkciókból tartjuk fenn, amelyek nem befolyásolják a mérkőzések eredményét. A munka egy része már folyamatban van, a többi tervben szerepel. A haladást <projectLink>nyilvános GitHub-projektünkben</projectLink> követheted.",
@@ -49,14 +49,14 @@
   },
   "threeD": {
     "platform": "Steam · Asztali gép",
-    "title": "Lines of Battle 3D",
+    "title": "Lines of Battle",
     "focus": "Különálló, fizetős játék a Steamre.",
     "badges": {
       "steam": "Steam",
       "paidGame": "Fizetős játék",
       "desktop": "Asztali gép"
     },
-    "intro": "A Lines of Battle 3D egy különálló asztali játék történelmi egyjátékos hadjáratokkal és hosszabb csatákkal.",
+    "intro": "A Lines of Battle egy különálló asztali játék történelmi egyjátékos hadjáratokkal és hosszabb csatákkal.",
     "items": [
       {
         "name": "Ugyanaz a harcrendszer",

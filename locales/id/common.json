@@ -376,7 +376,7 @@
   "armyInvalid": "Pasukan ini tidak valid, harap dimodifikasi.",
   "armyInvalidForPlayer": "Pasukan pemain {{player}} tidak valid: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> adalah permainan taktis Napoleon dengan giliran simultan dan pertempuran real-time. Kalahkan lawan manusia dengan pasukan dan taktik yang akurat!",
+    "message": "<b>{{name}}</b> adalah permainan taktis Napoleon dengan giliran simultan dan pertempuran real-time. Kalahkan lawan manusia dengan pasukan dan taktik yang akurat!",
     "privacy": "Sebelum memulai permainan, Dimohon kamu menyetujui ketentuan kami<0>Privacy Policy</0>.",
     "by": "Oleh <0>Sophie Games</0>",
     "nav": {
@@ -391,12 +391,12 @@
     },
     "seo": {
       "tagline": "Game strategi Napoleon gratis",
-      "description": "Mainkan Lines of Battle, game strategi Napoleon gratis dengan giliran serentak. Susun perintah taktis dan kalahkan lawan di web maupun ponsel."
+      "description": "Mainkan Lines of Battle Web, game strategi Napoleon gratis dengan giliran serentak. Susun perintah taktis dan kalahkan lawan di web maupun ponsel."
     },
     "about": {
       "browser": {
         "title": "Game strategi Napoleon yang dimainkan di peramban",
-        "body": "Lines of Battle adalah game taktik gratis berlatar Perang Napoleon. Kamu memimpin pasukan kecil berisi infanteri, kavaleri, dan artileri di satu medan perang, dan memperebutkannya dengan pemain lain. Tidak ada yang perlu diunduh: game ini berjalan di peramban, serta di Android dan iOS dengan akun dan pertandingan yang sama.",
+        "body": "{{name}} adalah game taktik gratis berlatar Perang Napoleon. Kamu memimpin pasukan kecil berisi infanteri, kavaleri, dan artileri di satu medan perang, dan memperebutkannya dengan pemain lain. Tidak ada yang perlu diunduh: game ini berjalan di peramban, serta di Android dan iOS dengan akun dan pertandingan yang sama.",
         "more": "Gratis dimainkan. Pengembangan dibiayai oleh item kosmetik dan fitur kenyamanan yang tidak mengubah hasil pertandingan."
       },
       "simultaneous": {

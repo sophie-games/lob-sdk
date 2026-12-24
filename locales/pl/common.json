@@ -377,7 +377,7 @@
   "armyInvalid": "Ta armia jest niepoprawna, zmodyfikuj ją",
   "armyInvalidForPlayer": "Armia gracza {{player}} jest niepoprawna: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> to napoleońska gra taktyczna z równoczesnymi turami i walką w czasie rzeczywistym. Pokonaj ludzkich przeciwników precyzyjnymi oddziałami i taktykami!",
+    "message": "<b>{{name}}</b> to napoleońska gra taktyczna z równoczesnymi turami i walką w czasie rzeczywistym. Pokonaj ludzkich przeciwników precyzyjnymi oddziałami i taktykami!",
     "privacy": "Zaczynając, zgadzasz się z naszą <0>Polityką Prywatności</0>.",
     "by": "Autor: <0>Sophie Games</0>",
     "nav": {
@@ -392,12 +392,12 @@
     },
     "seo": {
       "tagline": "Darmowa gra strategiczna z epoki napoleońskiej",
-      "description": "Zagraj w Lines of Battle, darmową grę strategiczną z epoki napoleońskiej z jednoczesnymi turami. Planuj rozkazy i pokonuj rywali w przeglądarce i na telefonie."
+      "description": "Zagraj w Lines of Battle Web, darmową grę strategiczną z epoki napoleońskiej z jednoczesnymi turami. Planuj rozkazy i pokonuj rywali w przeglądarce i na telefonie."
     },
     "about": {
       "browser": {
         "title": "Napoleońska gra strategiczna, w którą grasz w przeglądarce",
-        "body": "Lines of Battle to darmowa gra taktyczna osadzona w wojnach napoleońskich. Dowodzisz niewielką armią piechoty, kawalerii i artylerii na jednym polu bitwy i walczysz o nie z innymi graczami. Nie ma czego pobierać: gra działa w przeglądarce oraz na Androidzie i iOS, na tym samym koncie i w tych samych meczach.",
+        "body": "{{name}} to darmowa gra taktyczna osadzona w wojnach napoleońskich. Dowodzisz niewielką armią piechoty, kawalerii i artylerii na jednym polu bitwy i walczysz o nie z innymi graczami. Nie ma czego pobierać: gra działa w przeglądarce oraz na Androidzie i iOS, na tym samym koncie i w tych samych meczach.",
         "more": "Gra jest darmowa. Rozwój finansują kosmetyki i udogodnienia, które nie zmieniają wyniku meczu."
       },
       "simultaneous": {

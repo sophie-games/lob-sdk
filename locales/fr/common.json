@@ -364,7 +364,7 @@
   "armyInvalid": "Cette armée est invalide, veuillez la modifier.",
   "armyInvalidForPlayer": "L'armée du joueur {{player}} est invalide : {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> est un jeu tactique napoléonien avec des tours simultanés et des combats en temps réel. Vainquez des adversaires humains avec des troupes et des tactiques précises !",
+    "message": "<b>{{name}}</b> est un jeu tactique napoléonien avec des tours simultanés et des combats en temps réel. Vainquez des adversaires humains avec des troupes et des tactiques précises !",
     "privacy": "En continuant, vous acceptez notre <0>Politique sur la vie privée</0>.",
     "by": "Par <0>Sophie Games</0>",
     "nav": {
@@ -379,12 +379,12 @@
     },
     "seo": {
       "tagline": "Jeu de stratégie napoléonienne gratuit",
-      "description": "Jouez à Lines of Battle, un jeu de stratégie napoléonienne gratuit à tours simultanés. Planifiez vos ordres et battez vos adversaires sur web et mobile."
+      "description": "Jouez à Lines of Battle Web, un jeu de stratégie napoléonienne gratuit à tours simultanés. Planifiez vos ordres et battez vos adversaires sur web et mobile."
     },
     "about": {
       "browser": {
         "title": "Un jeu de stratégie napoléonienne qui se joue dans le navigateur",
-        "body": "Lines of Battle est un jeu de tactique gratuit qui se déroule pendant les guerres napoléoniennes. Vous commandez une petite armée d'infanterie, de cavalerie et d'artillerie sur un seul champ de bataille, et vous vous battez pour lui contre d'autres joueurs. Rien à télécharger : le jeu tourne dans le navigateur, ainsi que sur Android et iOS, avec le même compte et les mêmes parties.",
+        "body": "{{name}} est un jeu de tactique gratuit qui se déroule pendant les guerres napoléoniennes. Vous commandez une petite armée d'infanterie, de cavalerie et d'artillerie sur un seul champ de bataille, et vous vous battez pour lui contre d'autres joueurs. Rien à télécharger : le jeu tourne dans le navigateur, ainsi que sur Android et iOS, avec le même compte et les mêmes parties.",
         "more": "Le jeu est gratuit. Le développement est financé par des cosmétiques et des options de confort qui ne changent pas l'issue d'une partie."
       },
       "simultaneous": {

@@ -375,7 +375,7 @@
   "armyInvalid": "Bu ordu geçersiz, lütfen düzenleyin.",
   "armyInvalidForPlayer": "{{player}}. oyuncunun ordusu geçersiz: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b>, eşzamanlı turlar ve gerçek zamanlı savaş ile Napolyon taktik oyunudur. Doğru birlikler ve taktiklerle insan rakiplerinizi yenin!",
+    "message": "<b>{{name}}</b>, eşzamanlı turlar ve gerçek zamanlı savaş ile Napolyon taktik oyunudur. Doğru birlikler ve taktiklerle insan rakiplerinizi yenin!",
     "privacy": "Başlayarak <0>Gizlilik Politikamızı</0> kabul etmiş olursunuz.",
     "by": "<0>Sophie Games</0> tarafından",
     "nav": {
@@ -390,12 +390,12 @@
     },
     "seo": {
       "tagline": "Ücretsiz Napolyon dönemi strateji oyunu",
-      "description": "Lines of Battle'ı oynayın: eşzamanlı turlu, ücretsiz bir Napolyon dönemi strateji oyunu. Emirlerinizi planlayın, rakiplerinizi web ve mobilde yenin."
+      "description": "Lines of Battle Web'i oynayın: eşzamanlı turlu, ücretsiz bir Napolyon dönemi strateji oyunu. Emirlerinizi planlayın, rakiplerinizi web ve mobilde yenin."
     },
     "about": {
       "browser": {
         "title": "Tarayıcıda oynadığınız bir Napolyon dönemi strateji oyunu",
-        "body": "Lines of Battle, Napolyon savaşlarında geçen ücretsiz bir taktik oyunudur. Tek bir savaş alanında piyade, süvari ve topçudan oluşan küçük bir orduyu yönetir ve onun için diğer oyuncularla çarpışırsınız. İndirilecek bir şey yok: tarayıcıda, ayrıca aynı hesap ve aynı maçlarla Android ve iOS'ta çalışır.",
+        "body": "{{name}}, Napolyon savaşlarında geçen ücretsiz bir taktik oyunudur. Tek bir savaş alanında piyade, süvari ve topçudan oluşan küçük bir orduyu yönetir ve onun için diğer oyuncularla çarpışırsınız. İndirilecek bir şey yok: tarayıcıda, ayrıca aynı hesap ve aynı maçlarla Android ve iOS'ta çalışır.",
         "more": "Oyun ücretsizdir. Geliştirme, bir maçın sonucunu değiştirmeyen kozmetikler ve kolaylık özellikleriyle finanse edilir."
       },
       "simultaneous": {

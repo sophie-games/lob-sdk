@@ -3,12 +3,12 @@
   "title": "开发路线图",
   "subtitle": "我们正在开发的内容与后续计划",
   "vision": {
-    "sharedBase": "Lines of Battle 是一款采用同步回合制的战术策略游戏：每位玩家先规划行动，然后所有行动同时结算。我们正在开发两个共享这一基础的版本：免费的 Lines of Battle <twoD>2D</twoD>（网页和移动端），专注于在线排位对战；以及 Lines of Battle <threeD>3D</threeD>（Steam），这是一款独立付费的桌面游戏，包含历史战役和更长的战斗。",
+    "sharedBase": "Lines of Battle 是一款采用同步回合制的战术策略游戏：每位玩家先规划行动，然后所有行动同时结算。我们正在开发两个共享这一基础的版本：免费的 <twoD>Lines of Battle Web</twoD>（网页和移动端），专注于在线排位对战；以及 <threeD>Lines of Battle</threeD>（Steam），这是一款独立付费的桌面游戏，包含历史战役和更长的战斗。",
     "separateGames": "你学到的战术可以互通，但 <twoD>2D</twoD> 和 <threeD>3D</threeD> 是使用不同引擎和多人系统的独立游戏。网页端和移动端玩家可以在 2D 中共同匹配；3D 多人游戏则仅限 Steam。"
   },
   "twoD": {
     "platform": "网页和移动端",
-    "title": "战线统帅2D",
+    "title": "战线统帅 Web",
     "focus": "网页、Android 和 iOS 免费游玩。",
     "badges": {
       "web": "网页",
@@ -53,14 +53,14 @@
   },
   "threeD": {
     "platform": "Steam · 桌面端",
-    "title": "战线统帅3D",
+    "title": "战线统帅",
     "focus": "Steam平台上发售的独立付费游戏。",
     "badges": {
       "steam": "Steam",
       "paidGame": "付费游戏",
       "desktop": "桌面端"
     },
-    "intro": "Lines of Battle 3D 是一款独立电脑游戏，包含历史单人战役和更长的战斗。",
+    "intro": "Lines of Battle 是一款独立电脑游戏，包含历史单人战役和更长的战斗。",
     "items": [
       {
         "name": "相同的战斗系统",

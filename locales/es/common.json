@@ -377,7 +377,7 @@
   "armyInvalid": "Este ejército no es válido, por favor modificalo.",
   "armyInvalidForPlayer": "El ejército del jugador {{player}} no es válido: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> es un juego de táctica napoleónica con turnos simultáneos. Planeá tus órdenes, tratá de anticipar al rival y mirá cómo los dos bandos se mueven a la vez.",
+    "message": "<b>{{name}}</b> es un juego de táctica napoleónica con turnos simultáneos. Planeá tus órdenes, tratá de anticipar al rival y mirá cómo los dos bandos se mueven a la vez.",
     "privacy": "Al jugar, aceptás nuestra <0>Política de Privacidad</0>.",
     "by": "Por <0>Sophie Games</0>",
     "nav": {
@@ -392,12 +392,12 @@
     },
     "seo": {
       "tagline": "Juego de estrategia napoleónica gratis",
-      "description": "Juega a Lines of Battle, un juego de estrategia napoleónica gratuito con turnos simultáneos. Planifica tus órdenes y vence a tus rivales en web y móvil."
+      "description": "Juega a Lines of Battle Web, un juego de estrategia napoleónica gratuito con turnos simultáneos. Planifica tus órdenes y vence a tus rivales en web y móvil."
     },
     "about": {
       "browser": {
         "title": "Un juego de estrategia napoleónica que se juega en el navegador",
-        "body": "Lines of Battle es un juego de táctica gratuito ambientado en las guerras napoleónicas. Comandas un pequeño ejército de infantería, caballería y artillería en un solo campo de batalla, y luchas por él contra otros jugadores. No hay nada que descargar: funciona en el navegador, y en Android e iOS con la misma cuenta y las mismas partidas.",
+        "body": "{{name}} es un juego de táctica gratuito ambientado en las guerras napoleónicas. Comandas un pequeño ejército de infantería, caballería y artillería en un solo campo de batalla, y luchas por él contra otros jugadores. No hay nada que descargar: funciona en el navegador, y en Android e iOS con la misma cuenta y las mismas partidas.",
         "more": "Es gratis. El desarrollo se financia con cosméticos y funciones de comodidad que no cambian el resultado de una partida."
       },
       "simultaneous": {
@@ -1067,7 +1067,7 @@
   "schedule": "Programar",
   "altWarning": "Está prohibido el uso de cuentas alternativas para farmear Elo. Si se detecta, se pueden tomar medidas contra las cuentas involucradas.",
   "steamBanner": {
-    "title": "Lines of Battle 3D en Steam",
+    "title": "Lines of Battle en Steam",
     "description": "Estamos tratando de llegar a <0>{{wishlistCount}}</0> antes del lanzamiento.",
     "descriptionBoldPart": "{{wishlists}} listas de deseados",
     "buttonText": "Ver en Steam"

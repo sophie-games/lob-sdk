@@ -375,7 +375,7 @@
   "armyInvalid": "Diese Armee ist ungültig. Bitte ändern Sie die Zusammensetzung.",
   "armyInvalidForPlayer": "Die Armee von Spieler {{player}} ist ungültig: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> ist ein napoleonisches taktisches Spiel mit gleichzeitigen Zügen und Echtzeit-Kampf. Besiege menschliche Gegner mit präzisen Truppen und Taktiken!",
+    "message": "<b>{{name}}</b> ist ein napoleonisches taktisches Spiel mit gleichzeitigen Zügen und Echtzeit-Kampf. Besiege menschliche Gegner mit präzisen Truppen und Taktiken!",
     "privacy": "Indem Sie das Spiel starten, stimmen Sie unseren <0>Datenschutzbestimmungen</0> zu.",
     "by": "Von <0>Sophie Games</0>",
     "nav": {
@@ -390,12 +390,12 @@
     },
     "seo": {
       "tagline": "Kostenloses napoleonisches Strategiespiel",
-      "description": "Spiele Lines of Battle, ein kostenloses napoleonisches Strategiespiel mit simultanen Zügen. Plane deine Befehle und schlage Gegner im Web und mobil."
+      "description": "Spiele Lines of Battle Web, ein kostenloses napoleonisches Strategiespiel mit simultanen Zügen. Plane deine Befehle und schlage Gegner im Web und mobil."
     },
     "about": {
       "browser": {
         "title": "Ein napoleonisches Strategiespiel für den Browser",
-        "body": "Lines of Battle ist ein kostenloses Taktikspiel in den Napoleonischen Kriegen. Du führst eine kleine Armee aus Infanterie, Kavallerie und Artillerie auf einem einzigen Schlachtfeld und kämpfst gegen andere Spieler darum. Es gibt nichts herunterzuladen: Es läuft im Browser und auf Android und iOS, mit demselben Konto und denselben Partien.",
+        "body": "{{name}} ist ein kostenloses Taktikspiel in den Napoleonischen Kriegen. Du führst eine kleine Armee aus Infanterie, Kavallerie und Artillerie auf einem einzigen Schlachtfeld und kämpfst gegen andere Spieler darum. Es gibt nichts herunterzuladen: Es läuft im Browser und auf Android und iOS, mit demselben Konto und denselben Partien.",
         "more": "Das Spiel ist kostenlos. Die Entwicklung finanziert sich über Kosmetik und Komfortfunktionen, die den Ausgang einer Partie nicht verändern."
       },
       "simultaneous": {

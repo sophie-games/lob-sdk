@@ -517,7 +517,7 @@
   "armyInvalid": "This army is invalid, please modify it.",
   "armyInvalidForPlayer": "Player {{player}}'s army is invalid: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> is a Napoleonic tactics game with simultaneous turns. Plan your orders, try to read your opponent, and watch both sides move at once.",
+    "message": "<b>{{name}}</b> is a Napoleonic tactics game with simultaneous turns. Plan your orders, try to read your opponent, and watch both sides move at once.",
     "privacy": "By starting, you agree to our <0>Privacy Policy</0>.",
     "by": "By <0>Sophie Games</0>",
     "nav": {
@@ -532,12 +532,12 @@
     },
     "seo": {
       "tagline": "Free Napoleonic Strategy Game",
-      "description": "Play Lines of Battle, a free Napoleonic strategy game with simultaneous turns. Plan tactical orders, outthink opponents, and battle on web or mobile."
+      "description": "Play Lines of Battle Web, a free Napoleonic strategy game with simultaneous turns. Plan tactical orders, outthink opponents, and battle on web or mobile."
     },
     "about": {
       "browser": {
         "title": "A Napoleonic strategy game you play in the browser",
-        "body": "Lines of Battle is a free tactics game set in the Napoleonic wars. You command a small army of infantry, cavalry and artillery on a single battlefield, and you fight other players for it. There is nothing to download: it runs in the browser, and on Android and iOS with the same account and the same matches.",
+        "body": "{{name}} is a free tactics game set in the Napoleonic wars. You command a small army of infantry, cavalry and artillery on a single battlefield, and you fight other players for it. There is nothing to download: it runs in the browser, and on Android and iOS with the same account and the same matches.",
         "more": "It is free to play. Development is funded by cosmetics and convenience features that do not change the outcome of a match."
       },
       "simultaneous": {
@@ -1207,7 +1207,7 @@
   "schedule": "Schedule",
   "altWarning": "The use of alternate accounts to farm Elo is prohibited. If detected, actions may be taken against the accounts involved.",
   "steamBanner": {
-    "title": "Lines of Battle 3D on Steam",
+    "title": "Lines of Battle on Steam",
     "description": "Help us reach <0>{{wishlistCount}}</0> before launch.",
     "descriptionBoldPart": "{{wishlists}} wishlists",
     "buttonText": "Wishlist on Steam"

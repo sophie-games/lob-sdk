@@ -375,7 +375,7 @@
   "armyInvalid": "Questo esercito non è valido, per favore modificalo.",
   "armyInvalidForPlayer": "L'esercito del giocatore {{player}} non è valido: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> è un gioco tattico napoleonico con turni simultanei e combattimento in tempo reale. Sconfiggi avversari umani con truppe e tattiche precise!",
+    "message": "<b>{{name}}</b> è un gioco tattico napoleonico con turni simultanei e combattimento in tempo reale. Sconfiggi avversari umani con truppe e tattiche precise!",
     "privacy": "Iniziando, accetti la nostra <0>Informativa sulla privacy</0>.",
     "by": "Di <0>Sophie Games</0>",
     "nav": {
@@ -390,12 +390,12 @@
     },
     "seo": {
       "tagline": "Gioco di strategia napoleonica gratuito",
-      "description": "Gioca a Lines of Battle, un gioco di strategia napoleonica gratuito a turni simultanei. Pianifica gli ordini e batti gli avversari su web e mobile."
+      "description": "Gioca a Lines of Battle Web, un gioco di strategia napoleonica gratuito a turni simultanei. Pianifica gli ordini e batti gli avversari su web e mobile."
     },
     "about": {
       "browser": {
         "title": "Un gioco di strategia napoleonica che giochi nel browser",
-        "body": "Lines of Battle è un gioco di tattica gratuito ambientato nelle guerre napoleoniche. Comandi un piccolo esercito di fanteria, cavalleria e artiglieria su un unico campo di battaglia, e te lo contendi con altri giocatori. Non c'è nulla da scaricare: gira nel browser, e su Android e iOS con lo stesso account e le stesse partite.",
+        "body": "{{name}} è un gioco di tattica gratuito ambientato nelle guerre napoleoniche. Comandi un piccolo esercito di fanteria, cavalleria e artiglieria su un unico campo di battaglia, e te lo contendi con altri giocatori. Non c'è nulla da scaricare: gira nel browser, e su Android e iOS con lo stesso account e le stesse partite.",
         "more": "È gratis. Lo sviluppo è finanziato da cosmetici e funzioni di comodità che non cambiano l'esito di una partita."
       },
       "simultaneous": {
