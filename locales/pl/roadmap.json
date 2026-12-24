@@ -3,12 +3,12 @@
   "title": "Plan rozwoju",
   "subtitle": "Nad czym pracujemy i co będzie dalej",
   "vision": {
-    "sharedBase": "Lines of Battle to taktyczna gra strategiczna z jednoczesnymi turami: każdy gracz planuje ruch, a następnie wszystkie ruchy są rozpatrywane naraz. Pracujemy nad dwiema wersjami opartymi na tej samej podstawie: Lines of Battle <twoD>2D</twoD> (przeglądarka i urządzenia mobilne), darmową i skupioną na rankingowych rozgrywkach online, oraz Lines of Battle <threeD>3D</threeD> (Steam), osobną płatną grą na komputery z historycznymi kampaniami i dłuższymi bitwami.",
+    "sharedBase": "Lines of Battle to taktyczna gra strategiczna z jednoczesnymi turami: każdy gracz planuje ruch, a następnie wszystkie ruchy są rozpatrywane naraz. Pracujemy nad dwiema wersjami opartymi na tej samej podstawie: <twoD>{{name}}</twoD> (przeglądarka i urządzenia mobilne), darmową i skupioną na rankingowych rozgrywkach online, oraz <threeD>Lines of Battle</threeD> (Steam), osobną płatną grą na komputery z historycznymi kampaniami i dłuższymi bitwami.",
     "separateGames": "Zdobyte umiejętności przydadzą się w obu wersjach, ale <twoD>2D</twoD> i <threeD>3D</threeD> to osobne gry z różnymi silnikami i systemami wieloosobowymi. Gracze przeglądarkowi i mobilni mogą grać razem w 2D; tryb wieloosobowy 3D pozostaje na Steam."
   },
   "twoD": {
     "platform": "Przeglądarka i urządzenia mobilne",
-    "title": "Lines of Battle 2D",
+    "title": "{{name}}",
     "focus": "Za darmo w przeglądarce, na Androidzie i iOS.",
     "badges": { "web": "Przeglądarka", "android": "Android", "ios": "iOS" },
     "intro": "To gra, w którą możesz zagrać już teraz. Jest darmowa i finansowana przez elementy kosmetyczne oraz udogodnienia, które nie wpływają na wyniki meczów. Część prac już trwa, a reszta jest zaplanowana. Postępy możesz śledzić w naszym <projectLink>publicznym projekcie na GitHubie</projectLink>.",
@@ -49,14 +49,14 @@
   },
   "threeD": {
     "platform": "Steam · Komputer",
-    "title": "Lines of Battle 3D",
+    "title": "Lines of Battle",
     "focus": "Osobna płatna gra na Steam.",
     "badges": {
       "steam": "Steam",
       "paidGame": "Gra płatna",
       "desktop": "Komputer"
     },
-    "intro": "Lines of Battle 3D to osobna gra na komputery z historycznymi kampaniami dla jednego gracza i dłuższymi bitwami.",
+    "intro": "Lines of Battle to osobna gra na komputery z historycznymi kampaniami dla jednego gracza i dłuższymi bitwami.",
     "items": [
       {
         "name": "Ten sam system bitew",

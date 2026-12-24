@@ -375,7 +375,7 @@
   "armyInvalid": "Érvénytelen sereg, ameddig nem módosítod, addig az alap összetételt fogod csak tudni használni ebben a módban.",
   "armyInvalidForPlayer": "A(z) {{player}}. játékos serege érvénytelen: {{message}}",
   "landing": {
-    "message": "<b>Lines of Battle</b> egy napóleoni taktikai játék egyidejű körökkel és valós idejű harcokkal. Győzd le az emberi ellenfeleket pontos csapatokkal és taktikákkal!",
+    "message": "<b>{{name}}</b> egy napóleoni taktikai játék egyidejű körökkel és valós idejű harcokkal. Győzd le az emberi ellenfeleket pontos csapatokkal és taktikákkal!",
     "privacy": "A kezdéssel beleegyezel az <0>Adatvédelmi Nyilatkozatunkba</0>.",
     "by": "Készítette: <0>Sophie Games</0>",
     "nav": {
@@ -390,12 +390,12 @@
     },
     "seo": {
       "tagline": "Ingyenes napóleoni stratégiai játék",
-      "description": "Játssz a Lines of Battle-lel, az ingyenes napóleoni stratégiai játékkal, egyidejű körökkel. Tervezd meg a parancsokat, és győzz weben és mobilon."
+      "description": "Játssz a Lines of Battle Web-bel, az ingyenes napóleoni stratégiai játékkal, egyidejű körökkel. Tervezd meg a parancsokat, és győzz weben és mobilon."
     },
     "about": {
       "browser": {
         "title": "Napóleoni stratégiai játék, amit a böngészőben játszol",
-        "body": "A Lines of Battle ingyenes taktikai játék a napóleoni háborúk idején. Egyetlen csatatéren vezetsz egy kisebb sereget gyalogságból, lovasságból és tüzérségből, és más játékosokkal harcolsz meg érte. Nincs mit letölteni: fut a böngészőben, valamint Androidon és iOS-en, ugyanazzal a fiókkal és ugyanazokkal a meccsekkel.",
+        "body": "A {{name}} ingyenes taktikai játék a napóleoni háborúk idején. Egyetlen csatatéren vezetsz egy kisebb sereget gyalogságból, lovasságból és tüzérségből, és más játékosokkal harcolsz meg érte. Nincs mit letölteni: fut a böngészőben, valamint Androidon és iOS-en, ugyanazzal a fiókkal és ugyanazokkal a meccsekkel.",
         "more": "A játék ingyenes. A fejlesztést kozmetikai és kényelmi funkciók finanszírozzák, amelyek nem befolyásolják egy meccs kimenetelét."
       },
       "simultaneous": {
@@ -999,8 +999,7 @@
   "processing": "Feldolgozás...",
   "steamBanner": {
     "title": "Tedd a Lines of Battle-t a Steam kívánságlistádra!",
-    "description": "Segíts elérnünk a <0>{{wishlistCount}}</0> célt a megjelenéshez!",
-    "descriptionBoldPart": "{{wishlists}} kívánságlista",
+    "description": "Vezesd a hadjáratot. Irányítsd a csatát. Láss minden katonát.",
     "buttonText": "Hozzáadás a kívánságlistához"
   },
   "show": "Mutat",

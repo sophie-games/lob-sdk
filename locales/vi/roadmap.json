@@ -3,12 +3,12 @@
   "title": "Lộ trình phát triển",
   "subtitle": "Những gì chúng tôi đang thực hiện và kế hoạch tiếp theo",
   "vision": {
-    "sharedBase": "Lines of Battle là trò chơi chiến thuật với các lượt diễn ra đồng thời: mỗi người chơi lên kế hoạch cho một nước đi, sau đó tất cả nước đi được giải quyết cùng lúc. Chúng tôi đang phát triển hai phiên bản dùng chung nền tảng đó: Lines of Battle <twoD>2D</twoD> (Web và Di động), miễn phí và tập trung vào các trận xếp hạng trực tuyến, cùng Lines of Battle <threeD>3D</threeD> (Steam), một trò chơi máy tính trả phí riêng biệt với các chiến dịch lịch sử và trận đánh dài hơn.",
+    "sharedBase": "Lines of Battle là trò chơi chiến thuật với các lượt diễn ra đồng thời: mỗi người chơi lên kế hoạch cho một nước đi, sau đó tất cả nước đi được giải quyết cùng lúc. Chúng tôi đang phát triển hai phiên bản dùng chung nền tảng đó: <twoD>{{name}}</twoD> (Web và Di động), miễn phí và tập trung vào các trận xếp hạng trực tuyến, cùng <threeD>Lines of Battle</threeD> (Steam), một trò chơi máy tính trả phí riêng biệt với các chiến dịch lịch sử và trận đánh dài hơn.",
     "separateGames": "Kỹ năng bạn học được có thể áp dụng cho cả hai, nhưng <twoD>2D</twoD> và <threeD>3D</threeD> là hai trò chơi riêng với engine và hệ thống nhiều người chơi khác nhau. Người chơi Web và Di động có thể đấu cùng nhau trong 2D; phần nhiều người chơi của 3D chỉ ở trên Steam."
   },
   "twoD": {
     "platform": "Web và Di động",
-    "title": "Lines of Battle 2D",
+    "title": "{{name}}",
     "focus": "Miễn phí trên Web, Android và iOS.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "Đây là trò chơi bạn có thể chơi ngay bây giờ. Trò chơi miễn phí và được duy trì bằng vật phẩm trang trí cùng các tính năng tiện ích không ảnh hưởng đến kết quả trận đấu. Một phần công việc đang được thực hiện và phần còn lại đã có kế hoạch. Bạn có thể theo dõi tại <projectLink>dự án GitHub công khai của chúng tôi</projectLink>.",
@@ -49,14 +49,14 @@
   },
   "threeD": {
     "platform": "Steam · Máy tính",
-    "title": "Lines of Battle 3D",
+    "title": "Lines of Battle",
     "focus": "Một trò chơi trả phí riêng cho Steam.",
     "badges": {
       "steam": "Steam",
       "paidGame": "Trò chơi trả phí",
       "desktop": "Máy tính"
     },
-    "intro": "Lines of Battle 3D là một trò chơi máy tính riêng biệt với các chiến dịch lịch sử chơi đơn và những trận đánh dài hơn.",
+    "intro": "Lines of Battle là một trò chơi máy tính riêng biệt với các chiến dịch lịch sử chơi đơn và những trận đánh dài hơn.",
     "items": [
       {
         "name": "Cùng một hệ thống chiến đấu",

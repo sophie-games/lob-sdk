@@ -3,12 +3,12 @@
   "title": "Roadmap",
   "subtitle": "What we're working on and what comes next",
   "vision": {
-    "sharedBase": "Lines of Battle is a tactical strategy game with simultaneous turns: each player plans a move, then every move resolves at once. We're working on two versions that share that base: Lines of Battle <twoD>2D</twoD> (Web & Mobile), free and focused on online ranked matches, and Lines of Battle <threeD>3D</threeD> (Steam), a separate paid desktop game with historical campaigns and longer battles.",
+    "sharedBase": "Lines of Battle is a tactical strategy game with simultaneous turns: each player plans a move, then every move resolves at once. We're working on two versions that share that base: <twoD>{{name}}</twoD> (Web & Mobile), free and focused on online ranked matches, and <threeD>Lines of Battle</threeD> (Steam), a separate paid desktop game with historical campaigns and longer battles.",
     "separateGames": "What you learn carries over, but <twoD>2D</twoD> and <threeD>3D</threeD> are separate games with different engines and multiplayer systems. Web and Mobile players can match together in 2D; 3D multiplayer stays on Steam."
   },
   "twoD": {
     "platform": "Web & Mobile",
-    "title": "Lines of Battle 2D",
+    "title": "{{name}}",
     "focus": "Free on Web, Android, and iOS.",
     "badges": { "web": "Web", "android": "Android", "ios": "iOS" },
     "intro": "This is the game you can play now. It is free and funded through cosmetics and convenience features that don't affect match outcomes. Some of this work is underway and the rest is planned. You can follow it on our <projectLink>public GitHub project</projectLink>.",
@@ -49,14 +49,14 @@
   },
   "threeD": {
     "platform": "Steam · Desktop",
-    "title": "Lines of Battle 3D",
+    "title": "Lines of Battle",
     "focus": "A separate paid game for Steam.",
     "badges": {
       "steam": "Steam",
       "paidGame": "Paid game",
       "desktop": "Desktop"
     },
-    "intro": "Lines of Battle 3D is a separate desktop game with historical single-player campaigns and longer battles.",
+    "intro": "Lines of Battle is a separate desktop game with historical single-player campaigns and longer battles.",
     "items": [
       {
         "name": "The same battle system",
